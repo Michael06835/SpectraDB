@@ -4,7 +4,7 @@
 
 **第一阶段（数据体系与单模态模型）已完成：QM9S数据、结构库、scaffold split与IR/Raman/UV-Vis三个1D-CNN基线均已冻结；UV专属化学语义标签v1.0.1与UVSPEC15 v1已完成；IR v1、UVSPEC15 v1、Raman v1的24条件消融与Final Decision均已归档。**
 
-**Line A（UV专属语义）与Line B（三模态信息画像）已完成。Line B的B0–B5全部结束，B5正式报告通过独立验收，并已归档至本地分支`archive/line-b-2026-11-20`（commit `ab1e85dd0274e803bae074fc19acce47f6feb142`，已推送）。当前没有进行中的正式训练或实验；下一阶段为Line C。**
+**Line A（UV专属语义）与Line B（三模态信息画像）已完成。Line B的B0–B5全部结束，B5正式报告通过独立验收，并已归档至本地分支`archive/line-b-2026-11-20`（commit `ab1e85dd0274e803bae074fc19acce47f6feb142`，已推送）。Line C（Chemistry-aware Multimodal Fusion）已启动：正式协议`line-c-v1.0`已于2026-12-08冻结（`runs/LINE-C-C0-PROTOCOL-FINAL/FREEZE.json`，192条实验/144训练run），C1（18个冻结模型的Embedding提取与Head Replay）已完成并通过验收（`runs/LINE-C-C1-EXTRACT/acceptance.json`，18/18 replay=0.0，数据区2,153,484,288字节）；C1-R1缓存读取与验收补强、C2-pre架构验收、C2基础融合实验、C2-R1统计补正均已完成；C3（18 run）与 C4（6 run）已完成并联合评价；C5-pre 与 C5（30 训练 + 6 推断置换）完成；C6-pre 与 C6（36 双头辅助监督 run）完成并通过独立验收；C7-PRE 前置准备已完成；C7 正式实验（12 训练 + 12 遮蔽干预）与联合评价完成。正式训练完成 144/144；C7-R1 与 C8-PRE-R2 完成；正式 FREEZE 已写入并获人工批准；Test 已一次性执行并完成修正版统计与最终报告；Git 正式归档待用户授权。**
 
 核心研究问题：不是把三条谱简单拼起来，而是让模型学会像化学家一样，知道什么时候该听谁——IR/Raman承担振动结构证据，UV-Vis承担共轭/发色团电子结构证据，通过化学证据驱动的自适应融合改善完整结构Top-k推断。
 
@@ -83,16 +83,30 @@
 - [x] 三模态结论：IR/Raman在Shared14与UVSPEC15标签上均强于UV-Vis；UV-Vis在UVSPEC15上未表现出预期优势；错误集合存在差异，但条件互补与Positive OR不足以支持“UV带来稳定增量”。
 - [x] 结构子群与典型分子分析已完成；典型分子仅为定性案例，不是XAI或统计证据。
 
-### Priority C：Chemistry-aware融合（Line C，下一步，尚未开始）
+### Priority C：Chemistry-aware融合（Line C：C0–C8 已完成并通过独立验收）
 
-- [ ] naive concatenation / fixed-weight三模态对照，显式复现IR+Raman vs IR+Raman+UV的negative transfer。
-- [ ] generic attention/gating对照（无化学监督）。
-- [ ] proposed chemistry-aware routing（modality embeddings + shared evidence + UV-specific chemical evidence + sample-dependent gate）。
-- [ ] 关键消融：无化学监督 / 普通attention/MoE / 加UV专属化学监督 / 去掉UV标签监督。
-- [ ] gate权重与化学标签/证据相关性分析。
-- [ ] 融合结果必须与best_single比较，并使用scaffold-aware不确定性；不得仅以Positive OR作为融合优于单模态的依据。
+- [x] **C0**：资产审计与协议冻结（`line-c-v1.0`，192 条实验 / 144 训练）；预检 36/36、负向测试 18/18。
+- [x] **C1 / C1-R1**：18 个冻结模型 Embedding 全量提取（2,153,484,288 字节，Replay 0.0）+ 严格读取与验收补强（22/22 负向测试）。
+- [x] **C2-pre / C2 / C2-R1**：架构验收 144/144；42 训练 + 30 评价条件；tied-score AP、阈值与共用 bootstrap 补正（正式统计证据以 C2-R1 为准）。
+- [x] **C3 / C4**：static_weight / sample_gate / generic_attention 18 Run、label_gate 6 Run；动态门控未超过静态权重与 concat MLP。
+- [x] **C5-pre / C5**：遮蔽泄漏修复；semantic / matched / permutation 条件；chem_label_gate 族 30 训练 + 6 推断置换。
+- [x] **C6-pre / C6**：双头辅助监督 36 Run；λ0 与 C2/C5 单头预测逐元素一致；Family5 八组中仅一组 CI 位于 0 以上。
+- [x] **C7-PRE**：主文档整理；C6 统计与溯源补齐；严格条件加载器；遮蔽数值边界；结构库调查；C7 执行与冻结方案（`runs/LINE-C-C7-PRE/`）。
+- [x] **C7**：`concat_proj` 与 `capacity_matched_mlp` 各 6 Run；12 个模态遮蔽干预；HC3/HC5 机制与结构子群分析；联合评价与候选冻结清单（`runs/LINE-C-C7-ANALYSIS/`、`runs/LINE-C-C7-FREEZE-CANDIDATE/`）。
+- [x] **C7-R1 / C8-PRE**：192 条件统一评价、阈值来源修正、排名/参数/统计补充、C8 受控入口与守卫（`runs/LINE-C-C7-VERIFY-R1/`、`runs/LINE-C-C8-PRE/`）。
+- [x] **C8-PRE-R1**：可执行 C8 管线与真实 Validation 回放（`runs/LINE-C-C8-PRE-R1/`）。
+- [x] **C8-PRE-R2**：run-test/run-validation 正式程序、180 条件全链路、40 项统计家族、置换精确复现（`runs/LINE-C-C8-PRE-R2/`）。
+- [x] **正式 FREEZE 与 C8**：FROZEN `584b4151…`、一次性 Test 预测、修正版统计与报告完成。
+- [ ] **下一阶段路线**：待人工确定（Line D / 外部域迁移）；人工批准前不启动训练。
+- [ ] **Git 正式归档**：待用户单独授权（不得提前创建远端归档分支或提交）。
 
----
+科研状态（截至 C8 正式 Test）：
+
+- HC4：部分证据，化学语义独立贡献尚未获得充分支持（Test 同结论）。
+- HC6：两个 Task 的 `delta_concat` 均为正，负迁移触发条件不成立，阶段性结论为 **NOT_APPLICABLE**。
+- C6 辅助监督：尚未获得稳定主任务增益；坍缩下降不等于化学证据分工改善。
+- 结构库已从 `ab1e85d` 恢复并核验通过；C7 结构子群分析按探索性口径完成。
+- HC3：动态门控未获支持。Shared14 sample_gate−capacity_matched_mlp 主区间跨 0 且 UNSTABLE，预登记排除 nitro 敏感性区间为负；UVSPEC15 主区间为负且稳定。
 
 ## 后续任务
 
@@ -149,10 +163,10 @@
 
 ## 推荐执行顺序
 
-### Step 1：Line C（当前重点）
+### Step 1：Line C（已完成，C0–C8）
 
-- [ ] naive/fixed-weight对照 → generic gating → chemistry-aware routing → 消融。
-- [ ] 以best_single为基线，补充scaffold-aware不确定性与gate可解释性检查。
+- [x] naive/fixed-weight 对照 → generic gating → chemistry-aware routing → C7 容量匹配与遮蔽消融（均已完成）。
+- [x] 以 best_single 为基线，完成 scaffold-aware 不确定性（B=2000）与 Gate 描述性分析。
 
 ### Step 2：Line D（融合证据成立后）
 

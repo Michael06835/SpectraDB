@@ -1,4 +1,4 @@
-# 最后更新时间：2026-11-21 22:09 (UTC+8)
+# 最后更新时间：2026-12-12 22:55 (UTC+8)
 
 # SpectraDB
 ## 项目简介
@@ -89,7 +89,7 @@ SpectraDB是一个面向有机小分子多模态光谱分析的数据库与模�
 9. UVSPEC15 v1 完整方法学消融（6 模型 / 24 条件）与 Final Decision（已完成，2026-11-15）
 10. Raman 同构 BN 审计与 24 条件消融（已完成，2026-11-16）
 11. 三模态信息画像与模态对比（Line B，B0–B5 已完成并归档）
-12. Chemistry-aware多模态融合（Line C，下一阶段，尚未开始）
+12. Chemistry-aware多模态融合（Line C：C0–C8 已完成：正式训练 144/144、Validation 192 条件、Test 180 条件一次性预测与修正版 2000-draw 统计；独立验收 PASS）
 13. 完整结构候选与Top-k
 14. 实验域数据（NIST、API-Raman）验证与微调
 15. 开放集识别与可解释性分析
@@ -108,7 +108,7 @@ SpectraDB是一个面向有机小分子多模态光谱分析的数据库与模�
 * Lightning
 ## 项目状态
 
-> 最后同步 2026-11-21，Line B（B0–B5）已完成并通过独立验收，归档于 `archive/line-b-2026-11-20`；Line C 尚未开始。
+> 最后同步 2026-12-12，Line C 协议 `line-c-v1.0` 已冻结；C0–C8 已完成：正式训练 144/144、Validation 192/192、Test 180 条件一次性预测；FROZEN `584b4151…` 已冻结并获人工批准。
 
 ### 单模态基线（IR/Raman 2026-08 冻结；UV-Vis corrected 2026-11-18；阈值 0.5，三随机种子 Mean）
 
@@ -163,8 +163,42 @@ Line B 的 B0–B5 已完成。B4.1 导出 18 个冻结模型的 Test 预测；B
 
 归档入口：归档分支 `archive/line-b-2026-11-20`，commit `ab1e85dd0274e803bae074fc19acce47f6feb142`。正式报告位于归档分支：[line_b_final_report.md](https://github.com/Michael06835/SpectraDB/blob/archive/line-b-2026-11-20/runs/LINE-B-FINAL/line_b_final_report.md)。该路径不在 `main`，阅读报告请使用归档分支链接。
 
+### Line C 多模态融合（C0–C8 已完成；Test 为一次性 FORMAL_TEST_EXPLORATORY）
+
+- **C0-A 资产审计**：R0 + R1 补正；PASS 35 / WARN 3 / FAIL 0 / NOT VERIFIED 3；18/18 checkpoint 哈希与静态结构一致。
+- **C0-B 协议冻结**：`runs/LINE-C-C0-PROTOCOL-FINAL/FREEZE.json`（`line-c-v1.0`，2026-12-08）。矩阵 **192 条实验**（144 训练型 / 48 仅评估或干预）；主模型为 `chem_label_gate`（门控 `[B,L,3]`，Softmax 沿模态维，逐标签融合特征 `[B,L,128]` + 逐标签线性头）。预检 36/36 PASS，负向测试 18/18 PASS。
+- **C1 Embedding 提取**：18 个冻结模型 ×（Train 103,853 + Validation 12,981）× 256 维 FP32，数据区 **2,153,484,288 字节**；**18/18 Head Replay max|Δ| = 0.0**，源谱抽查 0.0，A1–A11 + M6 全部通过（`runs/LINE-C-C1-EXTRACT/acceptance.json`）。
+- **C1-R1 补强**：严格缓存加载器 + replay 输入校验 + 独立哈希重算（`runs/LINE-C-C1-VERIFY-R1/acceptance_r1.json`，18/18，负向测试 22/22）。
+- **C2-pre**：融合模型实现与 CPU 架构验收，144/144 参数量与冻结矩阵一致（`runs/LINE-C-C2-PRE/architecture_acceptance.json`）。
+- **C2 基础融合（Validation-only）**：42 训练 run + 30 评价条件。Shared14 concat MLP 三模态 Macro-AP **0.9838±0.0039** vs best_single(IR) 0.9613±0.0063；UVSPEC15 **0.9807±0.0013** vs best_single(Raman) 0.9557±0.0005。UV 增量在学习型 concat 为正、在固定概率平均为负。**正式统计证据以 C2-R1 为准**：`runs/LINE-C-C2-VERIFY-R1/c2_r1_bootstrap_report.json`（tied-score 安全 AP、修正阈值、2000 次共用 bootstrap）。
+- **C3/C4（Validation-only）**：static_weight 0.9803 / 0.9765、sample_gate 0.9705 / 0.9684、generic_attention 0.9764 / 0.9714、label_gate 0.9801 / 0.9658（Shared14 / UVSPEC15 Macro-AP）；动态门控未超过静态权重与 concat MLP，HC3 待 C7 完成（`runs/LINE-C-C3-C4-ANALYSIS/`）。
+- **C5（Validation-only）**：chem_label_gate 0.9812 / 0.9623（Shared14 / UVSPEC15 Macro-AP），未超过 concat MLP 3m（0.9838 / 0.9807）；HC4：部分证据，真实化学语义的独立贡献尚未获得充分支持（vs matched/permuted_train 的 CI 跨 0，vs permuted_infer 稳定为正）；HC6 NOT_APPLICABLE（delta_concat 为正）。见 `runs/LINE-C-C5-ANALYSIS/c5_final_report.md`。
+- **C6（Validation-only）**：aux_dualhead_concat λ0/0.1/0.3/1.0 = 0.9838/0.9838/0.9840/0.9841（Shared14）、0.9807/0.9817/0.9816/0.9812（UVSPEC15）；Family5 八组中仅 UVSPEC15 concat λ0.1 的 95% CI 位于 0 以上（约 +0.0010）；λ0 与 C2/C5 单头预测逐元素一致；辅助监督使 Gate 坍缩下降但不构成化学证据分工改善的证据。见 `runs/LINE-C-C6-ANALYSIS/c6_final_report.md`。
+- **C7（Validation-only）**：concat_proj 0.9830 / 0.9787、capacity_matched_mlp 0.9821 / 0.9800（Shared14 / UVSPEC15 Macro-AP）；HC3 未获支持（sample_gate − capacity_matched_mlp = −0.0116 / −0.0117）；MASK-IR 降幅 +0.277 / +0.285 大于 MASK-UVVIS +0.050 / +0.089。
+- **边界**：C0–C7 为 Validation-only 历史实验；C8 已完成正式 FREEZE、人工批准、一次性 Test 预测、修正版 Bootstrap 与独立验收；全部结论为 exploratory，C8 分类为 FORMAL_TEST_EXPLORATORY。
+- **下一阶段**：待人工确定路线；Git 正式归档待用户单独授权。
+
+#### C8 正式 Test 结果（FORMAL_TEST_EXPLORATORY，B=2000）
+
+| Task（三 Seed 平均 Macro-AP） | best_single | MLP3 | chem_label_gate | 有效重复 |
+|---|---:|---:|---:|---|
+| Shared14 | 0.969457 | 0.990194 | 0.983000 | 1734/2000（UNSTABLE） |
+| UVSPEC15 | 0.976011 | 0.992665 | 0.985550 | 2000/2000 |
+
+- HC1：多模态增益获探索性支持；Shared14 主区间不稳定，预登记 S1（支持度加权 / 排除 nitro）支持该方向；
+- HC2：UV-Vis 增益依赖融合架构（concat MLP/linear 为正，probavg 为负）；
+- HC3：动态门控未优于静态/容量匹配模型（UVSPEC15 sample−capacity 为负）；
+- HC4：化学语义存在部分独立信息价值，但不足以证明架构整体优越；
+- HC5：Gate 描述性，非因果贡献、置信度或完整 XAI；
+- HC6：NOT_APPLICABLE（两 Task delta_concat > 0）；
+- C6-AUX：辅助监督未获稳定主任务收益。
+
+**Line C 总结报告：** [LINE_C_SUMMARY.md](runs/LINE-C-FINAL-SUMMARY/LINE_C_SUMMARY.md)（本地当前版本，Git 正式归档待用户授权）。
+
 ### 下一步与尚未开展
 
-- **Line C（下一阶段，尚未开始）**：naive concatenation / fixed-weight 三模态对照；IR+Raman 与 IR+Raman+UV 的对照；generic attention/gating；chemistry-aware routing；UV-specific chemical supervision 与关键消融；gate 可解释性与 scaffold-aware 不确定性。所有融合模型必须与 best_single 比较；negative transfer 仅作为待实验检验的现象，不是已确认结论。
+- **下一步（待人工确定）**：Line C 已结项；下一阶段路线（Line D 或外部域迁移）待讨论，不自动启动训练；Git 正式归档待用户单独授权（不得提前创建远端分支）。
 - **Line D–I（后续计划）**：完整结构 Top-k、Woodward–Fieser 等化学规则 reranking、实验域迁移、开放集拒识、XAI 与自然语言解释；均尚未开展。
 - **待落实**：12 份 IR checkpoint（约 140 MB）与 12 份 Raman checkpoint（约 140 MB）的仓库外独立备份（Git 仅保存轻量 JSON/CSV；Raman 备份已由项目决定跳过）。
+
+

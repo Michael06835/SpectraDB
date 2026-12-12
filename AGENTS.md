@@ -1,4 +1,4 @@
-# SpectraDB Agent 工作说明 最近修改：2026-11-21 22:26 (UTC+8)
+# SpectraDB Agent 工作说明 最近修改：2026-12-12 18:20 (UTC+8)
 
 ## 1. 项目定位
 
@@ -41,41 +41,26 @@ SpectraDB 是一个面向有机小分子多模态光谱分析与分子结构推�
 
 ## 2. 当前项目阶段
 
-当前处于：
+**已完成**
 
-**第一阶段（数据体系与单模态模型）已完成；Line A（UV专属语义与UVSPEC15基线）已完成；Line B（三模态信息画像）B0–B5 已完成并通过独立验收，已归档至 `archive/line-b-2026-11-20`（commit `ab1e85dd0274e803bae074fc19acce47f6feb142`）。当前没有进行中的正式训练；Line B 是三模态性能比较与互补性分析，不代表已经实现或训练真正的多模态融合模型；下一阶段是 Line C：Chemistry-aware Multimodal Fusion，尚未开始正式实验。**
+- 第一阶段（数据体系与单模态模型）：完成；IR-v1、Raman-v1、UVSPEC15-v1 均已冻结归档。
+- Line A（UV 专属语义与 UVSPEC15 基线）：完成。
+- Line B（三模态信息画像 B0–B5）：完成并通过独立验收，归档于 `archive/line-b-2026-11-20`（commit `ab1e85dd…`）。
+- Line C：正式协议 `line-c-v1.0` 已冻结（`runs/LINE-C-C0-PROTOCOL-FINAL/FREEZE.json`，SHA256 `120a27cc…`）；C0–C8 全部完成，正式 Test 一次性预测、修正版 2000-draw 统计与最终报告通过独立验收；下一阶段路线待人工确定。
 
-第一阶段包括：
+**进行中**
 
-1. 建立 QM9S 多模态计算光谱数据。
-2. 建立分子结构库。
-3. 建立官能团、原子、键、环、共轭体系等结构标注。
-4. 建立 scaffold split。
-5. 训练 IR 1D-CNN。
-6. 训练 Raman 1D-CNN。
-7. 训练 UV-Vis 1D-CNN。
-8. 比较不同光谱模态对结构信息的表征能力。
+- 无进行中的训练或评价任务。
 
-当前进度：
+**未启动**
 
-- QM9S 数据准备：已完成。
-- 结构标注：已完成。
-- scaffold split：已完成。
-- 官能团多标签（14 类）：已完成。
-- IR 1D-CNN：已完成，**IR-v1 已冻结归档**（6 模型 × 2 BN × 2 阈值 = 24 条件；主方案 BCE + Original BN + Validation-F1，Validation Micro-F1 0.9505±0.0025 / Test 0.9364±0.0054；备选 BCE + Recalibrated BN + Validation-F1；固定基线 BCE + Original BN + 0.5。决策记录见 `docs/experiments/IR_v1_final_decision.md`）。
-- Raman 1D-CNN：已完成，**Raman-v1 已冻结归档**（历史基线 test Micro-F1 0.9151 / Macro-AUROC 0.9911；6 模型 × 2 BN × 2 阈值 = 24 条件；主方案 WBCE + Recalibrated BN + Validation-F1，Validation Micro-F1 0.922034±0.002103 / Test 0.914113±0.006869；备选 WBCE + Original BN + Validation-F1；固定基线 BCE + Original BN + 0.5。决策记录见 `docs/experiments/Raman_v1_final_decision.md`）。
-- UV-Vis 1D-CNN：已完成，UV-Vis-v1 已冻结（corrected test Micro-F1 0.5158，Macro-AUROC 0.8526；旧 invalid Seed2026 三 Run 均值已弃用）。
-- 模态对比：已完成（Line B，B0–B5；18个冻结模型，Shared14/UVSPEC15 × IR/Raman/UV-Vis × 3 seeds；B5 报告已通过独立验证）。
-- UV-specific 化学语义标签：schema v1.0 FINAL 已冻结，builder v1.0.1 已完成全量标注（129817 全部成功，58 二值 + 73 数值），频数与 split 审计已完成；UVSPEC15（15 个 UV 专属标签）已选定并生成标签矩阵。
-- UVSPEC15 单模态基线：已完成（3 seeds，含阈值校准、BN 诊断、BN 重校准与 WBCE 对照）。
-- **UVSPEC15 v1 完整方法学消融**：已完成（6 模型 × 2 BN × 2 阈值 = 24 条件；48 条 split-level、720 条逐标签；主方案 BCE + Recalibrated BN + Validation-F1，Validation Micro-F1 0.6283±0.0059 / Test 0.6568±0.0138；Final Decision / Ablation Registry / Repro Protocol 均已归档，2026-11-15）。
-- shared vs specific 对照：已完成（`runs/UVSPEC15-ANALYSIS/`，UV 专属语义任务显著优于 shared 通用任务）。
-- **Raman v1 完整方法学消融**：已完成并冻结（2026-11-16；6 模型 × 2 BN × 2 阈值 = 24 条件；48 条 split-level、672 条逐标签；主方案 WBCE + Recalibrated BN + Validation-F1，Validation Micro-F1 0.922034±0.002103 / Test 0.914113±0.006869；Final Decision / Ablation Registry / Repro Protocol 均已归档）。Line B 三模态信息画像已完成；Line C 多模态融合尚未开始。
-- **Line B 三模态信息画像**：B0–B5 已完成。18个冻结模型（2 Task × IR/Raman/UV-Vis × 3 seeds；Test 12,981），B4.3 为2,000次 scaffold-clustered paired bootstrap；B5 正式报告通过独立验证。
-- **Line B 主要结论**：IR/Raman 在 Shared14 与 UVSPEC15 上均优于 UV-Vis；UV-Vis 在 UVSPEC15 未取得预期单模态优势；模态错误集合有差异，但 Positive OR 未超过 best_single；True Oracle 是理论诊断上界，不是实际融合性能；最佳模态随 Task 与结构子群变化。H1：PARTIAL SUPPORT；H2：REJECTED；H3：PARTIAL SUPPORT；H4：DESCRIPTIVELY SUPPORTED。
-- **边界**：Line B 的 Test 分析为 exploratory/post-hoc，不是独立盲测或 confirmatory evidence；结论限于 QM9S 计算域与当前任务。H2 被拒绝不表示 UV 无结构信息；H4 不等于 chemistry-aware routing 已验证。
-- **归档**：报告 `runs/LINE-B-FINAL/line_b_final_report.md` 位于 `archive/line-b-2026-11-20` 分支（commit `ab1e85dd...`），不在 `main`；链接：https://github.com/Michael06835/SpectraDB/blob/archive/line-b-2026-11-20/runs/LINE-B-FINAL/line_b_final_report.md
-- 归档状态：IR v1、UVSPEC15 v1、Raman v1 的成果均已提交 Git 并推送 GitHub `main`；12 份 IR checkpoint（约 140 MB）与 12 份 Raman checkpoint（约 140 MB）及原始光谱矩阵不进 Git，需仓库外独立备份（Raman 备份用户已决定跳过）。
+- 下一阶段训练（Line D / 外部域迁移），需人工确定路线后启动。
+
+**关键状态**
+
+- 正式训练完成 **144/144**；Validation 条件 **192/192**；Test 正式评价条件 **180/180**（一次性执行）。
+- C2–C8 已完成；正式 FREEZE 已写入并获人工批准；Test 仅一次性执行，禁止重复推断。
+- 各阶段产物：C1 `runs/LINE-C-C1-EXTRACT/`、C1-R1 `runs/LINE-C-C1-VERIFY-R1/`、C2 `runs/LINE-C-C2/`、C2-R1 `runs/LINE-C-C2-VERIFY-R1/`、C3/C4 `runs/LINE-C-C3-C4-ANALYSIS/`、C5 `runs/LINE-C-C5-ANALYSIS/`、C6 `runs/LINE-C-C6-ANALYSIS/`、C7-PRE `runs/LINE-C-C7-PRE/`、C7 `runs/LINE-C-C7-ANALYSIS/`、冻结候选 `runs/LINE-C-C7-FREEZE-CANDIDATE/`。
 
 ---
 
@@ -431,36 +416,15 @@ IR v1 的 Full BN 诊断、BN 重估 checkpoint 保存与 24 条件消融汇总�
 
 ---
 
-## 12. Codex 工作方式
+## 12. 工作方式
 
-请把自己当成 SpectraDB 项目的开发者，而不是代码生成器。
-
-每次接受任务时，应遵循：
-
-1. 先阅读 `AGENTS.md`。
-2. 再阅读 `TODO.md`。
-3. 再阅读 `CHANGELOG.md`。
-4. 只阅读相关代码。
-5. 不扫描大数据目录。
-6. 先分析问题。
-7. 给出最小修改方案。
-8. 修改代码。
-9. 运行小规模测试。
-10. 如果测试失败，自行定位并继续修复。
-11. 测试通过后再建议扩大规模。
-12. 更新 `CHANGELOG.md`。
-13. 更新 `TODO.md`。
-14. 输出中文总结。
-
-不要频繁等待用户确认，除非涉及：
-
-- 删除数据；
-- 覆盖已有 raw 数据；
-- 改变项目方向；
-- 大规模重构；
-- 新增重量级外部依赖；
-- 长时间全量运行；
-- 运行可能消耗大量时间或网络资源的任务。
+1. 先阅读 `AGENTS.md`、`TODO.md`、`CHANGELOG.md`，再读相关代码与冻结协议。
+2. 先分析问题，给出最小修改方案；修改后先做小规模验证，再扩大规模。
+3. 修改共享代码后必须实际执行相关回归测试（负向测试、架构验收、算法测试等），不得只读历史 PASS。
+4. 训练脚本禁止跳过 sanity 测试直接全量训练。
+5. 完整工作单元结束后集中同步主文档（见 §19），不做逐次任务的碎片化记录。
+6. 遇到删除数据、覆盖原始数据、改变研究方向、大规模重构、新增重量级依赖或长时全量运行时，先向用户确认。
+7. 输出中文总结；详细实验数据保存在 `runs/` 或 `docs/` 对应报告中，不复制进主文档。
 
 ---
 
@@ -513,6 +477,8 @@ Git 中不保存：
 
 `master/` 默认保留在项目中（当前 master CSV 由 `/master/*.csv` 忽略规则管理，按实际需要调整）。
 
+未经用户明确批准，不得在 SpectraDB 工作区外创建永久文件或目录；阶段性备份统一放入 archive/YYYY-MM-DD/description/，不另建外部备份体系。
+
 归档旧数据时：
 
 1. 不删除文件。
@@ -543,13 +509,17 @@ Git 中不保存：
 
 ## 16. 当前最高优先级
 
-当前最高优先级如下：
+1. **Line C 结项（当前）**：C0–C8 已完成并通过独立验收；等待人工确认最终归档与下一阶段路线；不得自行启动新训练。
+2. **下一阶段（待人工确定）**：Line D 或外部域迁移；本轮不启动新训练。
+科研约束（长期有效）：
 
-1. **Line C：Chemistry-aware Multimodal Fusion（下一阶段，尚未开始正式实验）**：按 naive concatenation / fixed-weight → IR+Raman 与 IR+Raman+UV 对照 → generic attention/gating → chemistry-aware routing → UV-specific chemical supervision 与关键消融 → gate 与化学证据相关性 → scaffold-aware 不确定性推进。所有融合实验必须与 best_single 比较；不能以 Positive OR 或 True Oracle 推断融合性能；不得以 Test 探索性结果反向决定训练/阈值配置；negative transfer 仍需正式实验检验，不能提前视为已确认结论。
-2. 完整结构 Top-k：融合证据成立后进入（Line D）。
-3. 鲁棒性与实验域：缺失/噪声模态、NIST/API-Raman 验证（Line F/G）。
-4. 开放集与可解释性分析（Line H/I）。
-5. checkpoint 与原始数据的仓库外独立备份（IR 12 份约 140 MB，Git 仅保存轻量 JSON/CSV；Raman 备份已决定跳过）。
+- 正式实验必须与 best_single 比较；
+- 不将 Positive OR 或 True Oracle 作为实际融合性能证据；
+- 不以 Test 结果反向选择模型、阈值或配置；
+- 不因结果不理想而擅自修改冻结研究设计；
+- 不将 chemistry-aware routing 的性能优势表述为已成立结论；
+- 不将 Gate 权重直接视为化学因果贡献；
+- Line C 的 Validation 与 Test 结论均为 exploratory；Test 为一次性正式评价，不再重复。
 
 ---
 
@@ -598,13 +568,30 @@ Git 中不保存：
 
 ## 18. 完成任务后的默认行为
 
-完成任何开发任务后，应自动：
+完成完整工作单元后：
 
-1. 仿照之前的语言用中文更新 `CHANGELOG.md`。
-2. 用中文更新 `TODO.md`。
-3. 输出修改摘要。
-4. 输出测试结果。
-5. 输出失败原因。
-6. 输出下一步建议。
+1. 按自然日更新 `CHANGELOG.md`（当日只有一个日期区块）；
+2. 同步 `TODO.md` 的任务状态；
+3. 更新 `AGENTS.md`（仅当阶段状态、长期规范或关键约束变化）；
+4. 更新 `README.md`（仅当科研里程碑或项目状态实质变化）；
+5. 输出中文摘要、测试结果、失败原因与下一步建议。
 
-除非用户明确要求，否则无需再次询问是否更新文档。
+纯只读调查默认不更新主文档。
+
+---
+
+## 19. 文档与历史记录维护规范
+
+1. **CHANGELOG.md** 按自然日（UTC+8）维护：每个自然日只有一个 `## YYYY-MM-DD` 标题，
+   使用 `### 完成内容` / `### 当前进度` / `### 下一步计划` 结构。
+2. 当日区块允许持续增补与必要整理；自然日结束后视为历史记录，未经用户授权不得修改、删除、压缩或重排。
+3. 历史事实勘误在**当前**日期区块注明原记录日期与修正内容，不改写旧日期区块。
+4. 新日期只能追加到文件末尾；不设固定字数限制，但应简洁并保留重要结果与局限。
+5. 每次修改前后执行最小化 diff，并验证此前历史日期区块逐字节不变
+   （旧历史重建文件的 LF 规范化 Git blob SHA-1 必须保持 `417a6cbc…`）。
+6. **AGENTS.md**：仅长期规范、项目方向、关键约束或阶段状态变化时更新，定点修改，不重复记录实验数据。
+7. **TODO.md**：任务完成、取消、暂停或新增时更新；不保留重复待办，不把已完成工作列为待执行。
+8. **README.md**：科研里程碑、主要结果或项目状态实质变化时更新；新成果写入对应研究小节，不追加到文件末尾。
+9. 完整实验报告、逐项指标、CI、哈希与测试记录保存在 `runs/` 或 `docs/`，不复制进四份主文档。
+10. 修改共享代码后必须实际执行相关回归测试，并在变更记录中登记结果。
+11. 未经用户明确授权，不得执行 `git restore`、`git reset`、`git add`、`git commit`、`git push`。

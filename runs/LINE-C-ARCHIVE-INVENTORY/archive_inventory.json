@@ -1,0 +1,305 @@
+{
+  "schema": "line-c/archive-inventory/v1",
+  "generated_at": "2026-12-12",
+  "totals": {
+    "dirs": 52,
+    "files": 17279,
+    "bytes": 2466146014
+  },
+  "dirs": [
+    {
+      "dir": "runs/LINE-C-C0-AUDIT",
+      "files": 6,
+      "bytes": 169348
+    },
+    {
+      "dir": "runs/LINE-C-C0-AUDIT-R1",
+      "files": 29,
+      "bytes": 695809
+    },
+    {
+      "dir": "runs/LINE-C-C0-PROTOCOL",
+      "files": 12,
+      "bytes": 148058
+    },
+    {
+      "dir": "runs/LINE-C-C0-PROTOCOL-FINAL",
+      "files": 22,
+      "bytes": 407412
+    },
+    {
+      "dir": "runs/LINE-C-C0-PROTOCOL-R2",
+      "files": 21,
+      "bytes": 330671
+    },
+    {
+      "dir": "runs/LINE-C-C1-EXTRACT",
+      "files": 10,
+      "bytes": 44915
+    },
+    {
+      "dir": "runs/LINE-C-C1-VERIFY-R1",
+      "files": 14,
+      "bytes": 75422
+    },
+    {
+      "dir": "runs/LINE-C-C2",
+      "files": 430,
+      "bytes": 85427875
+    },
+    {
+      "dir": "runs/LINE-C-C2-PRE",
+      "files": 6,
+      "bytes": 168207
+    },
+    {
+      "dir": "runs/LINE-C-C2-PRE-R1",
+      "files": 5,
+      "bytes": 133404
+    },
+    {
+      "dir": "runs/LINE-C-C2-VERIFY-R1",
+      "files": 211,
+      "bytes": 72313119
+    },
+    {
+      "dir": "runs/LINE-C-C3",
+      "files": 246,
+      "bytes": 44150853
+    },
+    {
+      "dir": "runs/LINE-C-C3-C4-ANALYSIS",
+      "files": 101,
+      "bytes": 871198
+    },
+    {
+      "dir": "runs/LINE-C-C3-PRE",
+      "files": 14,
+      "bytes": 205152
+    },
+    {
+      "dir": "runs/LINE-C-C4",
+      "files": 90,
+      "bytes": 28472994
+    },
+    {
+      "dir": "runs/LINE-C-C5",
+      "files": 376,
+      "bytes": 145313294
+    },
+    {
+      "dir": "runs/LINE-C-C5-ANALYSIS",
+      "files": 87,
+      "bytes": 880020
+    },
+    {
+      "dir": "runs/LINE-C-C5-PRE",
+      "files": 19,
+      "bytes": 1230960
+    },
+    {
+      "dir": "runs/LINE-C-C6",
+      "files": 459,
+      "bytes": 189984450
+    },
+    {
+      "dir": "runs/LINE-C-C6-ANALYSIS",
+      "files": 51,
+      "bytes": 403437
+    },
+    {
+      "dir": "runs/LINE-C-C6-PRE",
+      "files": 16,
+      "bytes": 175297
+    },
+    {
+      "dir": "runs/LINE-C-C7",
+      "files": 196,
+      "bytes": 72324327
+    },
+    {
+      "dir": "runs/LINE-C-C7-ANALYSIS",
+      "files": 51,
+      "bytes": 42545002
+    },
+    {
+      "dir": "runs/LINE-C-C7-FREEZE-CANDIDATE",
+      "files": 2,
+      "bytes": 170453
+    },
+    {
+      "dir": "runs/LINE-C-C7-FREEZE-CANDIDATE-R1",
+      "files": 2,
+      "bytes": 172640
+    },
+    {
+      "dir": "runs/LINE-C-C7-FREEZE-CANDIDATE-R2",
+      "files": 1,
+      "bytes": 113767
+    },
+    {
+      "dir": "runs/LINE-C-C7-FREEZE-CANDIDATE-R3",
+      "files": 1,
+      "bytes": 93398
+    },
+    {
+      "dir": "runs/LINE-C-C7-FREEZE-CANDIDATE-R4",
+      "files": 1,
+      "bytes": 93920
+    },
+    {
+      "dir": "runs/LINE-C-C7-PRE",
+      "files": 59,
+      "bytes": 1297253
+    },
+    {
+      "dir": "runs/LINE-C-C7-VERIFY-R1",
+      "files": 24,
+      "bytes": 3263786
+    },
+    {
+      "dir": "runs/LINE-C-C8-FINAL-FREEZE",
+      "files": 5,
+      "bytes": 522174
+    },
+    {
+      "dir": "runs/LINE-C-C8-PRE",
+      "files": 3,
+      "bytes": 2723
+    },
+    {
+      "dir": "runs/LINE-C-C8-PRE-R1",
+      "files": 23,
+      "bytes": 334580
+    },
+    {
+      "dir": "runs/LINE-C-C8-PRE-R2",
+      "files": 21,
+      "bytes": 4918215
+    },
+    {
+      "dir": "runs/LINE-C-C8-R1",
+      "files": 199,
+      "bytes": 136062276
+    },
+    {
+      "dir": "runs/LINE-C-C8-R2",
+      "files": 2,
+      "bytes": 3364
+    },
+    {
+      "dir": "runs/LINE-C-C8-REPORT-SUPPLEMENT",
+      "files": 21,
+      "bytes": 2740808
+    },
+    {
+      "dir": "runs/LINE-C-C8-TEST-ANALYSIS",
+      "files": 22,
+      "bytes": 44531560
+    },
+    {
+      "dir": "runs/LINE-C-C8-TEST-ANALYSIS-R1",
+      "files": 39,
+      "bytes": 46470612
+    },
+    {
+      "dir": "runs/LINE-C-C8-TEST-PREDICTIONS",
+      "files": 1395,
+      "bytes": 463466889
+    },
+    {
+      "dir": "runs/LINE-C-C8-UNIT-A",
+      "files": 3571,
+      "bytes": 429769976
+    },
+    {
+      "dir": "runs/LINE-C-C8-UNIT-A-R1",
+      "files": 1193,
+      "bytes": 427143036
+    },
+    {
+      "dir": "runs/LINE-C-C8-UNIT-B",
+      "files": 18,
+      "bytes": 1939254
+    },
+    {
+      "dir": "runs/LINE-C-C8-UNIT-B-R1",
+      "files": 60,
+      "bytes": 38535686
+    },
+    {
+      "dir": "runs/LINE-C-C8-UNIT-B-R2",
+      "files": 56,
+      "bytes": 119107728
+    },
+    {
+      "dir": "runs/LINE-C-C8-UNIT-C",
+      "files": 1,
+      "bytes": 3297
+    },
+    {
+      "dir": "runs/LINE-C-C8-UNIT-C1",
+      "files": 309,
+      "bytes": 133876
+    },
+    {
+      "dir": "runs/LINE-C-C8-UNIT-C1-R1",
+      "files": 12,
+      "bytes": 17359
+    },
+    {
+      "dir": "runs/LINE-C-C8-UNIT-C2",
+      "files": 12,
+      "bytes": 23172
+    },
+    {
+      "dir": "runs/LINE-C-C8-UNIT-C3",
+      "files": 2670,
+      "bytes": 41649426
+    },
+    {
+      "dir": "runs/LINE-C-C8-UNIT-C4",
+      "files": 5083,
+      "bytes": 17084627
+    },
+    {
+      "dir": "runs/LINE-C-FINAL-SUMMARY",
+      "files": 2,
+      "bytes": 8935
+    }
+  ],
+  "rebuildability": [
+    {
+      "dir": "runs/LINE-C-C0-PROTOCOL-FINAL",
+      "note": "权威协议/矩阵/SAP，不可重建（冻结原件）"
+    },
+    {
+      "dir": "runs/LINE-C-C1-EXTRACT",
+      "note": "可由 18 Encoder + 原始光谱重建（耗时），当前视为权威缓存"
+    },
+    {
+      "dir": "runs/LINE-C-C2 .. C7",
+      "note": "训练权重不可重建（随机训练）；指标可由保存概率重建"
+    },
+    {
+      "dir": "runs/LINE-C-C7-VERIFY-R1",
+      "note": "可由 C2–C7 概率与阈值重建"
+    },
+    {
+      "dir": "runs/LINE-C-C8-TEST-PREDICTIONS",
+      "note": "一次性 Test 预测，不可重建（不得重复推断）"
+    },
+    {
+      "dir": "runs/LINE-C-C8-TEST-ANALYSIS(-R1)",
+      "note": "可由预测 + draw 矩阵 + 统计核心完全重建"
+    },
+    {
+      "dir": "runs/LINE-C-C8-REPORT-SUPPLEMENT",
+      "note": "由 R1 与 B-R2 可重建（已提供为归档）"
+    },
+    {
+      "dir": "runs/LINE-C-FINAL-SUMMARY",
+      "note": "文档，人工撰写，不可自动重建"
+    }
+  ]
+}

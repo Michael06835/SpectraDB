@@ -366,3 +366,64 @@
 * Line D：在融合证据成立后进入完整结构候选与Top-k
 * Line F/G：缺失/噪声鲁棒性与实验域验证
 * Line H/I：开放集识别与可解释性
+
+## 2026-12-08
+### 完成内容
+* **Line C 协议冻结（C0）**：`line-c-v1.0` 正式冻结（`runs/LINE-C-C0-PROTOCOL-FINAL/FREEZE.json`，SHA256 `120a27cc…`），192 条实验（144 训练 / 48 评价或干预）；E1–E6 六项补正；预检 36/36、负向测试 18/18。
+* **C1 Embedding 提取**：18 个冻结模型 ×（Train 103,853 + Val 12,981）× 256 维 FP32，数据区 2,153,484,288 字节；18/18 Head Replay = 0.0。
+* **C1-R1 补强**：严格资产加载器、replay 输入校验、独立哈希重算；18/18 通过，负向测试 22/22。
+* **C2-pre 架构验收**：实现融合模型与工厂；144/144 参数量与冻结矩阵一致；门控形状、λ 同构、梯度边界、UV 遮蔽全部通过。
+* **C2 基础融合**：42 训练 Run + 30 评价条件；Shared14 concat MLP 三模态 Macro-AP 0.9838±0.0039 vs best_single(IR) 0.9613±0.0063；UVSPEC15 0.9807±0.0013 vs best_single(Raman) 0.9557±0.0005。
+* **C2-R1 统计补正**：tied-score 安全 AP 与阈值算法（598/609 阈值修正，最大 Macro-F1 +0.0029）；30 个零训练条件资产核验；2,000 次共用 scaffold bootstrap；排除 nitro 与支持度加权敏感性核对。
+* **C3/C4 动态门控**：static_weight / sample_gate / generic_attention 18 Run、label_gate 6 Run；样本级动态门控未超过静态权重（−0.0098 / −0.0081），四类门控在两个 Task 上均低于 concat MLP 3m。
+* **C5-pre / C5 化学语义路由**：修复模态遮蔽信息泄漏（被遮蔽 Embedding/投影/语义先置零、门控列置零并重归一化）；构建 semantic / matched / permutation 条件缓存；chem_label_gate 族 30 训练 + 6 推断置换；HC4 记为部分证据、独立贡献未获充分支持，HC6 因 delta_concat 为正记 NOT_APPLICABLE。
+* **工程与文档**：numpy BLAS 故障改用 torch；CHANGELOG 恢复时间正序；AGENTS/TODO/README 同步。
+### 当前进度
+C1–C5 全部完成并通过独立验收；正式训练完成 96/144；C6 未启动。
+### 下一步计划
+* 人工验收 C5 后开展 C6 辅助化学监督。
+
+## 2026-12-09
+### 完成内容
+* **C6-pre 补正**：Family4 点估计修正、Gate 坍缩按 seed 汇总、FP32 次正规数归一化、干预阈值三口径、条件资产核验与回归。
+* **C6 辅助监督**：36 Run；λ0 与 C2/C5 单头预测逐元素一致；Family5 七组 CI 跨 0。
+* **C7-PRE**：主文档整理（CHANGELOG 恢复自然日）、C6 统计/溯源补齐、严格条件加载器、遮蔽数值边界、结构库调查、C7 方案。
+* **C7**：从 `ab1e85d` 恢复结构库并核验（SHA256 `cfd5950d…`）；`concat_proj` 与 `capacity_matched_mlp` 各 6 Run；12 个遮蔽干预；HC3 未获支持、HC6 NOT_APPLICABLE；144/144 正式训练完成。
+* **C7-R1**：192 条件统一评价（2,784 条逐标签）；修正 C2 阈值来源为 C2-R1 修正资产、best_single 为 Line B 冻结阈值、MASK 不重拟合（Macro-F1 0.516335 / 0.849361 / 0.537980 / 0.702782 与上层参考一致）；性能最佳候选扩至 114 Run（Shared14 `aux_dualhead_concat λ1.0` 0.984088、UVSPEC15 `λ0.1` 0.981687）；参数按 Task+config+modalities+λ 严格取数；补齐 20 组逐标签 Bootstrap；HC1 改记 PROVISIONAL_SUPPORTED。
+* **C8-PRE-R1**：交付**可执行** C8 管线（`training/line_c/c8_pipeline.py`：guard-test / encoders / synthetic / validation-replay / stats-sanity）；严格授权门禁（正式 FROZEN + 结构完整 + 批准凭证绑定 freeze SHA，伪造/空白/错绑一律拒绝）；18 个冻结 Encoder 真实源谱小批量前向 18/18；合成端到端 36 配置；**180 条件真实 Validation 回放**（worst |Δ| 5.04e-6，174/180 ≤1e-6，6 个 permuted_infer 差异归因 GPU 归约非确定性并登记 WARN）；统计 20 draw sanity；Line B 六份阈值经 LF 规范化核验（原始字节为 CRLF 差异）；C2 42 模型统一 20000 行 Train 诊断补充；候选冻结 R2 生成。未访问 Test。
+* **C8-PRE-R2**：交付正式执行程序 `c8_runner.py`（run-test / run-validation 同一核心），含严格授权门禁（144 唯一模型、180 唯一条件、12 排除、依赖与逐 checkpoint 哈希、批准人/时间/范围/绑定 SHA）；Test 数据适配器（multimodal complete split、18 Encoder 全量 FP32、semantic/matched/split 内 permutation）；180 条件 Validation 全链路（180/180，双阈值与来源哈希落盘）；Family1–5 + HC3 共 40 项 20-draw 回归（40/40）；六置换条件 CPU+batch4096 精确复现（最大差 0.0，确认此前 GPU 5.04e-6 为跨设备差异）；5 类授权负向拒绝；候选冻结 R3。真实 Test 未执行。
+* **C8-R1 修复**：新增 `c8_eval.py`（评价适配器、严格阈值解析、三 Seed 家族、split 内 scaffold bootstrap、递归依赖守卫）；修正 BUG-05（三 Seed 平均，concat_mlp_3m−best_single = 0.022486054782191345 / 0.024995719588401927 与参考一致）、BUG-01/02（双 split 同长度测试通过，无跨 split 回退）；BUG-04 阈值指标仅 178/180 与 C7-R1 一致（worst 9.03e-5）、BUG-06 Test bootstrap 未执行，**C8 暂不具备启动条件**。
+### 当前进度
+C1–C7 完成；C7-R1 与 C8-PRE-R2 完成；C8-R1 修复已交付但 BUG-04/06 未关闭；正式训练 144/144；候选冻结 R4 待独立验收；真实 Test 未执行。
+### 下一步计划
+* 等待独立验收 C8-PRE-R2 与候选冻结 R3；经人工批准写入正式 FREEZE 并启动 C8 一次性 Test 评价。
+
+## 2026-12-10
+### 完成内容
+* **C8 工作单元 A**：`c8_runner.py` 集成参考实现（EncoderAsset/SemanticAsset/SplitAdapter/forward_model/infer_condition/run_core），模态键统一 `ir/raman/uvvis`，实现真实 Validation 适配器、R4 只读 load_model、双阈值 consume 与 CLI；`run-test` 明确禁用。
+* **实际回归**：合成双 split 180/180 ×2、负向测试 4/4 拒绝；Validation 180/180 实际推断；可解析历史概率最大差 **0.0**，Macro-AP 与 C7-R1 一致（~1e-9）；两个边界样本概率精确复现（0.8016852736473083 / 0.7474280595779419，均在阈值下）。
+* **遗留**：双阈值 Macro-F1 有 144 条与 C7-R1 相差（最大 4.93e-3），疑为阈值标签键序映射，登记为未关闭问题；150 条历史概率路径待对照脚本补齐。
+### 当前进度
+C1–C7 完成并通过验收；C8 工作单元 A 集成完成、F1 双阈值一致性待修（FAIL 子项）；正式训练 144/144；真实 Test 未执行。
+### 下一步计划
+* 工作单元 B：定位阈值键序/标签映射，完成 180/180 双阈值指标一致；补齐历史概率对照。
+* 工作单元 C 与 Bootstrap/统计家族/授权守卫完成后，再提交独立验收。
+
+## 2026-12-12
+### 完成内容
+* **C8 正式冻结**：`runs/LINE-C-C8-FINAL-FREEZE/FROZEN.json`（SHA `584b4151…`，元数据修正仅新增 created_at）；616 项资产、144/180/12 ID、180 阈值映射；6 份 UVSPEC15 Encoder config 缺失与三项光谱首次基线如实登记。
+* **正式 Test 一次性预测**：`runs/LINE-C-C8-TEST-PREDICTIONS`（12,981 分子、180 main、36 aux、72 gate、18 Encoder、180 阈值、2,853 Scaffold、2000×2853 draw）；一次性锁保留。
+* **Test 统计修正**：修复 Scaffold 索引映射（`scaffold_ids[scaff_idx]`），重算 180×2000；Shared14 Macro-AP 有效 1734/2000（UNSTABLE），UVSPEC15 2000/2000；首 draw 与上层参考一致（1e-16），点估计不变。
+* **最终报告**：T1–T10、S1、HC1–HC6、C6-AUX（含 Test 辅助头 36 条）与 UVSPEC15 Encoder 对照；HC1 Shared14 记 PROVISIONAL（UNSTABLE CI）、UVSPEC15 SUPPORTED；HC3 未支持；HC6 NOT_APPLICABLE。
+* **Line C 总结报告**：`runs/LINE-C-FINAL-SUMMARY/LINE_C_SUMMARY.md`（C0–C8）。
+* **补充包缺失**：`LINE-C-C8-REPORT-SUPPLEMENT.zip` 本地未找到，登记 BLOCKED_MISSING_ARCHIVE，未伪造执行记录。
+* **补充包导入**：`LINE-C-C8-REPORT-SUPPLEMENT.zip`（19 份，SHA 19/19 一致）导入 `runs/LINE-C-C8-REPORT-SUPPLEMENT/`；补齐 T1/T6/T7/T8/T9/T10(Validation)/S1 与 **Test** UVSPEC15 原始 IR/Raman 对照（Raman−IR +0.00512，CI [−0.00117, +0.01526]，描述性）。
+* **文档勘误与归档准备**：AGENTS/README/TODO 更新为 C0–C8 完成状态（Test 一次性、FORMAL_TEST_EXPLORATORY）；LINE_C_SUMMARY 修正补充包状态（19/19 已导入）、129,817/129,815 口径、562/616 依赖清单版本、Test 措辞与 T8 来源；FINAL_REPORT 指向补充资产并补全 HC6 delta_chem。
+* **最终整理**：主文档修正过期状态（README 的 C8 结果移入 Line C 节、下一步改为待人工确定）；TODO 更正 HC3 表述与 Step 1 状态；LINE_C_SUMMARY 三处 CI 按修正版 CSV 更新；FINAL_REPORT 标注补充资产为权威引用；外部备份迁入 `archive/2026-12-12/line-c-backup/` 并补齐四份文档、总结报告与白名单；Git 白名单排除合成中间目录与旧错误统计版本。
+* **一致性修正**：README 状态日期与边界描述更新（C0–C7 Validation-only、C8 已完成一次性 Test）；C8 表注明三 Seed 平均 Macro-AP；LINE_C_SUMMARY 六项 Test 对照按 `contrast_summary.csv` 重写（含 Shared14 sample−capacity 修正）；白名单排除 `cache/line_c/conditions/manifest.json`；备份同步九份文件。
+* 完成 Line C 最终报告引用勘误、模型参数量补齐、README 总结报告入口及归档记录同步；科研结果与冻结资产未改变。
+### 当前进度
+Line C（C0–C8）科研计算、正式 Test 预测、修正版统计与最终报告完成，独立验收 PASS；下一阶段路线待人工确定。
+### 下一步计划
+* 人工确认最终归档（本轮不 commit / 不 push）；
+* 决定下一阶段（Line D 或外部域迁移）后再启动训练；不自行启动新训练。

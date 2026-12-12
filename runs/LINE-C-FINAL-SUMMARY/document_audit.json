@@ -1,0 +1,18 @@
+{
+  "schema": "line-c/final/document-audit/v1",
+  "dates": 30,
+  "unique_sorted": true,
+  "today_subheads": [
+    "### 完成内容",
+    "### 当前进度",
+    "### 下一步计划"
+  ],
+  "history_blob": "417a6cbc12d4efc7b663b58f782e0ffe2ce38289",
+  "history_ok": true,
+  "files": {
+    "CHANGELOG.md": "eddac8d2551ac74022c56d1eccf3f6bbdbb7e3fe305b3715a28cd524513414ec",
+    "AGENTS.md": "50877f9c5daa78355cfd0435c1a4a0ffa6ff5a6cb8d06f5da437f57e5e37f3c4",
+    "TODO.md": "8780f4718d848ca746bfa0edf4d2edad2cc52de5495f15d7aeb029c9054414df",
+    "README.md": "453d87e4988f92f502e4648e4311ea2ed1db528be89a299cd0faa55cc8571dfc"
+  }
+}

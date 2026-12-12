@@ -1,0 +1,31 @@
+{
+  "schema": "line-c/c8/freeze-acceptance/v1",
+  "frozen_sha256": "584b415184e06dc16f32a40d5858516f57af0d7695771da013b6369e042904d5",
+  "dependency_manifest_sha256": "f010fdcc3d366e3751084759828ffd685763c7e30cec6eede343e81d4ff91a61",
+  "candidate_sha256": "d381c6755cc01f4a252f8008bb93ac483eb344616e8378414bfc34506c8aaa39",
+  "counts": {
+    "total": 616,
+    "verified": 595,
+    "trusted": 21,
+    "blocked": 0,
+    "missing": 0
+  },
+  "checks": {
+    "assets_verified": true,
+    "blocked_zero": true,
+    "missing_zero": true,
+    "duplicates_zero": true,
+    "c1_manifests_18": true,
+    "row_index_36": true,
+    "code_sha_synced": true
+  },
+  "note": "正式模型资产冻结；未生成 Test 批准、未创建执行锁、未读取 Test",
+  "metadata_correction": {
+    "previous_frozen_sha256": "a1d37e630985bafcb0edd380f3f5e3e8e5605cff664e729ef1f2f0aeeb6e7ab5",
+    "historical_copy": "runs\\LINE-C-C8-FINAL-FREEZE\\FROZEN_v1_a1d37e630985.json",
+    "change": "仅新增 created_at（等于原 frozen_at），其余内容逐字段不变",
+    "verified_diff_keys": [
+      "created_at"
+    ]
+  }
+}

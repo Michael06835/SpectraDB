@@ -1,0 +1,262 @@
+{
+  "schema": "line-c/c0-b/final-freeze/v1",
+  "protocol_version": "line-c-v1.0",
+  "status": "FROZEN",
+  "frozen": true,
+  "approved_at": "2026-12-08T00:15:20.688753+08:00",
+  "approval": {
+    "approved_by": null,
+    "approval_source": "human instruction 2026-12-08: C0-B-R2 independent acceptance and conditional approval to freeze (approver name intentionally not recorded)",
+    "note": "未记录批准者姓名；批准来源为人类指令，由本脚本原样登记，不推断、不伪造。",
+    "acceptance_conditions": [
+      "C0-A/R1 条件性通过，资产审计阶段结束",
+      "8/8 C0-B 协议产物 SHA256 一致；FREEZE SHA256 一致",
+      "12/12 归档恢复文件、6/6 派生配置、10/10 已登记工具脚本一致",
+      "矩阵重生成字节级一致；预检 25/25 PASS；负向测试 12/12 PASS",
+      "144 个训练 run 的预算与主模型/统计方案通过设计审查",
+      "本轮补正（E1–E6）完成后须重新预检与负向测试，全部通过方可冻结"
+    ]
+  },
+  "protocol_artifacts": {
+    "protocol": {
+      "path": "line_c_protocol_v1.0_DRAFT.md",
+      "sha256": "82010e4fa3107f94b1787dbc0357de4161bbc0ea467b97385d054bd489923137",
+      "bytes": 21452
+    },
+    "matrix": {
+      "path": "experiment_matrix.csv",
+      "sha256": "84a4e1a768a7fa39d2e44d72b05b4555f59871867a75b2ba97dd1f7f1e30f831",
+      "bytes": 76990
+    },
+    "hypotheses": {
+      "path": "hypothesis_registry.json",
+      "sha256": "fe8a82ad9e86c3fce383d7f0349004ae460dd35e5dd7e9131ce3895a9780fd69",
+      "bytes": 10734
+    },
+    "sap": {
+      "path": "statistical_analysis_plan.md",
+      "sha256": "5c3834b1cfb0f709e71c06490532e2d89a1cf02f89d5f7bdfc7b9cbe2af38eed",
+      "bytes": 10075
+    },
+    "c1_checklist": {
+      "path": "c1_acceptance_checklist.md",
+      "sha256": "9042b9a43fa765eb26e93e55e93f6255417bd0ea5a9c12ea8379dbce822f0855",
+      "bytes": 7519
+    },
+    "asset_resolution": {
+      "path": "asset_resolution_report.md",
+      "sha256": "b33896cfe93436153afecfcff4b921ff52d140b2fd9f637a695be2fe6ba9c332",
+      "bytes": 4835
+    },
+    "correction": {
+      "path": "c0_a_correction_report.md",
+      "sha256": "a8efb162acde8ad32ad61e69f4a4dc8b022792836a85bab97e300b98948679f2",
+      "bytes": 3608
+    },
+    "architecture": {
+      "path": "architecture_specification.md",
+      "sha256": "c29a281b8544ac7bbb19bb421efa02c86f9c9c0c9cc345a6570f177ab16d7dc4",
+      "bytes": 18424
+    },
+    "test_boundary": {
+      "path": "test_boundary_statement_v2.json",
+      "sha256": "9620e74fae351f57b29034f0fb58b360a431a3382cbe627c2d789afd7d3134cb",
+      "bytes": 3240
+    },
+    "diff": {
+      "path": "draft1_to_draft2_diff.md",
+      "sha256": "780546e0354f45151ae54171c2102842fe2f83de2584d3487f85ffe3f8e071ec",
+      "bytes": 5996
+    },
+    "dependency_registry": {
+      "path": "experiment_dependency_registry.json",
+      "sha256": "1601da96f8dbfaf66e0ff22d56eb790e0fa53002751afcc7c5a25ab92557dd18",
+      "bytes": 30114
+    },
+    "final_errata": {
+      "path": "final_errata.md",
+      "sha256": "8c90af49d9fc36ef7db87009ead881991aa945cbc4789b2e51015ccdcb9b43c4",
+      "bytes": 7196
+    }
+  },
+  "final_errata": {
+    "path": "final_errata.md",
+    "sha256": "8c90af49d9fc36ef7db87009ead881991aa945cbc4789b2e51015ccdcb9b43c4"
+  },
+  "draft2_source": {
+    "dir": "runs/LINE-C-C0-PROTOCOL-R2",
+    "files": [
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/_matrix_summary.json",
+        "sha256": "1dc0ac00233985f59881324c717c6a9da2058d1c5829dbbe9b74d3570341a3c2",
+        "bytes": 557
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/architecture_specification.md",
+        "sha256": "7b5a94aa5be921ffe6c5f300441c96133f5c2feff1234ad837c8cbc3e77b30f7",
+        "bytes": 13823
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/asset_resolution_report.md",
+        "sha256": "789dad25cf300014f11d0d5a0965b4e9653fa3e391b353c542a03556cd4d2c78",
+        "bytes": 4718
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/c0_a_correction_report.md",
+        "sha256": "fd5fd7f27cb16be1758258432c1b4397310c757b28e193f9fa917afa689b44a9",
+        "bytes": 3521
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/c1_acceptance_checklist.md",
+        "sha256": "ad7ebf05d78e771f2ca7dfeaf8ab421cfc55549c20b786c241465ed0bf246bf6",
+        "bytes": 7041
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/draft1_to_draft2_diff.md",
+        "sha256": "780546e0354f45151ae54171c2102842fe2f83de2584d3487f85ffe3f8e071ec",
+        "bytes": 5996
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/experiment_dependency_registry.json",
+        "sha256": "9a4c8945e9461822ccb72e2c9d38b4164b221f2259cb98cc5fb09fa6b043b2a1",
+        "bytes": 24516
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/experiment_matrix.csv",
+        "sha256": "c6388b9ee46b5cfaa7eb79104be3e448e521c3f3c3a16a516fa072bd29b05b96",
+        "bytes": 77176
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/FREEZE_CANDIDATE.json",
+        "sha256": "e12d1ef7217fafac1410fb2de4a6037fabd3f3d081068ee39efae8fe1e3ef3f1",
+        "bytes": 4768
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/hypothesis_registry.json",
+        "sha256": "b50e2ffa494a813492a45a7cfa0d682ad532c86659c8135b22320d213cd28939",
+        "bytes": 9491
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/line_c_protocol_v1.0_DRAFT.md",
+        "sha256": "e3835c06882ab8f2b2b35ad0f58fc90918a36310d44037b62e519d30320c5a0d",
+        "bytes": 17200
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/negative_test_results.json",
+        "sha256": "00fe50ad773faddb0c9a38b5d7e926389198d1cfcd09add3fab806ac579a7f88",
+        "bytes": 3358
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/protocol_preflight.json",
+        "sha256": "fbceeee290997ebab1add503926359161c2094d7759987c3c889fd67fe345c0a",
+        "bytes": 10789
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/statistical_analysis_plan.md",
+        "sha256": "c5d18ad3d7f18983255da9fb25a287d53b7ca0245f0b3e75a0c3204ba207fc06",
+        "bytes": 8816
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/test_boundary_statement_v2.json",
+        "sha256": "f83f3ff83ccbd113f0dda02352d5b6fd5c9cf1a519833e3812ae473ca16942c0",
+        "bytes": 3183
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/tools/build_dependency_registry.py",
+        "sha256": "10ab11e82dadd65ef7cf3428ef8b5376f675ba1465337c0dfb107fa9030ea503",
+        "bytes": 8198
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/tools/build_experiment_matrix.py",
+        "sha256": "de7639d9ffbffdd6f78b8b04c919bf4c363305ae1ad63ffcac0bf4b447d029f5",
+        "bytes": 19447
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/tools/negative_tests.py",
+        "sha256": "69d3c2fd46efd4051ba51b0e616919e806f719d6f3068f77c72abaf23a900a25",
+        "bytes": 7523
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/tools/protocol_preflight.py",
+        "sha256": "2c0f892a3c51a70c1c7237d62d799167dcbb3b5c973cdd24d6fb03f7b53760fd",
+        "bytes": 34249
+      }
+    ]
+  },
+  "dependency_registry": {
+    "path": "experiment_dependency_registry.json",
+    "sha256": "1601da96f8dbfaf66e0ff22d56eb790e0fa53002751afcc7c5a25ab92557dd18"
+  },
+  "preflight": {
+    "path": "protocol_preflight.json",
+    "sha256": "6a4bd0348bcdb4901bdcda71cb0b0bc754e765367007d4c4fe9bf55bb72a325e",
+    "summary": {
+      "PASS": 36
+    },
+    "n_checks": 36
+  },
+  "negative_tests": {
+    "path": "negative_test_results.json",
+    "sha256": "79d8eafa3f7b5e05e558f1ec93beb91103683efd9bdfe71cab199bcdc14c8d7c",
+    "n_tests": 18,
+    "n_pass": 18
+  },
+  "line_b_freeze": {
+    "commit": "ab1e85dd0274e803bae074fc19acce47f6feb142",
+    "freeze_sha256": "65a84959356a9a1f7a6e1d6434449f607c75a4c224a17450f3345ba25bb92a0c",
+    "resolvable_via": "archive/line-b-2026-11-20 + verified R1 copy"
+  },
+  "eol_hash_rules": {
+    "binary_assets": "byte-level SHA256 only; CRLF normalization forbidden",
+    "model_text_sidecars": {
+      "paths": "prediction_manifest / optimal_thresholds / calibration_manifest",
+      "count": 54,
+      "hash_basis": "lf_git_blob",
+      "verification": "git show bytes; raw SHA256 must equal FREEZE"
+    },
+    "line_b_protocol": {
+      "path": "docs/experiments/line_b_protocol_draft.md",
+      "hash_basis": "crlf_working_tree",
+      "verification": "lf->crlf normalized SHA256 equals FREEZE protocol_sha256"
+    },
+    "evidence": "runs/LINE-C-C0-AUDIT-R1/archive_text_hash_convention.json"
+  },
+  "budget": {
+    "n_total": 192,
+    "n_trained": 144,
+    "n_eval_only": 48,
+    "trained_by_phase": {
+      "C2": 42,
+      "C3": 18,
+      "C4": 6,
+      "C5": 30,
+      "C6": 36,
+      "C7": 12
+    },
+    "by_role": {
+      "control": 54,
+      "diagnostic": 12,
+      "negative_control": 6,
+      "primary": 108,
+      "secondary": 12
+    }
+  },
+  "stage_gates": {
+    "C1": "c1_acceptance_checklist.md A1-A11 全通过（含 18/18 replay <= 1e-6）",
+    "C2": "C1 PASS + C2-pre CPU 架构实例化验收（参数量/形状/容量匹配）",
+    "C7": "模型冻结（权重+阈值+代码+评估清单）",
+    "C8": "Test 仅导出一次；结论 exploratory/post-hoc"
+  },
+  "next_step": "C1 (embedding extraction + head replay)",
+  "not_yet_done": [
+    "C1",
+    "C2-pre",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8"
+  ]
+}
