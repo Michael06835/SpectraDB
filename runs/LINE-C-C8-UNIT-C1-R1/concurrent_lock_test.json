@@ -1,0 +1,19 @@
+{
+  "case": {
+    "case": "concurrent unified entry",
+    "expected": "one success one rejection",
+    "actual": [
+      {
+        "stdout": "ok",
+        "stderr": "",
+        "returncode": 0
+      },
+      {
+        "stdout": "rejected: execution lock already claimed",
+        "stderr": "",
+        "returncode": 0
+      }
+    ],
+    "passed": true
+  }
+}

@@ -1,0 +1,3 @@
+# C8 C-4 Report (final integration, CANDIDATE)
+
+- dependency manifest: 520 assets, 499 verified, 18 trusted historical, 3 blocked, 0 missing.\n- generic adapter split into build_assets_from_arrays (shared by synthetic and future Test);\n- fusion inference device fixed to cuda for 144 trained conditions, cpu for 6 permuted_infer;\n- thresholds parsed via R8.parse_thresholds with registry SHA check;\n- minimal regression: 2 splits x 180 conditions, B=20, 180 main / 36 aux / 72 gate, COMPLETED;\n- real execution entry refused without synthetic approval;\n- candidate status CANDIDATE_PENDING_INDEPENDENT_REVIEW (not FROZEN);\n- blockers: raw spectra test-row hashes, run-test branch, formal FROZEN/approval.\n

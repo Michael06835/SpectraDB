@@ -1,0 +1,49 @@
+{
+  "schema": "line-c/c8-pre-r2/document-audit/v1",
+  "before": {
+    "CHANGELOG.md": {
+      "sha256": "678ef57271bf1b78642e501a7d72485adbf6d58845bb8cf9b180bd083dfd62fb",
+      "bytes": 29191
+    },
+    "AGENTS.md": {
+      "sha256": "3eceac7de81f16e5f9be9bb8fed996445c7d7fbe3206b2be33958da6095e1799",
+      "bytes": 21589
+    },
+    "TODO.md": {
+      "sha256": "4d3e3eff6ab0cf4231f16bfd11814a094e16e3e95bf38b0e090f94db07360d8a",
+      "bytes": 15236
+    },
+    "README.md": {
+      "sha256": "9ad8f5237507898c43f7bd1e1c29982f4ed0a2eb43f3264a69691606b3ff5724",
+      "bytes": 12533
+    }
+  },
+  "after": {
+    "CHANGELOG.md": {
+      "sha256": "f8d3789344eba130db2c7ab55ca3351cdb1d4637bd35ed0ff8764939c4409e50",
+      "bytes": 29884
+    },
+    "AGENTS.md": {
+      "sha256": "cbce4f6677ec857df0c130185ecc6cb227b6316af06e6e632cd8a6276e4d4687",
+      "bytes": 21616
+    },
+    "TODO.md": {
+      "sha256": "61f68f153a587a211796a2be4e17e7a12f6bbde75ccb168d91805c753681f768",
+      "bytes": 15367
+    },
+    "README.md": {
+      "sha256": "3e8a00a3229bb61c85222386151dff8c6a18f86b574ba236beec93be0d0c7549",
+      "bytes": 12545
+    }
+  },
+  "dates": 28,
+  "dates_unique_sorted": true,
+  "subheads": [
+    "### 完成内容",
+    "### 当前进度",
+    "### 下一步计划"
+  ],
+  "subheads_unique": true,
+  "history_blob": "417a6cbc12d4efc7b663b58f782e0ffe2ce38289",
+  "history_ok": true
+}

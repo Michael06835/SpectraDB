@@ -1,0 +1,238 @@
+{
+  "schema": "line-c/c0-b-r2/negative-tests/v1",
+  "n_tests": 18,
+  "n_pass": 18,
+  "results": [
+    {
+      "test": "empty_matrix",
+      "expected_fail_check": "PF-02",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-02",
+        "PF-03",
+        "PF-04",
+        "PF-05",
+        "PF-06",
+        "PF-07",
+        "PF-08",
+        "PF-09",
+        "PF-10",
+        "PF-11",
+        "PF-12",
+        "PF-13",
+        "PF-15",
+        "PF-20",
+        "PF-22",
+        "PF-23",
+        "PF-25",
+        "PF-26",
+        "PF-29",
+        "PF-30",
+        "PF-31",
+        "PF-32"
+      ],
+      "pass": true
+    },
+    {
+      "test": "missing_task_seed_combo",
+      "expected_fail_check": "PF-05",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-05",
+        "PF-06",
+        "PF-20",
+        "PF-32"
+      ],
+      "pass": true
+    },
+    {
+      "test": "matched_equals_chem_condition",
+      "expected_fail_check": "PF-11",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-11",
+        "PF-20"
+      ],
+      "pass": true
+    },
+    {
+      "test": "aux_task_equals_main",
+      "expected_fail_check": "PF-12",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-12",
+        "PF-20",
+        "PF-28"
+      ],
+      "pass": true
+    },
+    {
+      "test": "missing_lambda0_control",
+      "expected_fail_check": "PF-12",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-06",
+        "PF-12",
+        "PF-20",
+        "PF-26",
+        "PF-31",
+        "PF-32"
+      ],
+      "pass": true
+    },
+    {
+      "test": "tampered_trainable_params",
+      "expected_fail_check": "PF-15",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-11",
+        "PF-15",
+        "PF-20"
+      ],
+      "pass": true
+    },
+    {
+      "test": "duplicate_experiment_id",
+      "expected_fail_check": "PF-02",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-02",
+        "PF-20"
+      ],
+      "pass": true
+    },
+    {
+      "test": "missing_hc6_bimodal",
+      "expected_fail_check": "PF-13",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-06",
+        "PF-13",
+        "PF-20",
+        "PF-32"
+      ],
+      "pass": true
+    },
+    {
+      "test": "tampered_protocol_hash",
+      "expected_fail_check": "PF-20",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-20"
+      ],
+      "pass": true
+    },
+    {
+      "test": "injected_significance_language",
+      "expected_fail_check": "PF-18",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-18"
+      ],
+      "pass": true
+    },
+    {
+      "test": "c6_missing_semantic_source",
+      "expected_fail_check": "PF-25",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-20",
+        "PF-25",
+        "PF-27",
+        "PF-28"
+      ],
+      "pass": true
+    },
+    {
+      "test": "c6_lambda_profile_mismatch",
+      "expected_fail_check": "PF-26",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-20",
+        "PF-25",
+        "PF-26",
+        "PF-27"
+      ],
+      "pass": true
+    },
+    {
+      "test": "attention_shape_wrong",
+      "expected_fail_check": "PF-29",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-20",
+        "PF-29"
+      ],
+      "pass": true
+    },
+    {
+      "test": "missing_uv_mask_diagnostic",
+      "expected_fail_check": "PF-30",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-20",
+        "PF-30",
+        "PF-32"
+      ],
+      "pass": true
+    },
+    {
+      "test": "missing_c6_lambda0_pair",
+      "expected_fail_check": "PF-31",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-06",
+        "PF-12",
+        "PF-20",
+        "PF-26",
+        "PF-31",
+        "PF-32"
+      ],
+      "pass": true
+    },
+    {
+      "test": "dependency_path_unresolvable",
+      "expected_fail_check": "PF-33",
+      "expected_status": "FAIL",
+      "observed_status": "FAIL",
+      "all_fails": [
+        "PF-33"
+      ],
+      "pass": true
+    },
+    {
+      "test": "hard_fail_blocks_freeze",
+      "expected": {
+        "exit_code": 2,
+        "freeze_written": false
+      },
+      "observed": {
+        "exit_code": 2,
+        "freeze_written": false
+      },
+      "pass": true
+    },
+    {
+      "test": "healthy_control_no_fail",
+      "expected_fail_check": null,
+      "observed_status": "PASS",
+      "all_fails": [],
+      "pass": true
+    }
+  ]
+}

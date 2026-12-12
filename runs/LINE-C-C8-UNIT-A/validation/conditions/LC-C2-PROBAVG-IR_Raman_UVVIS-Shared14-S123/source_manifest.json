@@ -1,0 +1,15 @@
+{
+  "schema": "line-c/c8/condition/v1",
+  "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-Shared14-S123",
+  "split": "val",
+  "task": "Shared14",
+  "seed": 123,
+  "config": "none_prob_average",
+  "modalities": "IR+Raman+UVVIS",
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "cecf19fa0bfc760ce0bb568a7b22c9c299bef0cd4a03c58219bb848ed865e509",
+  "probs_sha256": "c061a7dacefdc6ced00eebcfa64fabf2393aa0afc117b7368183041a1c3ac3f6",
+  "threshold_source": "runs/LINE-C-C2-VERIFY-R1/corrected_thresholds/PROBAVG_IR_Raman_UVVIS_Shared14_S123.json",
+  "device": "cpu",
+  "created_at": "2026-12-10T16:02:37.123180+08:00"
+}

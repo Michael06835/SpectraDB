@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S123",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "config": "capacity_matched_mlp",
+  "device": "cuda",
+  "probs_sha256": "252a6e7c439aa187ae5be9b23f34e3c71d8f77aa00835cefe108ec29d2eadfaf",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "4109a6f91392b086ed0260ec21e0f5415e8d4369d9b216027a7eec838702f383"
+}

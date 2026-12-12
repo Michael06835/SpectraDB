@@ -1,0 +1,8 @@
+id,definition,evidence,provisional
+HC1,融合优于 best_single,concat_proj−best_single +0.0216/+0.0229，CI 下界 > 0,PROVISIONAL_SUPPORTED（两 Task）
+HC2,UV 增量/负迁移,concat MLP +0.0031/+0.0037；linear +0.0037/+0.0045；probavg −0.0026/−0.0067,三个配置分别报告；方向不一致
+HC3,动态门控优于容量匹配 MLP,sample_gate−capacity_matched_mlp −0.0116/−0.0117，CI 不含 0,NOT SUPPORTED（探索性容量对照）
+HC4,化学语义独立贡献,vs matched/permuted_train CI 跨 0；permuted_infer 为正,部分证据，独立贡献未获充分支持
+HC5,Gate 与化学证据一致,逐 Seed 相关弱且方向不一致,描述性证据，非工程门槛
+HC6,化学语义缓解负迁移,两 Task delta_concat 均为正,NOT_APPLICABLE
+C6-AUX,辅助监督主任务增益,Family5 7/8 CI 跨 0,未获稳定主增益

@@ -1,0 +1,16 @@
+{
+  "schema": "line-c/c8/predictions/v1",
+  "summary": {
+    "n_main": 180,
+    "n_aux": 36,
+    "n_gate": 72,
+    "n_encoders": 18,
+    "rows": 24
+  },
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "device_policy": {
+    "trained": "cuda",
+    "permuted_infer": "cpu",
+    "frozen_probs": "n/a"
+  }
+}

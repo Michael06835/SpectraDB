@@ -1,0 +1,19 @@
+{
+  "schema": "line-c/c7/structure-library-identity/v1",
+  "n_rows": 129817,
+  "row_index_is_bijection": true,
+  "columns_ok": true,
+  "manifest_missing_or_smiles_mismatch": 0,
+  "mismatch_examples": [],
+  "unknown_group_names": [],
+  "label_rebuild": {
+    "encoding": "';' separated group names",
+    "train_exact_match": true,
+    "val_exact_match": true,
+    "n_train": 103853,
+    "n_val": 12981
+  },
+  "scaffold_note": "结构库无 scaffold 列；scaffold 由权威 manifest 提供，本报告仅核验 row_index/SMILES 身份对齐",
+  "test_not_read": true,
+  "all_pass": true
+}

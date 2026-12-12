@@ -1,0 +1,100 @@
+{
+  "tmp_dir": "C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\c0b_selftest_zx8uggqu",
+  "n_tests": 10,
+  "n_pass": 10,
+  "results": [
+    {
+      "test": "tamper_precondition",
+      "expected": true,
+      "observed": true,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "tamper_detected",
+      "expected": "HASH_MISMATCH",
+      "observed": "HASH_MISMATCH",
+      "pass": true,
+      "detail": {
+        "path": "C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\c0b_selftest_zx8uggqu\\bin.npy",
+        "expected_sha256": "c709faa7d08bbfafc87e29d350f3947c9b7b2ec5a498f2dcfda45fe87435a383",
+        "expected_size_bytes": 256,
+        "allow_eol": false,
+        "exists": true,
+        "size_bytes": 256,
+        "size_match": true,
+        "raw_sha256": "6f0af7fb4980586d6431511e380401f43c683a7e3ccc7e26b77538a8af031a69",
+        "has_crlf": false,
+        "raw_match": false,
+        "normalized_sha256": null,
+        "match": false,
+        "match_kind": "mismatch",
+        "status": "HASH_MISMATCH"
+      }
+    },
+    {
+      "test": "missing_detected",
+      "expected": "MISSING",
+      "observed": "MISSING",
+      "pass": true,
+      "detail": {
+        "path": "C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\c0b_selftest_zx8uggqu\\nope.bin",
+        "expected_sha256": "deadbeef",
+        "expected_size_bytes": 1,
+        "allow_eol": false,
+        "exists": false,
+        "status": "MISSING",
+        "match": false
+      }
+    },
+    {
+      "test": "index_misalignment_detected",
+      "expected": false,
+      "observed": false,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "index_equal_control",
+      "expected": true,
+      "observed": true,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "label_permutation_detected",
+      "expected": false,
+      "observed": false,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "label_identity_control",
+      "expected": true,
+      "observed": true,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "existing_output_refused",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "unregistered_text_not_normalized",
+      "expected": "mismatch",
+      "observed": "mismatch",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "registered_text_normalized",
+      "expected": "eol_normalized",
+      "observed": "eol_normalized",
+      "pass": true,
+      "detail": {}
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "line-c/c7/acceptance/v1",
+  "checked_at": "2026-12-09T01:39:33.190081+08:00",
+  "checks": {
+    "all_trained_144": true,
+    "c7_trained_12": true,
+    "c7_intervention_12": true,
+    "all_checkpoints_exist": true,
+    "params_match_matrix": true,
+    "intervention_assets": true,
+    "gate_values_valid": true,
+    "c8_inventory_180": true,
+    "c8_ids_match": true,
+    "validation_only_12": true,
+    "validation_only_ids_match": true,
+    "bootstrap_2000_2852": true,
+    "draw_sha": true,
+    "structure_library_restored": true,
+    "freeze_candidate_pending": true,
+    "freeze_unchanged": true,
+    "no_c8_access": true
+  },
+  "counts": {
+    "trained": 144,
+    "c7_trained": 12,
+    "c7_intervention": 12,
+    "c8": 180,
+    "validation_only": 12
+  },
+  "status": "PASS"
+}

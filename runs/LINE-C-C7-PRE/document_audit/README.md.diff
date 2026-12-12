@@ -1,0 +1,37 @@
+--- README.md.before
++++ README.md.after
+@@ -1,3 +1,3 @@
+-# 最后更新时间：2026-12-08 (UTC+8)
++# 最后更新时间：2026-12-09 (UTC+8)
+ 
+ # SpectraDB
+@@ -90,5 +90,5 @@
+ 10. Raman 同构 BN 审计与 24 条件消融（已完成，2026-11-16）
+ 11. 三模态信息画像与模态对比（Line B，B0–B5 已完成并归档）
+-12. Chemistry-aware多模态融合（Line C：协议已冻结；C1–C6 已完成；C7 未启动）
++12. Chemistry-aware多模态融合（Line C：C1–C6 已完成并通过独立验收，正式训练 132/144；C7-PRE 完成，C7 正式实验与 C8 未启动）
+ 13. 完整结构候选与Top-k
+ 14. 实验域数据（NIST、API-Raman）验证与微调
+@@ -109,5 +109,5 @@
+ ## 项目状态
+ 
+-> 最后同步 2026-12-08，Line C 协议 `line-c-v1.0` 已冻结；C1、C1-R1、C2-pre、C2、C2-R1 完成；C3（18 run）与 C4（6 run）已完成并联合评价（`runs/LINE-C-C3-C4-ANALYSIS/`）；C5-pre 与 C5（30 训练 + 6 推断置换）完成（`runs/LINE-C-C5-ANALYSIS/`）；C6-pre 与 C6（36 双头辅助监督 run）完成（`runs/LINE-C-C6-ANALYSIS/`）；C7 及之后阶段尚未启动。
++> 最后同步 2026-12-09，Line C 协议 `line-c-v1.0` 已冻结；C1–C6 已完成并通过独立验收（正式训练 132/144）；C7-PRE 完成（`runs/LINE-C-C7-PRE/`）；C7 正式实验与 C8 尚未启动。
+ 
+ ### 单模态基线（IR/Raman 2026-08 冻结；UV-Vis corrected 2026-11-18；阈值 0.5，三随机种子 Mean）
+@@ -174,12 +174,12 @@
+ - **C3/C4（Validation-only）**：static_weight 0.9803 / 0.9765、sample_gate 0.9705 / 0.9684、generic_attention 0.9764 / 0.9714、label_gate 0.9801 / 0.9658（Shared14 / UVSPEC15 Macro-AP）；动态门控未超过静态权重与 concat MLP，HC3 待 C7 完成（`runs/LINE-C-C3-C4-ANALYSIS/`）。
+ - **C5（Validation-only）**：chem_label_gate 0.9812 / 0.9623（Shared14 / UVSPEC15 Macro-AP），未超过 concat MLP 3m（0.9838 / 0.9807）；HC4 未获支持（vs matched/permuted_train 的 CI 跨 0，但 vs permuted_infer 稳定为正）；HC6 NOT_APPLICABLE（delta_concat 为正）。见 `runs/LINE-C-C5-ANALYSIS/c5_final_report.md`。
+-- **边界**：C1 只做前向与数值复现；C3/C4 结论为 Validation-only 阶段性结果，不访问 Test；C5 需人工批准。
++- **C6（Validation-only）**：aux_dualhead_concat λ0/0.1/0.3/1.0 = 0.9838/0.9838/0.9840/0.9841（Shared14）、0.9807/0.9817/0.9816/0.9812（UVSPEC15）；Family5 八组中仅 UVSPEC15 concat λ0.1 的 95% CI 位于 0 以上（约 +0.0010）；λ0 与 C2/C5 单头预测逐元素一致；辅助监督使 Gate 坍缩下降但不构成化学证据分工改善的证据。见 `runs/LINE-C-C6-ANALYSIS/c6_final_report.md`。
++- **边界**：Line C 全部结论为 Validation-only、exploratory；C6 主结果已通过独立验收，C7-PRE 仍有工程补正与结构库前置调查；C7 正式实验与 C8 需人工批准，不访问 Test。
+ 
+ ### 下一步与尚未开展
+ 
+-- **C7（下一步，尚未启动）**：正式模态遮蔽评价与模型冻结（前置：恢复 `qm9s_structure_library.csv`）→ C8 一次性 Test 评价。
++- **C7（下一步，尚未启动）**：`capacity_matched_mlp` 与 `concat_proj` 各 6 Run（容量匹配与投影对照）、12 个模态遮蔽干预（MASK-IR / MASK-UVVIS 各 6）、HC3/HC5 机制与结构子群分析、Validation-only 选模与模型冻结（前置：恢复 `qm9s_structure_library.csv`）→ C8 一次性 Test 评价。
+ - **Line D–I（后续计划）**：完整结构 Top-k、Woodward–Fieser 等化学规则 reranking、实验域迁移、开放集拒识、XAI 与自然语言解释；均尚未开展。
+ - **待落实**：12 份 IR checkpoint（约 140 MB）与 12 份 Raman checkpoint（约 140 MB）的仓库外独立备份（Git 仅保存轻量 JSON/CSV；Raman 备份已由项目决定跳过）。
+ 
+ 
+-- **C6（Validation-only）**：aux_dualhead_concat λ0/0.1/0.3/1.0 = 0.9838/0.9838/0.9840/0.9841（Shared14）、0.9807/0.9817/0.9816/0.9812（UVSPEC15）；Family5 8 组中仅 UVSPEC15 concat λ0.1 的 CI 不含 0；λ0 与 C2/C5 单头预测逐元素相同（公平对照）；辅助监督降低坍缩但不证明机制改善。见 `runs/LINE-C-C6-ANALYSIS/c6_final_report.md`。

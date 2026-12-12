@@ -1,0 +1,15 @@
+{
+  "schema": "line-c/c8/condition/v1",
+  "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+  "split": "val",
+  "task": "Shared14",
+  "seed": 42,
+  "config": "chem_label_gate",
+  "modalities": "IR+Raman+UVVIS",
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "cecf19fa0bfc760ce0bb568a7b22c9c299bef0cd4a03c58219bb848ed865e509",
+  "probs_sha256": "9dfbbd14e6c24710f249c339fd920194c54b65c6fa903d5e60a98360d74dddde",
+  "threshold_source": "runs\\LINE-C-C5\\runs\\LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S42\\thresholds.json",
+  "device": "cpu",
+  "created_at": "2026-12-10T16:02:14.688105+08:00"
+}

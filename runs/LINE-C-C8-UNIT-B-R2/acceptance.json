@@ -1,0 +1,73 @@
+{
+  "schema": "line-c/c8-unit-b-r2/acceptance/v1",
+  "locked": {
+    "c8_runner.py": {
+      "sha256": "1d947368ae30944ba2e2ce4dc5c17c3afba2e7cbfaeddcc7c4f78ba21383bc4b",
+      "ok": true
+    },
+    "c8_statistics.py": {
+      "sha256": "9702713c21072e52370c756c8171c2fa5df9d461cb24ba4f63528cd30f19e1be",
+      "ok": true
+    },
+    "c8_unit_b_output.py": {
+      "sha256": "663d2edf01648923b19f96ddca3b543951e27c124db0c3368ba5cb89d2f4b37d",
+      "ok": true
+    }
+  },
+  "f1_supplement": {
+    "dir": "runs/LINE-C-C8-UNIT-B-R2/f1",
+    "files": [
+      "T6_condition_f1_intervals.csv",
+      "T6_paired_f1_intervals.csv",
+      "condition_f1_draws.npz",
+      "condition_f1_draws_valid.npz",
+      "manifest.json",
+      "paired_f1_draws.npz",
+      "paired_f1_draws_valid.npz"
+    ]
+  },
+  "report": {
+    "dir": "runs/LINE-C-C8-UNIT-B-R2/report",
+    "files": [
+      "C6_AUX_auxiliary_metrics.csv",
+      "C6_AUX_main_contrasts.csv",
+      "HC3_capacity.csv",
+      "HC_status.json",
+      "S1_sensitivity.csv",
+      "T10_mask_interventions.csv",
+      "T1_condition_metrics.csv",
+      "T1_seed_summary.csv",
+      "T2_family1.csv",
+      "T3_family2.csv",
+      "T4_family3.csv",
+      "T5_family4.csv",
+      "T6_condition_per_label.csv",
+      "T6_paired_ap_historical_effects.npz",
+      "T6_paired_ap_historical_intervals.csv",
+      "T6_paired_ap_historical_valid.npz",
+      "T7_train_validation_test.csv",
+      "T8_parameters.csv",
+      "T9_gate_correlations.csv",
+      "T9_gate_diagnostics_C3-C4-ANALYSIS.json",
+      "T9_gate_diagnostics_C5-ANALYSIS.json",
+      "T9_gate_diagnostics_C6-ANALYSIS.json",
+      "T9_subgroups.csv",
+      "T_exploratory.csv",
+      "formal_macro_ap_effects.npz",
+      "formal_macro_ap_valid_flags.npz",
+      "formal_validation_macro_ap.csv",
+      "main_model_role.json",
+      "manifest.json",
+      "report.md",
+      "report_scope.json",
+      "validation_preselected_roles.csv"
+    ]
+  },
+  "negative_tests": {
+    "wrong_label_names": {
+      "rejected": true,
+      "msg": "label names LC-C2-BEST_SINGLE-IR-Shared14-S123"
+    }
+  },
+  "status": "PASS"
+}

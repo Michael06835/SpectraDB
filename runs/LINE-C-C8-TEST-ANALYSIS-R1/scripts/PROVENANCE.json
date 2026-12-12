@@ -1,0 +1,21 @@
+{
+  "schema": "line-c/c8/unit-r1/scripts/v1",
+  "note": "report 补写脚本归档；缺 supplement zip，未伪造其执行记录",
+  "scripts": {
+    "c8_test_stats.py": {
+      "bytes": 13867,
+      "sha256": "7ef26702202dbb8dedb6b2a7d71799aaaae15857b19aa1e8877e14c6ad4b484c",
+      "origin": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\training\\line_c\\c8_test_stats.py"
+    },
+    "test_report_r1.py": {
+      "bytes": 15258,
+      "sha256": "916127c387e7218b7692080be21d7b2d641c60fb14ece5d446691490b577d503",
+      "origin": "C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\test_report_r1.py"
+    },
+    "verify_test.py": {
+      "bytes": 3488,
+      "sha256": "ef9eaa8fd20af1526dfffc62dfd0e7f26b6aa64e6ee8e142048dac0526c6e0bf",
+      "origin": "C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\verify_test.py"
+    }
+  }
+}

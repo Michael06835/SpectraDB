@@ -1,0 +1,54 @@
+{
+  "schema": "line-c/c2-r1/acceptance/v1",
+  "checked_at": "2026-12-08T11:01:51.971800+08:00",
+  "checks": {
+    "n_conditions_72": true,
+    "n_trained_42": true,
+    "n_baseline_30": true,
+    "ids_match_matrix": true,
+    "trained_predictions_finite": true,
+    "row_index_all_equal": true,
+    "thresholds_verified_all": true,
+    "bootstrap_self_check": true,
+    "scaffold_2852": true,
+    "draw_matrix_saved": true,
+    "preregistered_contrasts_complete": true,
+    "baseline_assets_complete": true
+  },
+  "threshold_checks": {
+    "n_checked": 1044,
+    "n_verified": 1044,
+    "n_mismatch": 0,
+    "max_abs_diff": 0.0
+  },
+  "counts": {
+    "conditions": 72,
+    "trained": 42,
+    "baseline": 30,
+    "scaffolds": 2852
+  },
+  "sensitivity_reference_check": {
+    "best_single": {
+      "r1": 0.976303218444415,
+      "upper_reference": 0.976303
+    },
+    "concat_mlp_2m": {
+      "r1": 0.9888326100031093,
+      "upper_reference": 0.988833
+    },
+    "concat_mlp_3m": {
+      "r1": 0.990696936736812,
+      "upper_reference": 0.990697
+    },
+    "delta_3m_best_single": {
+      "r1": 0.014393718292396995,
+      "upper_reference": 0.014394
+    },
+    "delta_3m_2m": {
+      "r1": 0.001864326733702737,
+      "upper_reference": 0.001864
+    }
+  },
+  "runtime_seconds": 1079.5,
+  "status": "PASS"
+}

@@ -1,0 +1,12 @@
+{
+  "condition": "PROBAVG|IR+Raman|Shared14|S42",
+  "task": "Shared14",
+  "seed": 42,
+  "kind": "prob_average",
+  "average": "probabilities (not logits), equal weights",
+  "sources": [
+    "a51ba2e1a615c7782eb43f68719eb79de282eb1913166be80587292ced00005e",
+    "80165d1e0a06b19d795fcc6f5bf2f0546dc1735c21c7a6147ef1a3abbf2d9de0"
+  ],
+  "created_at": "2026-12-08T10:43:52.917160+08:00"
+}

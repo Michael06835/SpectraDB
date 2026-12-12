@@ -1,0 +1,12 @@
+{
+  "condition": "PROBAVG|IR+UVVIS|Shared14|S2026",
+  "task": "Shared14",
+  "seed": 2026,
+  "kind": "prob_average",
+  "average": "probabilities (not logits), equal weights",
+  "sources": [
+    "0eaf262838828c6824fe5bde2d3a3e46d63c836bbe98d31df028d043fd9e18af",
+    "78d89e7c6b5d4e42f7e87ef4e4a4fad7a946e2a7ce6a7aadaea4f85c594a38b0"
+  ],
+  "created_at": "2026-12-08T10:43:52.972411+08:00"
+}

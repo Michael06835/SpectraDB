@@ -1,0 +1,35 @@
+{
+  "schema": "line-c/c8/condition/v2",
+  "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+  "split": "val",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "config": "chem_sample_gate",
+  "modalities": "IR+Raman+UVVIS",
+  "weights": {
+    "kind": "trained_checkpoint",
+    "checkpoint_path": "runs\\LINE-C-C5\\runs\\LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123\\best_model.pt",
+    "checkpoint_sha256": "0b05025b5be7d9c8d12099c00fd2235a54e23504a62457571c5cc393ecdaf4f6",
+    "config_sha256": "6d256f96ac4df8022b60471301a0e5ee004a59b2fbedfd049ec728dffedddc3f"
+  },
+  "encoder_sources": {
+    "ir": "EXP-IR-003-UVSPEC15-SEED123",
+    "raman": "EXP-RAMAN-003-UVSPEC15-SEED123",
+    "uvvis": "EXP-UVVIS-003-UVSPEC15-SEED123"
+  },
+  "condition_source": {
+    "seed": 123
+  },
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "b136b781c1728c9c936d9b12bcc4cd9bc9b1fa8be495622c20ab8399b94695f0",
+  "probs_sha256": "6b01f4308c931b0dbb3117cb8858d6926aa0b447043509bf00c76d919b987b15",
+  "aux_sha256": null,
+  "gate_sha256": "2556e29fc0570fd19e0ca87b48078f51c88fc9e3840ac1fd48e39883230ccffd",
+  "threshold_source": "runs\\LINE-C-C5\\runs\\LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123\\thresholds.json",
+  "thresholds_sha256": "bbd23e339383973417b5b86040487eeb502707a72ed680670cfc5912eb230ce7",
+  "device": "cuda",
+  "batch_size": 4096,
+  "dtype": "float32",
+  "amp": false,
+  "created_at": "2026-12-10T16:23:25.853940+08:00"
+}

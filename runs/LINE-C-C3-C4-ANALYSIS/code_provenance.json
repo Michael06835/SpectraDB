@@ -1,0 +1,31 @@
+{
+  "schema": "line-c/c3-c4/code-provenance/v1",
+  "files": {
+    "training/line_c/validation_stats.py": {
+      "sha256": "a94f7bb7073b09442232dfb87b39af1b03a68de15d7dc5fae3b42e3db3223e40"
+    },
+    "training/line_c/bootstrap_ap.py": {
+      "sha256": "c0488a382e68d9ab39d44fa439e5fdfa261dc9aadbc1d57347fa715e54db3b70"
+    },
+    "training/line_c/metrics.py": {
+      "sha256": "91e816444c038092137fa1847365408550d00ef3597d6abe77e4cb02dee160ad"
+    },
+    "training/line_c/canonical.py": {
+      "sha256": "6c64573ea3118000f0fa3d908eadf3faded38c1cdd91e9ed811bd6cec185546d"
+    },
+    "training/line_c/train_c3c4.py": {
+      "sha256": "3779f49f736c29950083d01bd28c7ae956fe6e653f90d8500f7848df05637e1c"
+    },
+    "training/line_c/c3c4_analysis.py": {
+      "sha256": "43b8934ebe07766ebb3877b4a94a5c6ce9fb27f593be96cf66ae59a26c412f85"
+    },
+    "training/line_c/models/fusion.py": {
+      "sha256": "09280da10cd2d66ac3687db3f7fd91f93f7d3cbdd93418417c2c10f910c7a258"
+    },
+    "training/line_c/datasets/multimodal_embedding_dataset.py": {
+      "sha256": "7ac3d55780d40e4fba0ddfbb0d2309160f749d823ef97be2eb0a84201856800d"
+    }
+  },
+  "c3_code_snapshot": "runs/LINE-C-C3/code_snapshot/code_snapshot_manifest.json",
+  "c4_code_snapshot": "runs/LINE-C-C4/code_snapshot/code_snapshot_manifest.json"
+}

@@ -1,0 +1,8 @@
+{
+  "absolute_ap_ci": "NOT_COMPUTED; existing historical paired AP CIs kept separately",
+  "historical_paired_ap_groups_imported": 20,
+  "S1": "point estimates; SAP section 9 does not explicitly require sensitivity CIs",
+  "UVSPEC15_IR_vs_Raman_original_encoder_diagnostic": "NOT_COMPUTED in this supplement; use original Line B frozen probabilities, never substitute reheads",
+  "report_scope": "Validation-only; Test report generator/authorized adapter still required",
+  "f1_source": "E:\\Projects\\\u66e6\u6e90\u8ba1\u5212\\\u6570\u636e\\SpectraDB\\runs\\LINE-C-C8-UNIT-B-R2\\f1"
+}

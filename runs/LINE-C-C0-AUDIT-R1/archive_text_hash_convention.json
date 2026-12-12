@@ -1,0 +1,473 @@
+{
+  "schema": "line-c/c0-a-r1/archive-text-hash-convention/v1",
+  "archive": "archive/line-b-2026-11-20",
+  "note": "FREEZE 记录的是工作区文件字节（CRLF）或 git blob 字节（LF），两者内容等价；校验必须按文件类别使用对应口径，或统一做 EOL 归一化。",
+  "protocol": {
+    "kind": "protocol",
+    "path": "docs/experiments/line_b_protocol_draft.md",
+    "freeze_recorded_sha256": "713fa92f5fd1f2134c1512bd2e49f689433a2158d120e41c9460ff5c287dd46a",
+    "lf_sha256": "e7f3d97d69620eb7fc255f2cf977334dbfcffbec9f4797834cd3caa74755d740",
+    "crlf_sha256": "713fa92f5fd1f2134c1512bd2e49f689433a2158d120e41c9460ff5c287dd46a",
+    "freeze_matches": "crlf"
+  },
+  "model_sidecars": {
+    "prediction_manifest": {
+      "lf": 18,
+      "crlf": 0,
+      "neither": 0
+    },
+    "threshold": {
+      "lf": 18,
+      "crlf": 0,
+      "neither": 0
+    },
+    "calibration_manifest": {
+      "lf": 18,
+      "crlf": 0,
+      "neither": 0
+    }
+  },
+  "n_sidecars": 54,
+  "entries": [
+    {
+      "kind": "protocol",
+      "path": "docs/experiments/line_b_protocol_draft.md",
+      "freeze_recorded_sha256": "713fa92f5fd1f2134c1512bd2e49f689433a2158d120e41c9460ff5c287dd46a",
+      "lf_sha256": "e7f3d97d69620eb7fc255f2cf977334dbfcffbec9f4797834cd3caa74755d740",
+      "crlf_sha256": "713fa92f5fd1f2134c1512bd2e49f689433a2158d120e41c9460ff5c287dd46a",
+      "freeze_matches": "crlf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/Shared14/IR/EXP-IR-001-FULL/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "627a9ddf95256bb60c6fb4da7e718e8802517ce001bd3bb612deeede1f0b6e49",
+      "lf_sha256": "627a9ddf95256bb60c6fb4da7e718e8802517ce001bd3bb612deeede1f0b6e49",
+      "crlf_sha256": "b40b9684dcdd684b7c05343cc4165b51ad1d7e9ff3dc69f91b47007704ca939f",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-IR-001-FULL/optimal_thresholds.json",
+      "freeze_recorded_sha256": "1cc92a75bb2e1f8b299fcf6333c01ec06d5749031383f65443fabb0096ed63c1",
+      "lf_sha256": "1cc92a75bb2e1f8b299fcf6333c01ec06d5749031383f65443fabb0096ed63c1",
+      "crlf_sha256": "efd12f043832007e48b176ddac847100fbc77e3a648735ffd3cf5a642ebc50c4",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-IR-001-FULL/calibration_manifest.json",
+      "freeze_recorded_sha256": "92c7278a169bec682f728c74a45bc5155569fa280c6d39c63787f14a6a016f5c",
+      "lf_sha256": "92c7278a169bec682f728c74a45bc5155569fa280c6d39c63787f14a6a016f5c",
+      "crlf_sha256": "eeb3bb245f7604d371d9cc0320629b7f96eefce0ca1ee33dca1b24c0a53d1f82",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/Shared14/IR/EXP-IR-001-SEED123/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "15d824710bc6bd7869835386dcc4a063f408afd7b697ce58a4d5b0dadc615915",
+      "lf_sha256": "15d824710bc6bd7869835386dcc4a063f408afd7b697ce58a4d5b0dadc615915",
+      "crlf_sha256": "cddff909d19395fefb02b700c015576e02324a966135d20098bbdb32010f5dc8",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-IR-001-SEED123/optimal_thresholds.json",
+      "freeze_recorded_sha256": "f24079970a2e04ea10e8241285ef089cfda5ba5fca103141e6a885768be773a6",
+      "lf_sha256": "f24079970a2e04ea10e8241285ef089cfda5ba5fca103141e6a885768be773a6",
+      "crlf_sha256": "c246606950bcf15345d016bff61892636a044f80e346ec4688a4133c945590b1",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-IR-001-SEED123/calibration_manifest.json",
+      "freeze_recorded_sha256": "9e4c739d2475b519bc1bce8eb966b06e3e295ed031a8cfb6cd0e2f2bfd093416",
+      "lf_sha256": "9e4c739d2475b519bc1bce8eb966b06e3e295ed031a8cfb6cd0e2f2bfd093416",
+      "crlf_sha256": "ca721078460dcfb3858bf7769c163a8885abd3a0177bb46690efa26283c88455",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/Shared14/IR/EXP-IR-001-SEED2026/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "9e2c3b4b8d03e2acd27434369265ea4463962a57cdf5fe04f0751c41ceba190c",
+      "lf_sha256": "9e2c3b4b8d03e2acd27434369265ea4463962a57cdf5fe04f0751c41ceba190c",
+      "crlf_sha256": "b1367a44702d51c476c7b0531dd10809dcd34ad69095cd72fb206ae335b42ef2",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-IR-001-SEED2026/optimal_thresholds.json",
+      "freeze_recorded_sha256": "18e8136f8019b43458a1780bb4094351829a1d0365f24e2bfaa4a4c63fea935d",
+      "lf_sha256": "18e8136f8019b43458a1780bb4094351829a1d0365f24e2bfaa4a4c63fea935d",
+      "crlf_sha256": "cecd65485ec53f8cf33a42acde75657f6578d8b33e5f109eaf7e9e74ad1c2aff",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-IR-001-SEED2026/calibration_manifest.json",
+      "freeze_recorded_sha256": "18b0e55354637d2bbd535e08544ea37448bc3c3d78690b6aae3b7f85c302b584",
+      "lf_sha256": "18b0e55354637d2bbd535e08544ea37448bc3c3d78690b6aae3b7f85c302b584",
+      "crlf_sha256": "9a4c71b9f7a01f089c784010ee8bfa662f1fc8f7b168155ccf55a7271aa6182e",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/Shared14/Raman/EXP-RAMAN-001-FULL/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "2318df1cc7d8a76b2c2047f7ba5155e9dfa228b022874099a8575c46f82b355c",
+      "lf_sha256": "2318df1cc7d8a76b2c2047f7ba5155e9dfa228b022874099a8575c46f82b355c",
+      "crlf_sha256": "504403a712c93286cce8ea51e2f392f23c47794804abe2aaaf56ba48ed49cfb5",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-RAMAN-001-FULL/optimal_thresholds.json",
+      "freeze_recorded_sha256": "621992ca32363720ad435c510d6124e883cac84f54d6235009d3d97150467689",
+      "lf_sha256": "621992ca32363720ad435c510d6124e883cac84f54d6235009d3d97150467689",
+      "crlf_sha256": "a8c4713da6ce958cdb7f5e16be43783519e78a159084af98afa79b4818112bba",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-RAMAN-001-FULL/calibration_manifest.json",
+      "freeze_recorded_sha256": "843f44434c81f8e6ace3d34d862e2d5641ee4857a7f8b9022c6ccf6798238731",
+      "lf_sha256": "843f44434c81f8e6ace3d34d862e2d5641ee4857a7f8b9022c6ccf6798238731",
+      "crlf_sha256": "fb6309c2713d6d8c15b1f71e240ea058d06f91eb9657ab38ab1884f29b4b3a46",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/Shared14/Raman/EXP-RAMAN-001-SEED123/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "1f746a75cee2e27664a13c53025a78292eb2f8e1e5b84ebfcc16fa9cf5c7f842",
+      "lf_sha256": "1f746a75cee2e27664a13c53025a78292eb2f8e1e5b84ebfcc16fa9cf5c7f842",
+      "crlf_sha256": "d1f434d8556489e99749128f9027b8671584b5bacaa23164e97a86ffdacd13bd",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-RAMAN-001-SEED123/optimal_thresholds.json",
+      "freeze_recorded_sha256": "3be96864317a058d7aa19e7ffaee96e92a6494761d9a6092879b96fd117df04b",
+      "lf_sha256": "3be96864317a058d7aa19e7ffaee96e92a6494761d9a6092879b96fd117df04b",
+      "crlf_sha256": "80f4a72b7dda3fd5d21428c7827ea4eeb2656f09bef908fa11f888159587ecfb",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-RAMAN-001-SEED123/calibration_manifest.json",
+      "freeze_recorded_sha256": "8ca13a1543d57c68ccb4d415717de82228ffbda4bb5dee8c45e2b42c212ca60e",
+      "lf_sha256": "8ca13a1543d57c68ccb4d415717de82228ffbda4bb5dee8c45e2b42c212ca60e",
+      "crlf_sha256": "1c9736086d1ab0d52c00ad74954decedec1ba18f28f181da6151d8f4af137aa2",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/Shared14/Raman/EXP-RAMAN-001-SEED2026/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "1aa05855b6754e1e3939738b78389945768d4b31d597cf8d96df0d7ae8717181",
+      "lf_sha256": "1aa05855b6754e1e3939738b78389945768d4b31d597cf8d96df0d7ae8717181",
+      "crlf_sha256": "2eb6c7737af9384917d3f5ce01eac3d722d6e3fe359deb1706558c5ee81c5456",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-RAMAN-001-SEED2026/optimal_thresholds.json",
+      "freeze_recorded_sha256": "18829f9157e7877b7077403d1c542011f233ec3a31baa347af7ec661b9f25440",
+      "lf_sha256": "18829f9157e7877b7077403d1c542011f233ec3a31baa347af7ec661b9f25440",
+      "crlf_sha256": "6ce524bb91b440ac89315951ff4e0a2cafab7e35102733d19f24c26b7f6015fa",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-RAMAN-001-SEED2026/calibration_manifest.json",
+      "freeze_recorded_sha256": "43df2328c04ec1d1cd52a09cb3fca0f8860c72550cfc408c0dc04dee22b83ac1",
+      "lf_sha256": "43df2328c04ec1d1cd52a09cb3fca0f8860c72550cfc408c0dc04dee22b83ac1",
+      "crlf_sha256": "b88699d43dd4f95583784903ee83ba08014801bb2e071247c9639564bbb2eb25",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/Shared14/UVVis/EXP-UVVIS-001-FULL/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "95e7efbdb942b908334ccba3abb9840827950d1a804b6e9d5cd87f02592fe6bb",
+      "lf_sha256": "95e7efbdb942b908334ccba3abb9840827950d1a804b6e9d5cd87f02592fe6bb",
+      "crlf_sha256": "f5e71486555d31dbb6cf6c8a0a2847c19abec2dea198df5862c333fbb7712eef",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-UVVIS-001-FULL/optimal_thresholds.json",
+      "freeze_recorded_sha256": "39a6eb5cce8db19982051f15a21809dda4aee0eed51a80cc7dbcdb603ea154bc",
+      "lf_sha256": "39a6eb5cce8db19982051f15a21809dda4aee0eed51a80cc7dbcdb603ea154bc",
+      "crlf_sha256": "2a83e63d46c4158772dcc21902eeebaae46d4c6445ddf840c9b12adbecdb23b5",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-UVVIS-001-FULL/calibration_manifest.json",
+      "freeze_recorded_sha256": "e04230cf9aa9c1e67837d7ba238dc6dd9cecd576b684f34987617475f8da1759",
+      "lf_sha256": "e04230cf9aa9c1e67837d7ba238dc6dd9cecd576b684f34987617475f8da1759",
+      "crlf_sha256": "2f69cdf9d66cf21c05b53ae1a8d367cf4ad38cef506dd380e0af4aae016966dc",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/Shared14/UVVis/EXP-UVVIS-001-SEED123/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "f4685e3b2b732cc708d0d469bbfcb07d18bcc747708d42037c95a704d2a58659",
+      "lf_sha256": "f4685e3b2b732cc708d0d469bbfcb07d18bcc747708d42037c95a704d2a58659",
+      "crlf_sha256": "9e2a51e75e7f8e2535182af4ad9acc2d63b22c0f5df7ca48c4d0ee69910336d2",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-UVVIS-001-SEED123/optimal_thresholds.json",
+      "freeze_recorded_sha256": "ffe4d3e9c25d9f3ce2f94f0761a3d8eb25c57ba5cc83838ea3e70aab5b296c14",
+      "lf_sha256": "ffe4d3e9c25d9f3ce2f94f0761a3d8eb25c57ba5cc83838ea3e70aab5b296c14",
+      "crlf_sha256": "5e3592888d8944e50e3e8b60876c090ae51c5570bd34cd063e604d29a3c67bff",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-UVVIS-001-SEED123/calibration_manifest.json",
+      "freeze_recorded_sha256": "61c8d0c749488619ca22700a20f4856c6314f043bbd3ce7a91e785ee85e80a7c",
+      "lf_sha256": "61c8d0c749488619ca22700a20f4856c6314f043bbd3ce7a91e785ee85e80a7c",
+      "crlf_sha256": "b6c317a228ba5351bae033c44d2ed276bbeeb2517f16f8ddb7121914363123a5",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/Shared14/UVVis/EXP-UVVIS-001-SEED2026/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "50f9bb796602c2ee6296833dd25cd5c61c0f2356b264285a3a981df5bc718589",
+      "lf_sha256": "50f9bb796602c2ee6296833dd25cd5c61c0f2356b264285a3a981df5bc718589",
+      "crlf_sha256": "7b3fba64647f690dc7fe360f718ddebfcc5ca22e959f919ff8f311b577c9209e",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-UVVIS-001-SEED2026/optimal_thresholds.json",
+      "freeze_recorded_sha256": "4cd32c5767344752e470f0636ac43d7b1e6e63bd7710bf24d9ebfc633a5c0cde",
+      "lf_sha256": "4cd32c5767344752e470f0636ac43d7b1e6e63bd7710bf24d9ebfc633a5c0cde",
+      "crlf_sha256": "66c93818391ae2e4d4048faa53d18ee1712f6afe40b935c7a9b5b61d68d1c15f",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/Shared14/EXP-UVVIS-001-SEED2026/calibration_manifest.json",
+      "freeze_recorded_sha256": "63b6a3851edb43de0a6b9ee8f533bc056316bc0d0e613429e458d3877ff1e8cc",
+      "lf_sha256": "63b6a3851edb43de0a6b9ee8f533bc056316bc0d0e613429e458d3877ff1e8cc",
+      "crlf_sha256": "62a2f9b181cb36369a7574f71fe4d03d2b3152aba6af7bc9389aafda83b787d3",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/UVSPEC15/IR/EXP-IR-003-UVSPEC15-FULL/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "d930886c5a61de5f5940f36dfd6509cbae4260f31624a5ffff1a271d63e1277a",
+      "lf_sha256": "d930886c5a61de5f5940f36dfd6509cbae4260f31624a5ffff1a271d63e1277a",
+      "crlf_sha256": "303e94c80eeb4cae02108cc0fc64a0b4b3b41002f554f3fd272dc6bc245518da",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-IR-003-UVSPEC15-FULL/optimal_thresholds.json",
+      "freeze_recorded_sha256": "98e062029560be910526e8516b70531d3ef4e8c9a109cbedb3d9ed8a3a467110",
+      "lf_sha256": "98e062029560be910526e8516b70531d3ef4e8c9a109cbedb3d9ed8a3a467110",
+      "crlf_sha256": "9ce9e7fe4d45a583319defee6acfd34e66bf18b8c449efddc9822fe66ab700a1",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-IR-003-UVSPEC15-FULL/calibration_manifest.json",
+      "freeze_recorded_sha256": "3e15f420a963d78d9e44c9ef1477ff2cd1881a9862f8189a3340933609622c67",
+      "lf_sha256": "3e15f420a963d78d9e44c9ef1477ff2cd1881a9862f8189a3340933609622c67",
+      "crlf_sha256": "00c99ba585147dd3abcf4160cd8ca1f2f0c712edef6fc025f7a821f711c59635",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/UVSPEC15/IR/EXP-IR-003-UVSPEC15-SEED123/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "f4630d36d22bd9a0be02fa1ad9ac87b139b63641bd6bbaca40b16feea1b6a3f3",
+      "lf_sha256": "f4630d36d22bd9a0be02fa1ad9ac87b139b63641bd6bbaca40b16feea1b6a3f3",
+      "crlf_sha256": "32a2f8b1524536c117fb3aa2a8d6137cd28f3f513b7bc18632166a5eee0ef79b",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-IR-003-UVSPEC15-SEED123/optimal_thresholds.json",
+      "freeze_recorded_sha256": "267c7cee9b6046bb64c185f7d049c73cfee77c9003381208ae284544c5af3609",
+      "lf_sha256": "267c7cee9b6046bb64c185f7d049c73cfee77c9003381208ae284544c5af3609",
+      "crlf_sha256": "449e1dd10cdedd0280777ea0bb5be5b4e76fa201ea93f17c8f83ff445f390311",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-IR-003-UVSPEC15-SEED123/calibration_manifest.json",
+      "freeze_recorded_sha256": "b044e4ed53822dc677f8dddc25580ed9c0d0e91760504eb68d228033423a0c4d",
+      "lf_sha256": "b044e4ed53822dc677f8dddc25580ed9c0d0e91760504eb68d228033423a0c4d",
+      "crlf_sha256": "774295fe52bd64c526e7321f6ced5e3d23a2003d18d69de0f1123f25a8227b9d",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/UVSPEC15/IR/EXP-IR-003-UVSPEC15-SEED2026/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "f3cba2829b153eb4e3753d28d9a5d43a231879e66ef8ba432015ad14fad9df11",
+      "lf_sha256": "f3cba2829b153eb4e3753d28d9a5d43a231879e66ef8ba432015ad14fad9df11",
+      "crlf_sha256": "78711c5d6aedbadb64b46b33daa8fc06792eb295db160ab3132bd303238ba9b8",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-IR-003-UVSPEC15-SEED2026/optimal_thresholds.json",
+      "freeze_recorded_sha256": "2525d76d41448125b7f600a488169a6030cf4f0dad6c5c1259e183b950e36c1e",
+      "lf_sha256": "2525d76d41448125b7f600a488169a6030cf4f0dad6c5c1259e183b950e36c1e",
+      "crlf_sha256": "8ba8e723a26c237b9556a0d07fb36e23b808d87f4716df1f61d0e1986d07ad59",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-IR-003-UVSPEC15-SEED2026/calibration_manifest.json",
+      "freeze_recorded_sha256": "7c233939e53be06f0372aa46182f2bd04bb105e233b3dfba1ef76d190720e1cc",
+      "lf_sha256": "7c233939e53be06f0372aa46182f2bd04bb105e233b3dfba1ef76d190720e1cc",
+      "crlf_sha256": "875fdc0d9af306400a882c522fde2f393ca67d6dbc078d67e9eca65f6cbb103e",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/UVSPEC15/Raman/EXP-RAMAN-003-UVSPEC15-FULL/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "6792cca85a4f3d37a2985b0d30506dd4a6ae9bcb7c4f7931194b74a9faba5478",
+      "lf_sha256": "6792cca85a4f3d37a2985b0d30506dd4a6ae9bcb7c4f7931194b74a9faba5478",
+      "crlf_sha256": "676ae332e56b5c36c37bbeef172507bf3c90fd894169c4131744743c2ce2f66b",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-RAMAN-003-UVSPEC15-FULL/optimal_thresholds.json",
+      "freeze_recorded_sha256": "941f1edf5c0d282abcce5e4f34fc77dbe4535ad45893d502c978170394a226d9",
+      "lf_sha256": "941f1edf5c0d282abcce5e4f34fc77dbe4535ad45893d502c978170394a226d9",
+      "crlf_sha256": "57107cfe0ee58d63681eaa06128bc1478bbd6ed548b1672c3c2a5555f82ccabd",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-RAMAN-003-UVSPEC15-FULL/calibration_manifest.json",
+      "freeze_recorded_sha256": "c6f21346ca6f91c290a8b00f16220c584796db7b54bbb829db0342d373b2f712",
+      "lf_sha256": "c6f21346ca6f91c290a8b00f16220c584796db7b54bbb829db0342d373b2f712",
+      "crlf_sha256": "9a17dd2c5c1702304c192de73950f5d3f25bacc3d05c1efe2ef2d485ea2f71dc",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/UVSPEC15/Raman/EXP-RAMAN-003-UVSPEC15-SEED123/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "e6b935c213fe39ae6173d1adbb579a800f3cc5f08143e0335b089f251c69603a",
+      "lf_sha256": "e6b935c213fe39ae6173d1adbb579a800f3cc5f08143e0335b089f251c69603a",
+      "crlf_sha256": "642335091dd3b9f3d10c8a536050526f03bad8498c50e17ff207a426d84a140a",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-RAMAN-003-UVSPEC15-SEED123/optimal_thresholds.json",
+      "freeze_recorded_sha256": "2c7ded918193796cacb91ba71c3102049f5f51d6bdacc648aa51047ab52a6814",
+      "lf_sha256": "2c7ded918193796cacb91ba71c3102049f5f51d6bdacc648aa51047ab52a6814",
+      "crlf_sha256": "6ca243cfc63132ccd4157dac983f42b189d571a805ab9a670fb56869d8247a85",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-RAMAN-003-UVSPEC15-SEED123/calibration_manifest.json",
+      "freeze_recorded_sha256": "4919da9841b18f21f15840f19e5158cd0914fcdb1b1dc369a9863b57966f7c81",
+      "lf_sha256": "4919da9841b18f21f15840f19e5158cd0914fcdb1b1dc369a9863b57966f7c81",
+      "crlf_sha256": "b2dc1bf2e3f6c1db69eef262b73da5b610a8af2589215bd0094bd7723e613423",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/UVSPEC15/Raman/EXP-RAMAN-003-UVSPEC15-SEED2026/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "8558c6534e997f4fe9bc42c857c1cfc263ae6478c0d8bbf33b6cab56b86b2625",
+      "lf_sha256": "8558c6534e997f4fe9bc42c857c1cfc263ae6478c0d8bbf33b6cab56b86b2625",
+      "crlf_sha256": "2159c20fcf54044d3bf14f9b927cedaa082eea5456f6e8a6a29e42ea54706908",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-RAMAN-003-UVSPEC15-SEED2026/optimal_thresholds.json",
+      "freeze_recorded_sha256": "72a694f85d428aa56293216baf05eb08e32e5bb68f90ee91b45ad3efadd48f18",
+      "lf_sha256": "72a694f85d428aa56293216baf05eb08e32e5bb68f90ee91b45ad3efadd48f18",
+      "crlf_sha256": "e9f14abc4b27cc760ce42c19ea472fca581b84b3cf88c87ab2b70dba2806d3aa",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-RAMAN-003-UVSPEC15-SEED2026/calibration_manifest.json",
+      "freeze_recorded_sha256": "731a56fad99832eeeb5f764561d4f57e750519ec46358c89a54e4865150e249b",
+      "lf_sha256": "731a56fad99832eeeb5f764561d4f57e750519ec46358c89a54e4865150e249b",
+      "crlf_sha256": "bef461d96aab656f1c511412e0f9eacfb250d72118c73f90816c2fe67006946c",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/UVSPEC15/UVVis/EXP-UVVIS-003-UVSPEC15-FULL/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "e8222dd7c205a4da69ec8ad75409fae17c1157d6486f60b1fd3368797c61f9fd",
+      "lf_sha256": "e8222dd7c205a4da69ec8ad75409fae17c1157d6486f60b1fd3368797c61f9fd",
+      "crlf_sha256": "c10c5a152e16e3f1439cbfe4c7d2229a3b4b527dabdc245c5c333af21b38da30",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-UVVIS-003-UVSPEC15-FULL/optimal_thresholds.json",
+      "freeze_recorded_sha256": "78f5609df0813ddefd43ddffce37eb2109cab900af0056fb840588a3825fbd92",
+      "lf_sha256": "78f5609df0813ddefd43ddffce37eb2109cab900af0056fb840588a3825fbd92",
+      "crlf_sha256": "8086aee662c9dac124d1bacccd1b4bca359042ed19302e77bbf5981a84bd735d",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-UVVIS-003-UVSPEC15-FULL/calibration_manifest.json",
+      "freeze_recorded_sha256": "fc43c1a5a900618a4495ae047bae06cf7d8d46348d508c87096a674d0e84aae0",
+      "lf_sha256": "fc43c1a5a900618a4495ae047bae06cf7d8d46348d508c87096a674d0e84aae0",
+      "crlf_sha256": "92645e2311b78be9d55663b831d02b714b93e13523b06d1980eaa3e6a1219474",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/UVSPEC15/UVVis/EXP-UVVIS-003-UVSPEC15-SEED123/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "ee25728a832d9100e39fa8a49b7fae1a9d289a69ee4728d5876d0e1401c7ddc8",
+      "lf_sha256": "ee25728a832d9100e39fa8a49b7fae1a9d289a69ee4728d5876d0e1401c7ddc8",
+      "crlf_sha256": "781c3a19b6e86a0075ae9650bfcaa1b40640ed832869e833aad04b4a650662ab",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-UVVIS-003-UVSPEC15-SEED123/optimal_thresholds.json",
+      "freeze_recorded_sha256": "26e0ccc6e079aeed6c80b541f6b7ef3a2943aa3113e2551b78e6e7b6c1ab0cf0",
+      "lf_sha256": "26e0ccc6e079aeed6c80b541f6b7ef3a2943aa3113e2551b78e6e7b6c1ab0cf0",
+      "crlf_sha256": "96f07c4b72941d2c314140804b21fc78c82a964eb30b79f5a9997a3f7342eb0e",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-UVVIS-003-UVSPEC15-SEED123/calibration_manifest.json",
+      "freeze_recorded_sha256": "1586771992915e145e849facff45357fc17405b0b5fabfa15ed91b6d1c9b09dd",
+      "lf_sha256": "1586771992915e145e849facff45357fc17405b0b5fabfa15ed91b6d1c9b09dd",
+      "crlf_sha256": "eb9116afdaedb64d5b197cce7e3fc17d5911a7dc9f29dabb40a22555e852fd4f",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "prediction_manifest",
+      "path": "runs/LINE-B-PREDICTIONS/UVSPEC15/UVVis/EXP-UVVIS-003-UVSPEC15-SEED2026/validation/prediction_manifest.json",
+      "freeze_recorded_sha256": "898db9673fd68ade6d07eb412a2f325c856a29f3fc43287caf2c73dcbf5892fd",
+      "lf_sha256": "898db9673fd68ade6d07eb412a2f325c856a29f3fc43287caf2c73dcbf5892fd",
+      "crlf_sha256": "526a58e209a0ba43adaf32f1f6a1379c0c7e7cc96c7c2bdb012a0380cabef799",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "threshold",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-UVVIS-003-UVSPEC15-SEED2026/optimal_thresholds.json",
+      "freeze_recorded_sha256": "7601afc4dfded6c470471518bd3bce208cfaee681da3693ed3f2c73fb0272b82",
+      "lf_sha256": "7601afc4dfded6c470471518bd3bce208cfaee681da3693ed3f2c73fb0272b82",
+      "crlf_sha256": "3c206549e08cf0edb41a9c9de4a1d5eb6acb76199601f319dbcbca916d262544",
+      "freeze_matches": "lf"
+    },
+    {
+      "kind": "calibration_manifest",
+      "path": "runs/LINE-B-THRESHOLDS/UVSPEC15/EXP-UVVIS-003-UVSPEC15-SEED2026/calibration_manifest.json",
+      "freeze_recorded_sha256": "0b162373f8ca3b5f7fa2e466a2558d7a9ca0cbe579739c23424cdcf2cf06479a",
+      "lf_sha256": "0b162373f8ca3b5f7fa2e466a2558d7a9ca0cbe579739c23424cdcf2cf06479a",
+      "crlf_sha256": "240be1eb12da96125f900f36d2d07db59da9c35f49b21548c1fa4250672f54c8",
+      "freeze_matches": "lf"
+    }
+  ]
+}

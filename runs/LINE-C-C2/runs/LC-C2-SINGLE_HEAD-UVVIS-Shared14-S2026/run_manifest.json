@@ -1,0 +1,28 @@
+{
+  "schema": "line-c/c2/run-manifest/v1",
+  "experiment_id": "LC-C2-SINGLE_HEAD-UVVIS-Shared14-S2026",
+  "created_at": "2026-12-08T00:58:46.008561+08:00",
+  "task": "Shared14",
+  "modalities": "UVVIS",
+  "seed": 2026,
+  "trainable_params": 3598,
+  "matrix_trainable_params": 3598,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "assets": [
+    {
+      "experiment_id": "EXP-UVVIS-001-SEED2026",
+      "row_index_train_sha256": "0a58bf3ea2228857901e35e36727837db7d789c0615949be06d4d54eff1f2f66",
+      "row_index_val_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4"
+    }
+  ],
+  "outputs": {
+    "best_model.pt": "17ab61eb897a8ce024b86b261859ca7a20a89839f9e6ac9dcd3f6f53cf38563f",
+    "validation_probabilities.npy": "c9814714dfb369e9e0bdcbead398dabb2d07bffcd810ecaa68696a66ab532337",
+    "validation_labels.npy": "707635e9607797069596590e5d0ce06f187d074b1b0b544214032a9b1c51d0c1",
+    "thresholds.json": "865f192a4f157cdcf824497189701fa54d82eec274ef38e5fdeb61d99b1b47b1",
+    "training_log.csv": "0c363a572fc3b7edfc07816573cae05530d791b0fd9f10aa40a92cfd57ff2dc0"
+  },
+  "seconds": 38.2
+}

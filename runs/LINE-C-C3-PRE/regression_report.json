@@ -1,0 +1,42 @@
+{
+  "schema": "line-c/c3-pre/regression-report/v1",
+  "checked_at": "2026-12-08T18:51:29.718469+08:00",
+  "results": {
+    "c1r1_negative": {
+      "n": 22,
+      "pass": 22
+    },
+    "c2pre_r1": {
+      "status": "PASS",
+      "n_rows": 144,
+      "n_param": 144
+    },
+    "ap_threshold": {
+      "n": 16,
+      "pass": 16
+    },
+    "stats_negative": {
+      "n": 20,
+      "pass": 20
+    }
+  },
+  "commands": {
+    "c1r1_negative_tests": {
+      "returncode": 0,
+      "tail": "{\n  \"n_tests\": 22,\n  \"n_pass\": 22,\n  \"failed\": []\n}\n"
+    },
+    "c2pre_r1": {
+      "returncode": 0,
+      "tail": "{\n  \"n_rows\": 144,\n  \"n_param_match\": 144,\n  \"n_shape_ok\": 144,\n  \"n_gate_ok\": 144,\n  \"n_aux_ok\": 144,\n  \"n_mask_ok\": 6,\n  \"n_grad_ok\": 12,\n  \"n_failures\": 0,\n  \"failures\": [],\n  \"status\": \"PASS\"\n}\n"
+    },
+    "ap_threshold_tests": {
+      "returncode": 0,
+      "tail": "{\n  \"n_tests\": 16,\n  \"n_pass\": 16,\n  \"failed\": []\n}\n"
+    },
+    "stats_negative_tests": {
+      "returncode": 0,
+      "tail": "{\n  \"n_tests\": 20,\n  \"n_pass\": 20,\n  \"failed\": []\n}\n"
+    }
+  },
+  "status": "PASS"
+}

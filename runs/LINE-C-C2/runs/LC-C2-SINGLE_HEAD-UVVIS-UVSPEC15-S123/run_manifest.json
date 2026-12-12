@@ -1,0 +1,28 @@
+{
+  "schema": "line-c/c2/run-manifest/v1",
+  "experiment_id": "LC-C2-SINGLE_HEAD-UVVIS-UVSPEC15-S123",
+  "created_at": "2026-12-08T01:09:18.198153+08:00",
+  "task": "UVSPEC15",
+  "modalities": "UVVIS",
+  "seed": 123,
+  "trainable_params": 3855,
+  "matrix_trainable_params": 3855,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "assets": [
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED123",
+      "row_index_train_sha256": "0a58bf3ea2228857901e35e36727837db7d789c0615949be06d4d54eff1f2f66",
+      "row_index_val_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4"
+    }
+  ],
+  "outputs": {
+    "best_model.pt": "694b857a7ba8bff3987d97ca9e4e868ac0b2aa3a647cdfceb320de027a843f20",
+    "validation_probabilities.npy": "f35e7a5b817c5ea27cd4be65354ce637bf4d1dc33aac2b2a0ff6c1cf9983043e",
+    "validation_labels.npy": "7de303c5bdc37f5aa7747d209a144884400c5b877c52bf9ee7c8d2adca78cb35",
+    "thresholds.json": "dd82b9149089920e5c7b422dd680993c5c621252877d133165863250797a8d41",
+    "training_log.csv": "821d3241ad65ab7df31741e414a9227acbb7cb2eceb5762a3b2fb94d6cd238f5"
+  },
+  "seconds": 39.0
+}

@@ -1,0 +1,99 @@
+{
+  "schema": "line-c/c8/unit-c3/acceptance/v1",
+  "runs": [
+    {
+      "tag": "A",
+      "n": 24,
+      "bootstrap": 20,
+      "state": {
+        "binding": {
+          "identity": "LINE_C_C8_SYNTHETIC_ONCE",
+          "output_dir": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C8-UNIT-C4\\regression\\A\\fixture\\out",
+          "freeze_sha256": "331fab1ff26a841006ab3e84ee57c65746a7289ccf3a58380534fc7ab0948280",
+          "approval_sha256": "88ca7a77411a06c67a80cb3e4d7b2b23d433b0bd0b4fc649a6711d21f9939864"
+        },
+        "lock_sha256": "22ffb6cbf6a6f455b4c5a3989bdf6923f8077dbafa8419e31c457a46dca18ade",
+        "state": "COMPLETED",
+        "history": [
+          {
+            "state": "STARTED",
+            "at": "2026-12-11T05:56:07.470790+00:00",
+            "reason": ""
+          },
+          {
+            "state": "PREDICTIONS_COMPLETE",
+            "at": "2026-12-11T05:56:19.906575+00:00",
+            "reason": ""
+          },
+          {
+            "state": "STATS_COMPLETE",
+            "at": "2026-12-11T05:56:21.604231+00:00",
+            "reason": ""
+          },
+          {
+            "state": "COMPLETED",
+            "at": "2026-12-11T05:56:21.613254+00:00",
+            "reason": ""
+          }
+        ]
+      },
+      "conditions": 180,
+      "lock_sha256": "22ffb6cbf6a6f455b4c5a3989bdf6923f8077dbafa8419e31c457a46dca18ade",
+      "probs_sha": "ed65a2e439910515e018f2316ddad57471c281bce5b2f079244a99aaa433a230",
+      "row_index_sha": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+      "draws_sha": "512901e766871ab88113805c685bd30634a63af67d96cc1ef6d5125de64ab0f8",
+      "scaffold_sha": "19b5c8b07e72c96f58c8e69803c6c4c06c872fc7ba3962d2a7681094eb8645b1",
+      "perm_sha": "202e8c60fe6e02c6532324f1e63bc1cbcd2cb0b1fd2dc9fa70dd86710cd69d0c"
+    },
+    {
+      "tag": "B",
+      "n": 24,
+      "bootstrap": 20,
+      "state": {
+        "binding": {
+          "identity": "LINE_C_C8_SYNTHETIC_ONCE",
+          "output_dir": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C8-UNIT-C4\\regression\\B\\fixture\\out",
+          "freeze_sha256": "331fab1ff26a841006ab3e84ee57c65746a7289ccf3a58380534fc7ab0948280",
+          "approval_sha256": "91ea58a78b11c63d14f8679f3fca9e792959df46ca49547797ec53de23edd789"
+        },
+        "lock_sha256": "dcc5562aac517a3a5c6f11d4539c3ac503b01b466a864e52e842a7e1f6721784",
+        "state": "COMPLETED",
+        "history": [
+          {
+            "state": "STARTED",
+            "at": "2026-12-11T05:56:22.567366+00:00",
+            "reason": ""
+          },
+          {
+            "state": "PREDICTIONS_COMPLETE",
+            "at": "2026-12-11T05:56:34.504183+00:00",
+            "reason": ""
+          },
+          {
+            "state": "STATS_COMPLETE",
+            "at": "2026-12-11T05:56:36.203028+00:00",
+            "reason": ""
+          },
+          {
+            "state": "COMPLETED",
+            "at": "2026-12-11T05:56:36.215339+00:00",
+            "reason": ""
+          }
+        ]
+      },
+      "conditions": 180,
+      "lock_sha256": "dcc5562aac517a3a5c6f11d4539c3ac503b01b466a864e52e842a7e1f6721784",
+      "probs_sha": "5b20d398ba077ed7d62f47116fb40ab931a58180866c79adc1313e4ad5bb8753",
+      "row_index_sha": "7fd2253df1c6d64119d39ec08d848c4aaa08719925d73b568d0f4450956d98cf",
+      "draws_sha": "512901e766871ab88113805c685bd30634a63af67d96cc1ef6d5125de64ab0f8",
+      "scaffold_sha": "69973d1ff7a02e5b9fa8ff3ad4bcea0e2d6b5f92494f500b7557de7f755f4d23",
+      "perm_sha": "202e8c60fe6e02c6532324f1e63bc1cbcd2cb0b1fd2dc9fa70dd86710cd69d0c"
+    }
+  ],
+  "distinct": {
+    "probs_differ": true,
+    "rows_differ": true,
+    "scaffold_differ": true
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-Shared14-S123",
+  "task": "Shared14",
+  "seed": 123,
+  "config": "aux_dualhead_concat",
+  "device": "cuda",
+  "probs_sha256": "8f816bae4a4a6ce8209123aa0e1bc0c6de298ac942692f85d202c8a7611c7280",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "1fea399dd881b734b337fe0ed691f5daefb76db362d522feb9996941e8984f6e"
+}

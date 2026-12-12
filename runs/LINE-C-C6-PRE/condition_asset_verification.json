@@ -1,0 +1,69 @@
+{
+  "schema": "line-c/c6-pre/condition-assets/v1",
+  "records": [
+    {
+      "seed": 42,
+      "checkpoint_sha256": "11f2a467e863ac4f943f0ce2509342ae058b297da742daaf19a3a6cf41280ace",
+      "uv_train_sha256": "c499052bb96f773beeb7bc1b2790eb5e248d1789b12c015d37086ce493f4feae",
+      "uv_val_sha256": "1293419f59db43b6e27e24569cefabb5861f63902805e358a7cc43abd7de6ce5",
+      "row_index_match": true,
+      "semantic_val_sha": "b7df8c49c85e20f2803cfb7f4a76a3a749aa909de253a1cc331d1bc76877fe34",
+      "matched_val_sha": "827228abee9293209f580cee52792db52c1af0b2a151f0eeba564f4e0057ab18",
+      "perm_val_sha": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+      "semantic_val_shape": [
+        12981,
+        15
+      ],
+      "semantic_val_finite": true,
+      "std_positive": true,
+      "replay_batch4096": 1.7881393432617188e-07,
+      "replay_batch512": 1.7881393432617188e-07,
+      "row_pairing_ok": true,
+      "row_pairing_max_diff": 9.5367431640625e-07,
+      "pass": true
+    },
+    {
+      "seed": 123,
+      "checkpoint_sha256": "ded92d1d29ac26db56b3967f322fdbcca1143a527deb26abbafc0e9c3a54bdc8",
+      "uv_train_sha256": "3fdb230c4c25b8de8d971d6ade60a25138ec5cf6d8cd9076e9af664b04f64d1e",
+      "uv_val_sha256": "a5c9fdd91a946f473ae50a2fd4870de2c86d4322616d5b86a29e039412612a6d",
+      "row_index_match": true,
+      "semantic_val_sha": "7c0abfb29e42af8a73882aaeac51f389f145e6c4d90d466258218d2222221c18",
+      "matched_val_sha": "a4884679fe17a726297b51a63d228c9fca80051e55a56d807a82a7a32f376e40",
+      "perm_val_sha": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+      "semantic_val_shape": [
+        12981,
+        15
+      ],
+      "semantic_val_finite": true,
+      "std_positive": true,
+      "replay_batch4096": 2.682209014892578e-07,
+      "replay_batch512": 2.682209014892578e-07,
+      "row_pairing_ok": true,
+      "row_pairing_max_diff": 4.76837158203125e-07,
+      "pass": true
+    },
+    {
+      "seed": 2026,
+      "checkpoint_sha256": "01792132650aa54a307ede0c0e26e0734baa4aa7f5148ef2db02fc033a126909",
+      "uv_train_sha256": "fd1ba635e4c5d9fafffb7fc6d277a40a304fe226f0da66112722abb679f6e4d5",
+      "uv_val_sha256": "d8e068ffdf80aac4d1933ae758bcb31ac15c62adf70d6f873ccc27071a8b1f68",
+      "row_index_match": true,
+      "semantic_val_sha": "1571883d0757eb0dd1c6e774d2853daaae78e05afa4696f583b71e0a8b3ae05a",
+      "matched_val_sha": "d5b73eb16c6b83c9053b914cf4f948e776a72287cb2b9cc627662ca39ee56bfc",
+      "perm_val_sha": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+      "semantic_val_shape": [
+        12981,
+        15
+      ],
+      "semantic_val_finite": true,
+      "std_positive": true,
+      "replay_batch4096": 3.5762786865234375e-07,
+      "replay_batch512": 3.5762786865234375e-07,
+      "row_pairing_ok": true,
+      "row_pairing_max_diff": 1.9073486328125e-06,
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}

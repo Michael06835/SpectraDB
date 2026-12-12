@@ -1,0 +1,429 @@
+{
+  "schema": "line-c/c0-b-r2/preflight/v1",
+  "protocol_version": "line-c-v1.0-draft.2",
+  "status": "CANDIDATE_NOT_FROZEN",
+  "checked_at": "2026-12-08T00:00:14.955499+08:00",
+  "summary": {
+    "PASS": 25
+  },
+  "n_checks": 25,
+  "checks": [
+    {
+      "id": "PF-01",
+      "status": "PASS",
+      "rule": "11 份协议产物必须全部存在（预检/冻结候选自身除外）",
+      "observed": {
+        "present": {
+          "protocol": true,
+          "matrix": true,
+          "hypotheses": true,
+          "sap": true,
+          "c1_checklist": true,
+          "asset_resolution": true,
+          "correction": true,
+          "architecture": true,
+          "test_boundary": true,
+          "diff": true,
+          "dependency_registry": true
+        },
+        "missing": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-02",
+      "status": "PASS",
+      "rule": "矩阵必须可解析、列齐全、每行非空、experiment_id 唯一",
+      "observed": {
+        "n_rows": 192,
+        "rows_with_empty": [],
+        "duplicate_ids": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-03",
+      "status": "PASS",
+      "rule": "矩阵必须且只能包含 C2–C7",
+      "observed": {
+        "by_phase": {
+          "C2": 72,
+          "C3": 18,
+          "C4": 6,
+          "C5": 36,
+          "C6": 36,
+          "C7": 24
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-04",
+      "status": "PASS",
+      "rule": "task∈{Shared14,UVSPEC15}，seed∈{42,123,2026}",
+      "observed": {
+        "tasks": {
+          "Shared14": 96,
+          "UVSPEC15": 96
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-05",
+      "status": "PASS",
+      "rule": "每个训练配置必须有完整 2 task × 3 seed 组合",
+      "observed": {
+        "n_groups": 24,
+        "incomplete": {}
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-06",
+      "status": "PASS",
+      "rule": "预算必须由矩阵实时计算，并与协议声明一致",
+      "observed": {
+        "n_total": 192,
+        "n_trained": 144,
+        "n_eval_only": 48,
+        "trained_by_phase": {
+          "C2": 42,
+          "C3": 18,
+          "C4": 6,
+          "C5": 30,
+          "C6": 36,
+          "C7": 12
+        },
+        "protocol_stated_trained": 144
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-07",
+      "status": "PASS",
+      "rule": "best_single 必须为 Shared14=IR、UVSPEC15=Raman",
+      "observed": {
+        "n": 6,
+        "bad": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-08",
+      "status": "PASS",
+      "rule": "C5 主模型必须是 chem_label_gate；chem_sample_gate 不得为主模型",
+      "observed": {
+        "main_configs_in_C5": [
+          "chem_label_gate"
+        ],
+        "chem_label_rows": 6
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-09",
+      "status": "PASS",
+      "rule": "HC1–HC6 必须全部存在且都被矩阵引用",
+      "observed": {
+        "hypotheses": [
+          "HC1",
+          "HC2",
+          "HC3",
+          "HC4",
+          "HC5",
+          "HC6"
+        ],
+        "unknown_refs": [],
+        "unreferenced": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-10",
+      "status": "PASS",
+      "rule": "C5 必须具备 5 类对照（含训练/推断置换）",
+      "observed": {
+        "per_task": {
+          "UVSPEC15": {
+            "missing": []
+          },
+          "Shared14": {
+            "missing": []
+          }
+        },
+        "permuted_infer_tasks": [
+          "Shared14",
+          "UVSPEC15"
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-11",
+      "status": "PASS",
+      "rule": "chem 与 matched 必须同 Encoder 同容量但条件来源不同",
+      "observed": {
+        "UVSPEC15": {
+          "chem_src": "uvspec15_head_probs",
+          "matched_src": "random_projection_of_aux_embedding",
+          "same_encoder": true,
+          "same_params": true,
+          "same_extra_encoder": true,
+          "sources_differ": true
+        },
+        "Shared14": {
+          "chem_src": "uvspec15_head_probs",
+          "matched_src": "random_projection_of_aux_embedding",
+          "same_encoder": true,
+          "same_params": true,
+          "same_extra_encoder": true,
+          "sources_differ": true
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-12",
+      "status": "PASS",
+      "rule": "C6 辅助任务必须与主任务相反，且每个 trunk 有 λ=0 同架构对照",
+      "observed": {
+        "aux_task_equals_task": [],
+        "trunks": [
+          "aux_dualhead_chem_label",
+          "aux_dualhead_concat"
+        ],
+        "missing_lambda0": [],
+        "aux_head_params_by_Laux": {
+          "aux_dualhead_concat|Laux=15": [
+            [
+              7695,
+              7695
+            ]
+          ],
+          "aux_dualhead_concat|Laux=14": [
+            [
+              7182,
+              7182
+            ]
+          ],
+          "aux_dualhead_chem_label|Laux=15": [
+            [
+              5775,
+              5775
+            ]
+          ],
+          "aux_dualhead_chem_label|Laux=14": [
+            [
+              5390,
+              5390
+            ]
+          ]
+        },
+        "lambda_positive": [
+          "aux_dualhead_chem_label",
+          "aux_dualhead_concat"
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-13",
+      "status": "PASS",
+      "rule": "HC6 必须存在 IR+Raman 双模态 label gate，且不含任何 UV 信息",
+      "observed": {
+        "n": 6,
+        "bad": [],
+        "tasks": [
+          "Shared14",
+          "UVSPEC15"
+        ],
+        "n_task_seed": 6
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-14",
+      "status": "PASS",
+      "rule": "R1 补正审计必须存在、FAIL=0、41 项",
+      "observed": {
+        "summary": {
+          "PASS": 35,
+          "WARN": 3,
+          "FAIL": 0,
+          "NOT VERIFIED": 3
+        },
+        "n_checks": 41
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-14c",
+      "status": "PASS",
+      "rule": "Test 边界必须声明 proof_scope=self_registered_scope_only 且列出禁止表述",
+      "observed": {
+        "proof_scope": "self_registered_scope_only",
+        "has_A": true,
+        "has_B": true,
+        "forbidden_claims_listed": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-15",
+      "status": "PASS",
+      "rule": "trainable_params 必须由公式重算一致，且规范常数/冻结参数量正确",
+      "observed": {
+        "row_mismatch": [],
+        "canon_mismatch": [],
+        "frozen_mismatch": [],
+        "aux_head_mismatch": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-16",
+      "status": "PASS",
+      "rule": "SAP 必须固定标签全集、整次 undefined、n_valid/B、AP/AUROC/F1 分开、删除 Holm",
+      "observed": {
+        "fixed_label_set": true,
+        "whole_rep_undefined": true,
+        "n_valid": true,
+        "threshold_90": true,
+        "ap_auroc_f1_separate": true,
+        "no_holm": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-17",
+      "status": "PASS",
+      "rule": "C1 必须：行重复/零方差点 WARN、replay 硬 FAIL、容量按字节核验、无 ±1% 门禁",
+      "observed": {
+        "duplicate_is_warn": true,
+        "zero_var_warn": true,
+        "hard_fail_replay": true,
+        "capacity_bytes": true,
+        "no_pct_gate": true,
+        "strict_load": true,
+        "tolerance": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-18",
+      "status": "PASS",
+      "rule": "协议/SAP/假设/C1 不得出现显著性用语或保留 Holm 校正",
+      "observed": {
+        "banned_hits": {},
+        "holm_mentions": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-19",
+      "status": "PASS",
+      "rule": "假设注册必须给出 C7 暂定 / C8 探索性两套词表并声明不得混用",
+      "observed": {
+        "C7": [
+          "PROVISIONAL_SUPPORTED",
+          "PROVISIONAL_INSUFFICIENT",
+          "PROVISIONAL_NOT_SUPPORTED",
+          "NOT_APPLICABLE",
+          "NOT_EVALUATED"
+        ],
+        "C8": [
+          "EXPLORATORY_SUPPORTED",
+          "EXPLORATORY_INSUFFICIENT",
+          "EXPLORATORY_NOT_SUPPORTED",
+          "NOT_APPLICABLE",
+          "NOT_EVALUATED"
+        ],
+        "separation_stated": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-20",
+      "status": "PASS",
+      "rule": "依赖链必须覆盖 11 类依赖、18 个 checkpoint，且抽样哈希可复算",
+      "observed": {
+        "missing_categories": [],
+        "n_checkpoints": 18,
+        "bad_hash": [],
+        "recompute": {
+          "protocol": true,
+          "matrix": true
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-21",
+      "status": "PASS",
+      "rule": "Draft.1 全部文件必须保持不可变",
+      "observed": {
+        "n_checked": 12,
+        "changed": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-22",
+      "status": "PASS",
+      "rule": "frozen_backbone_params / shuffle_stage / shuffle_seed 必须自洽",
+      "observed": {
+        "bad": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-23",
+      "status": "PASS",
+      "rule": "任何实验的 selection_rule 都不得包含 test",
+      "observed": {
+        "violations": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-24",
+      "status": "PASS",
+      "rule": "协议、假设注册、架构规格、依赖链必须声明同一版本 line-c-v1.0-draft.2",
+      "observed": {
+        "protocol_mentions_version": true,
+        "hypotheses_version": "line-c-v1.0-draft.2",
+        "dependency_version": "line-c-v1.0-draft.2",
+        "architecture_mentions_version": true
+      },
+      "reason": ""
+    }
+  ],
+  "freeze_candidate_written": true,
+  "matrix_summary": {
+    "n_total": 192,
+    "n_trained": 144,
+    "n_eval_only": 48,
+    "trained_by_phase": {
+      "C2": 42,
+      "C3": 18,
+      "C4": 6,
+      "C5": 30,
+      "C6": 36,
+      "C7": 12
+    },
+    "by_role": {
+      "control": 54,
+      "diagnostic": 12,
+      "negative_control": 6,
+      "primary": 108,
+      "secondary": 12
+    }
+  },
+  "frozen": false
+}

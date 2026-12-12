@@ -1,0 +1,9 @@
+{
+  "schema": "line-c/c8/approval/v1",
+  "approved_by": "SpectraDB project owner (explicit message authorization, 2026-12-12)",
+  "approved_at": "2026-12-12T01:21:30.534702+08:00",
+  "scope": "LINE_C_C8_TEST_ONCE",
+  "freeze_sha256": "584b415184e06dc16f32a40d5858516f57af0d7695771da013b6369e042904d5",
+  "output_dir": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C8-TEST-PREDICTIONS",
+  "synthetic": false
+}

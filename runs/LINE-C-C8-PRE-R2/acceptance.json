@@ -1,0 +1,41 @@
+{
+  "schema": "line-c/c8-pre-r2/acceptance/v1",
+  "checked_at": "2026-12-09T16:07:52.974058+08:00",
+  "checks": {
+    "conditions_180": true,
+    "families_40_entries": true,
+    "permuted_6_zero_diff": true,
+    "test_refused": true,
+    "guard_negative_3": true,
+    "freeze_r3_candidate": true,
+    "freeze_r3_ids": true,
+    "freeze_protocol_unchanged": true
+  },
+  "evidence": {
+    "conditions": 180,
+    "family_entries": 40,
+    "permuted_max_diff": 0.0,
+    "test_refusal_rc": [
+      1
+    ],
+    "guard_negative": [
+      {
+        "case": "candidate_rejected",
+        "pass": true,
+        "msg": "TestAccessDenied"
+      },
+      {
+        "case": "duplicate_models_rejected",
+        "pass": true,
+        "msg": "TestAccessDenied"
+      },
+      {
+        "case": "empty_approver_rejected",
+        "pass": true,
+        "msg": "TestAccessDenied"
+      }
+    ]
+  },
+  "status": "PASS",
+  "note": "run-test 已实现但未授权，未读取 Test"
+}

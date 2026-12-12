@@ -1,0 +1,75 @@
+{
+  "policy": "validation_f1_per_label",
+  "thresholds": {
+    "0": {
+      "threshold": 0.6431300044059753,
+      "best_f1": 0.9756775538568451,
+      "status": "defined"
+    },
+    "1": {
+      "threshold": 0.3981289863586426,
+      "best_f1": 0.9749956889118814,
+      "status": "defined"
+    },
+    "2": {
+      "threshold": 0.626645028591156,
+      "best_f1": 0.9875181422351234,
+      "status": "defined"
+    },
+    "3": {
+      "threshold": 0.45121198892593384,
+      "best_f1": 0.8485092667203867,
+      "status": "defined"
+    },
+    "4": {
+      "threshold": 0.3080120086669922,
+      "best_f1": 0.8366982557341025,
+      "status": "defined"
+    },
+    "5": {
+      "threshold": 0.4444099962711334,
+      "best_f1": 0.7767441860465116,
+      "status": "defined"
+    },
+    "6": {
+      "threshold": 0.3525350093841553,
+      "best_f1": 0.9813839128907622,
+      "status": "defined"
+    },
+    "7": {
+      "threshold": 0.36991700530052185,
+      "best_f1": 0.8054094665664914,
+      "status": "defined"
+    },
+    "8": {
+      "threshold": 0.27138200402259827,
+      "best_f1": 0.8449658199004135,
+      "status": "defined"
+    },
+    "9": {
+      "threshold": 0.39041998982429504,
+      "best_f1": 0.9921657821582006,
+      "status": "defined"
+    },
+    "10": {
+      "threshold": 0.6681690216064453,
+      "best_f1": 0.8937634408602151,
+      "status": "defined"
+    },
+    "11": {
+      "threshold": 0.44366198778152466,
+      "best_f1": 0.833530106257379,
+      "status": "defined"
+    },
+    "12": {
+      "threshold": 0.5390949845314026,
+      "best_f1": 0.9941211052322163,
+      "status": "defined"
+    },
+    "13": {
+      "threshold": 0.12671999633312225,
+      "best_f1": 0.8571428571428571,
+      "status": "defined"
+    }
+  }
+}

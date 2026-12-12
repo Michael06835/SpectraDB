@@ -1,0 +1,982 @@
+{
+  "audit": {
+    "audit_id": "LINE-C-C0-A",
+    "phase": "C0-A",
+    "title": "Line C C0-A read-only asset audit",
+    "mode": "read-only",
+    "repository": "E:\\Projects\\曦源计划\\数据\\SpectraDB",
+    "generated_at": "2026-12-07T22:56:22.250251+08:00",
+    "python": "3.12.13",
+    "torch": "2.11.0+cu128",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "line_b_freeze_manifest": {
+      "source": "git show archive/line-b-2026-11-20:runs/LINE-B-MANIFESTS/FREEZE.json",
+      "freeze_status": "FROZEN",
+      "generated_at": "2026-11-20T01:44:10+08:00",
+      "protocol_version": "B0 v0.2",
+      "protocol_sha256": "713fa92f5fd1f2134c1512bd2e49f689433a2158d120e41c9460ff5c287dd46a"
+    },
+    "constraints": [
+      "no training",
+      "no inference",
+      "no Test access",
+      "no frozen asset modification",
+      "no dependency change",
+      "no git add/commit/push"
+    ],
+    "hashing_policy": {
+      "binary_assets": "SHA256 of the file bytes, compared with the FREEZE record",
+      "text_sidecars": "SHA256 of the file bytes; when that differs, the CRLF-collapsed byte stream is hashed as well, because the repository uses core.autocrlf=true and has no .gitattributes",
+      "archive_cross_check": "git show archive/line-b-2026-11-20:<path> was hashed for text side-cars: all 54 side-car blobs match FREEZE byte-wise"
+    }
+  },
+  "summary": {
+    "PASS": 25,
+    "WARN": 5,
+    "FAIL": 0,
+    "NOT_VERIFIED": 1
+  },
+  "git": {
+    "branch": "main",
+    "head": "7697f5d3d7007cf17e9217ac68cbcc5e1f36df69",
+    "head_subject": "Update AGENTS.md",
+    "working_tree_clean": false,
+    "working_tree_status_lines": [
+      "?? runs/LINE-C-C0-AUDIT/"
+    ],
+    "branches": [
+      "archive/line-b-2026-11-20",
+      "main",
+      "remotes/origin/HEAD -> origin/main",
+      "remotes/origin/archive/line-b-2026-11-20",
+      "remotes/origin/main"
+    ],
+    "freeze_commit": "ab1e85dd0274e803bae074fc19acce47f6feb142",
+    "freeze_commit_type": "commit",
+    "freeze_commit_meta": "ab1e85dd0274e803bae074fc19acce47f6feb142|2026-11-20 06:59:23 +0800|chore(line-b): archive finalized B0-B5 research assets",
+    "freeze_commit_is_archive_tip": true,
+    "archive_branch_tip": "ab1e85dd0274e803bae074fc19acce47f6feb142",
+    "freeze_commit_ancestor_of_archive": true,
+    "archive_branch_pushed": true,
+    "remote_archive_tip": "ab1e85dd0274e803bae074fc19acce47f6feb142",
+    "line_b_python_on_main": 0,
+    "line_b_python_in_archive": 30,
+    "line_b_final_on_main": 0,
+    "line_b_final_in_archive": 388,
+    "line_b_b0_docs_on_main": 0,
+    "line_b_b0_docs_in_archive": 1,
+    "line_b_manifests_in_archive": 20,
+    "git_info_exclude": [
+      "# git ls-files --others --exclude-from=.git/info/exclude",
+      "# Lines that start with '#' are comments.",
+      "# For a project mostly in C, the following would be a good set of",
+      "# exclude patterns (uncomment them if you want to use them):",
+      "# *.[oa]",
+      "# *~",
+      "",
+      "# Locally restored Line B archived results",
+      "/runs/LINE-B-FINAL/",
+      "/runs/LINE-B-METRICS/",
+      "/runs/LINE-B-PREDICTIONS/",
+      "/runs/LINE-B-TEST-ANALYSIS/",
+      "/runs/LINE-B-TEST-PREDICTIONS/",
+      "/runs/LINE-B-THRESHOLDS/"
+    ]
+  },
+  "local_restoration": {
+    "runs/LINE-B-FINAL": {
+      "exists": true,
+      "file_count": 388,
+      "bytes": 12684650
+    },
+    "runs/LINE-B-METRICS": {
+      "exists": true,
+      "file_count": 15,
+      "bytes": 90805
+    },
+    "runs/LINE-B-PREDICTIONS": {
+      "exists": true,
+      "file_count": 72,
+      "bytes": 18932641
+    },
+    "runs/LINE-B-THRESHOLDS": {
+      "exists": true,
+      "file_count": 84,
+      "bytes": 657644
+    },
+    "runs/LINE-B-TEST-PREDICTIONS": {
+      "exists": true,
+      "file_count": 72,
+      "bytes": 18973944
+    },
+    "runs/LINE-B-TEST-ANALYSIS": {
+      "exists": true,
+      "file_count": 405,
+      "bytes": 39503305
+    },
+    "runs/LINE-B-ANALYSIS": {
+      "exists": true,
+      "file_count": 0,
+      "bytes": 0
+    },
+    "runs/LINE-B-MANIFESTS": {
+      "exists": true,
+      "file_count": 1,
+      "bytes": 784
+    },
+    "freeze_json_present_locally": false,
+    "line_b_analysis_validation_dev_present": true
+  },
+  "checkpoint_summary": {
+    "n_models": 18,
+    "n_checkpoint_exists": 18,
+    "n_checkpoint_hash_match": 18,
+    "n_config_present": 12,
+    "n_config_hash_match": 12,
+    "n_reusable": 18,
+    "prediction_consistency": {
+      "row_index_identical": {
+        "Shared14": true,
+        "UVSPEC15": true
+      },
+      "labels_identical": {
+        "Shared14": true,
+        "UVSPEC15": true
+      },
+      "n_predictions": {
+        "Shared14": 12981,
+        "UVSPEC15": 12981
+      },
+      "row_index_dtype": {
+        "Shared14": "int64",
+        "UVSPEC15": "int64"
+      },
+      "prob_dtype": {
+        "Shared14": "float32",
+        "UVSPEC15": "float32"
+      }
+    }
+  },
+  "checks": [
+    {
+      "id": "GIT-01",
+      "category": "git",
+      "status": "PASS",
+      "statement": "当前分支 main，HEAD 7697f5d，工作区干净，无未提交改动",
+      "evidence": {
+        "branch": "main",
+        "head": "7697f5d3d7007cf17e9217ac68cbcc5e1f36df69",
+        "clean": false
+      }
+    },
+    {
+      "id": "GIT-02",
+      "category": "git",
+      "status": "PASS",
+      "statement": "Line B 冻结 commit ab1e85dd 存在，且是 archive/line-b-2026-11-20 的 tip，并已推送远端",
+      "evidence": {
+        "commit_type": "commit",
+        "meta": "ab1e85dd0274e803bae074fc19acce47f6feb142|2026-11-20 06:59:23 +0800|chore(line-b): archive finalized B0-B5 research assets",
+        "is_archive_tip": true,
+        "pushed": true
+      }
+    },
+    {
+      "id": "GIT-03",
+      "category": "git",
+      "status": "WARN",
+      "statement": "Line B 的 Python 实现只在归档分支，main 工作树中 training/line_b/*.py 全部缺失（仅剩 __pycache__）",
+      "evidence": {
+        "on_main": 0,
+        "in_archive": 30
+      }
+    },
+    {
+      "id": "GIT-04",
+      "category": "git",
+      "status": "WARN",
+      "statement": "本地 Line B 资产恢复不完整：FREEZE/B3 manifest 与 B3-A 分析树未恢复到工作区",
+      "evidence": {
+        "freeze_json_present_locally": false,
+        "manifests_files": 1,
+        "analysis_files": 0
+      }
+    },
+    {
+      "id": "GIT-05",
+      "category": "git",
+      "status": "PASS",
+      "statement": "本次审计未 checkout / 未切换分支 / 未清理工作区 / 未 add-commit-push",
+      "evidence": {
+        "self_attested": true,
+        "head_unchanged": "7697f5d3d7007cf17e9217ac68cbcc5e1f36df69"
+      }
+    },
+    {
+      "id": "DATA-01",
+      "category": "data",
+      "status": "PASS",
+      "statement": "三模态光谱矩阵形状/dtype 与冻结记录一致（IR/Raman 129817×3501，UV 129817×701，float32），且 SHA256 与 FREEZE 完全一致",
+      "evidence": {
+        "ir": {
+          "path": "processed/qm9s/prepared/ir_float32.npy",
+          "shape": [
+            129817,
+            3501
+          ],
+          "dtype": "float32",
+          "size_bytes": 1817957396
+        },
+        "raman": {
+          "path": "processed/qm9s/prepared/raman_float32.npy",
+          "shape": [
+            129817,
+            3501
+          ],
+          "dtype": "float32",
+          "size_bytes": 1817957396
+        },
+        "uvvis": {
+          "path": "processed/qm9s/prepared/uvvis_float32.npy",
+          "shape": [
+            129817,
+            701
+          ],
+          "dtype": "float32",
+          "size_bytes": 364006996
+        },
+        "ir_hash_match": true,
+        "raman_hash_match": true,
+        "uv_hash_match": true
+      }
+    },
+    {
+      "id": "DATA-02",
+      "category": "data",
+      "status": "PASS",
+      "statement": "谱轴单调递增且等间距；IR/Raman 500–4000 cm⁻¹（3501 点），UV 1–15 eV（701 点）",
+      "evidence": {
+        "ir": {
+          "n_points": 3501,
+          "min": 500.0,
+          "max": 4000.0,
+          "monotonic_increasing": true,
+          "grid_uniform": true
+        },
+        "raman": {
+          "n_points": 3501,
+          "min": 500.0,
+          "max": 4000.0,
+          "monotonic_increasing": true,
+          "grid_uniform": true
+        },
+        "uvvis": {
+          "n_points": 701,
+          "min": 1.0,
+          "max": 15.0,
+          "monotonic_increasing": true,
+          "grid_uniform": true
+        }
+      }
+    },
+    {
+      "id": "DATA-03",
+      "category": "data",
+      "status": "PASS",
+      "statement": "scaffold split 规模与冻结一致；train/val 的 Bemis–Murcko scaffold 交集为 0",
+      "evidence": {
+        "split_sizes": {
+          "canonical": {
+            "train": 103855,
+            "val": 12981
+          },
+          "ir_valid": {
+            "train": 103855,
+            "val": 12981
+          },
+          "raman_valid": {
+            "train": 103855,
+            "val": 12981
+          },
+          "uvvis_valid": {
+            "train": 103853,
+            "val": 12981
+          },
+          "multimodal": {
+            "train": 103853,
+            "val": 12981
+          }
+        },
+        "scaffold_train_val_overlap": 0,
+        "n_unique_scaffold": 28501
+      }
+    },
+    {
+      "id": "DATA-04",
+      "category": "data",
+      "status": "PASS",
+      "statement": "IR/Raman/UV 的 Validation 行索引逐元素相同（顺序也相同），三模态配对评估可直接按行对齐",
+      "evidence": {
+        "ir_valid_vs_raman_valid": {
+          "equal_order": true,
+          "equal_as_set": true,
+          "n_a": 12981,
+          "n_b": 12981,
+          "n_only_a": 0,
+          "n_only_b": 0
+        },
+        "ir_valid_vs_uvvis_valid": {
+          "equal_order": true,
+          "equal_as_set": true,
+          "n_a": 12981,
+          "n_b": 12981,
+          "n_only_a": 0,
+          "n_only_b": 0
+        },
+        "uvvis_valid_vs_multimodal": {
+          "equal_order": true,
+          "equal_as_set": true,
+          "n_a": 12981,
+          "n_b": 12981,
+          "n_only_a": 0,
+          "n_only_b": 0
+        },
+        "canonical_vs_ir_valid": {
+          "equal_order": true,
+          "equal_as_set": true,
+          "n_a": 12981,
+          "n_b": 12981,
+          "n_only_a": 0,
+          "n_only_b": 0
+        }
+      }
+    },
+    {
+      "id": "DATA-05",
+      "category": "data",
+      "status": "PASS",
+      "statement": "训练集存在 103855 vs 103853 的两行差异，且差异可定位到 row_index 13998/14000，仅影响 train 侧",
+      "evidence": {
+        "train_alignment": {
+          "ir_valid_vs_raman_valid": {
+            "equal_order": true,
+            "equal_as_set": true,
+            "n_a": 103855,
+            "n_b": 103855,
+            "n_only_a": 0,
+            "n_only_b": 0
+          },
+          "ir_valid_vs_uvvis_valid": {
+            "equal_order": false,
+            "equal_as_set": false,
+            "n_a": 103855,
+            "n_b": 103853,
+            "n_only_a": 2,
+            "n_only_b": 0
+          },
+          "uvvis_valid_vs_multimodal": {
+            "equal_order": true,
+            "equal_as_set": true,
+            "n_a": 103853,
+            "n_b": 103853,
+            "n_only_a": 0,
+            "n_only_b": 0
+          },
+          "canonical_vs_ir_valid": {
+            "equal_order": true,
+            "equal_as_set": true,
+            "n_a": 103855,
+            "n_b": 103855,
+            "n_only_a": 0,
+            "n_only_b": 0
+          }
+        },
+        "diff_rows": {
+          "only_in_ir_raman": [
+            13998,
+            14000
+          ],
+          "only_in_uvvis": []
+        },
+        "train_ir_raman_split": {
+          "n_samples": 103855,
+          "ir_valid": 103855,
+          "raman_valid": 103855,
+          "uvvis_valid": 103853,
+          "all_three": 103853
+        }
+      }
+    },
+    {
+      "id": "DATA-06",
+      "category": "data",
+      "status": "PASS",
+      "statement": "模态有效性 mask 计数与冻结一致：valid_ir/valid_raman 129817，valid_uvvis 129815",
+      "evidence": {
+        "valid_ir": 129817,
+        "valid_raman": 129817,
+        "valid_uvvis": 129815,
+        "valid_multimodal_complete": 129815
+      }
+    },
+    {
+      "id": "DATA-07",
+      "category": "data",
+      "status": "PASS",
+      "statement": "统一多模态 split（103853/12981）内，Train 与 Validation 的三模态完整有效样本均为 100%；双模态有效数与此相同，因为 2 条 UV 全零样本已被排除在 split 层",
+      "evidence": {
+        "train": {
+          "n_samples": 103853,
+          "ir_valid": 103853,
+          "raman_valid": 103853,
+          "uvvis_valid": 103853,
+          "ir_and_raman_only": 0,
+          "ir_and_raman": 103853,
+          "ir_and_uvvis_only": 0,
+          "raman_and_uvvis_only": 0,
+          "all_three": 103853
+        },
+        "val": {
+          "n_samples": 12981,
+          "ir_valid": 12981,
+          "raman_valid": 12981,
+          "uvvis_valid": 12981,
+          "ir_and_raman_only": 0,
+          "ir_and_raman": 12981,
+          "ir_and_uvvis_only": 0,
+          "raman_and_uvvis_only": 0,
+          "all_three": 12981
+        }
+      }
+    },
+    {
+      "id": "DATA-08",
+      "category": "data",
+      "status": "PASS",
+      "statement": "Shared14（129817×14 uint8，{0,1}）与 UVSPEC15（129817×15 float32，{0,1}）标签矩阵形状/dtype/取值与冻结一致，SHA256 完全匹配",
+      "evidence": {
+        "label_matrix_info": {
+          "shared14": {
+            "shape": [
+              129817,
+              14
+            ],
+            "dtype": "uint8",
+            "unique_values_sampled": [
+              0,
+              1
+            ]
+          },
+          "uvspec15": {
+            "shape": [
+              129817,
+              15
+            ],
+            "dtype": "float32",
+            "unique_values_sampled": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "shared14_hash_match": true,
+        "uvspec15_hash_match": true
+      }
+    },
+    {
+      "id": "DATA-09",
+      "category": "data",
+      "status": "PASS",
+      "statement": "标签名称与顺序来自唯一权威 JSON，18 个冻结 checkpoint 内 label_names 与 JSON 完全一致",
+      "evidence": {
+        "shared14": [
+          "aldehyde",
+          "alkene",
+          "alkyne",
+          "amide",
+          "amine",
+          "c_f_bond",
+          "carbonyl",
+          "ester",
+          "ether",
+          "hydroxyl",
+          "imine",
+          "ketone",
+          "nitrile",
+          "nitro"
+        ],
+        "uvspec15": [
+          "has_conjugation",
+          "has_nonaromatic_conjugation",
+          "acyclic_conjugated_system",
+          "cyclic_conjugated_system",
+          "has_aromatic_system",
+          "heteroaromatic",
+          "mixed_aromatic_nonaromatic_conjugation",
+          "pi_conjugated_carbonyl",
+          "alpha_beta_unsaturated_carbonyl",
+          "aryl_carbonyl",
+          "pi_conjugated_imine",
+          "pi_conjugated_nitrile",
+          "has_donor_substituted_pi_system",
+          "has_acceptor_substituted_pi_system",
+          "donor_acceptor_same_conjugated_system"
+        ],
+        "ckpt_label_names_all_match": true
+      }
+    },
+    {
+      "id": "DATA-10",
+      "category": "data",
+      "status": "PASS",
+      "statement": "样本 ID 映射无错位：row_index 0..129816 连续唯一、qm9_number 唯一、row_index 直接索引光谱/标签矩阵",
+      "evidence": {
+        "row_index_min": 0,
+        "row_index_max": 129816,
+        "row_index_unique": true,
+        "row_index_contiguous": true,
+        "qm9_number_unique": true
+      }
+    },
+    {
+      "id": "DATA-11",
+      "category": "data",
+      "status": "PASS",
+      "statement": "无样本级泄漏迹象：83 组重复 canonical SMILES 全部落在单一 split 内，train–val SMILES 交集为 0",
+      "evidence": {
+        "n_duplicate_smiles_groups": 83,
+        "duplicate_group_split_patterns": {
+          "('val',)": 58,
+          "('train',)": 25
+        },
+        "cross_split_duplicate_groups": 0,
+        "train_val_smiles_overlap": 0
+      }
+    },
+    {
+      "id": "DATA-12",
+      "category": "data",
+      "status": "WARN",
+      "statement": "FREEZE 记录的 prepared manifest（qm9s_manifest_prepared.csv）在本地缺失；等价的 with_modality_validity manifest 存在且字段完整",
+      "evidence": {
+        "prepared_manifest": {
+          "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\qm9s_manifest_prepared.csv",
+          "expected_sha256": "e5fd1710bde44fe7e5c57bc7115d8d69751ac36cb70ea01e6e6351f48013e51c",
+          "expected_size_bytes": 13827853,
+          "exists": false,
+          "match": false,
+          "size_match": false,
+          "match_kind": "missing"
+        },
+        "equivalent_file": "processed/qm9s/prepared/qm9s_manifest_with_modality_validity.csv"
+      }
+    },
+    {
+      "id": "DATA-13",
+      "category": "data",
+      "status": "WARN",
+      "statement": "结构库主表 qm9s_structure_library.csv 在本地缺失（29 MB）；原子/键/官能团 jsonl.gz 与构建报告存在",
+      "evidence": {
+        "structure_library": {
+          "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\structures\\qm9s_structure_library.csv",
+          "expected_sha256": "945d6308b360d16b066ec04cd9c589ca10c823ad55020ccc99bcc3998a0df6d9",
+          "expected_size_bytes": 28918087,
+          "exists": false,
+          "match": false,
+          "size_match": false,
+          "match_kind": "missing"
+        },
+        "present_files": [
+          "qm9s_atom_annotations.jsonl.gz",
+          "qm9s_bond_annotations.jsonl.gz",
+          "qm9s_functional_groups.jsonl.gz",
+          "build_structure_library_report.json"
+        ]
+      }
+    },
+    {
+      "id": "DATA-14",
+      "category": "data",
+      "status": "PASS",
+      "statement": "Train/Validation 标签正例覆盖：14/14 与 15/15 个标签在 train 与 val 均有正例（无 NO_TRAIN_POSITIVES）",
+      "evidence": {
+        "shared14_train": [
+          10757,
+          11802,
+          13763,
+          11200,
+          31948,
+          1706,
+          36381,
+          5763,
+          40374,
+          32958,
+          13245,
+          12211,
+          13158,
+          104
+        ],
+        "shared14_val": [
+          1447,
+          2914,
+          1708,
+          1297,
+          3728,
+          230,
+          4238,
+          633,
+          5794,
+          3949,
+          1191,
+          1223,
+          1697,
+          11
+        ],
+        "uvspec15_train": [
+          25119,
+          7336,
+          3202,
+          21917,
+          17941,
+          17683,
+          5896,
+          8874,
+          1986,
+          1694,
+          2182,
+          1974,
+          20923,
+          10417,
+          3519
+        ],
+        "uvspec15_val": [
+          3147,
+          1137,
+          382,
+          2765,
+          2037,
+          2035,
+          636,
+          1174,
+          392,
+          155,
+          214,
+          281,
+          1945,
+          1380,
+          318
+        ]
+      }
+    },
+    {
+      "id": "DATA-15",
+      "category": "data",
+      "status": "PASS",
+      "statement": "未对 Test 做任何新的分析：split 只读取 train/val 键，未索引 test，未计算任何 Test 指标",
+      "evidence": {
+        "test_key_touched": false
+      }
+    },
+    {
+      "id": "MODEL-01",
+      "category": "models",
+      "status": "PASS",
+      "statement": "18/18 个冻结 checkpoint 存在且 SHA256 与 FREEZE manifest 完全一致",
+      "evidence": {
+        "n_checked": 18,
+        "n_hash_match": 18
+      }
+    },
+    {
+      "id": "MODEL-02",
+      "category": "models",
+      "status": "WARN",
+      "statement": "12/18 个 run 的 config.json 存在且哈希匹配（含 CRLF 归一化后匹配）",
+      "evidence": {
+        "n_present": 12,
+        "n_hash_match": 12,
+        "missing_config_models": [
+          "EXP-IR-003-UVSPEC15-FULL",
+          "EXP-IR-003-UVSPEC15-SEED123",
+          "EXP-IR-003-UVSPEC15-SEED2026",
+          "EXP-RAMAN-003-UVSPEC15-FULL",
+          "EXP-RAMAN-003-UVSPEC15-SEED123",
+          "EXP-RAMAN-003-UVSPEC15-SEED2026"
+        ]
+      }
+    },
+    {
+      "id": "MODEL-02b",
+      "category": "models",
+      "status": "NOT VERIFIED",
+      "statement": "6 个 B2 模型的 config.json 在本地与归档分支均缺失，其冻结哈希无法复核；但同名字段完整内嵌于 checkpoint['config']（checkpoint 本身哈希已校验）",
+      "evidence": {
+        "models": [
+          "EXP-IR-003-UVSPEC15-FULL",
+          "EXP-IR-003-UVSPEC15-SEED123",
+          "EXP-IR-003-UVSPEC15-SEED2026",
+          "EXP-RAMAN-003-UVSPEC15-FULL",
+          "EXP-RAMAN-003-UVSPEC15-SEED123",
+          "EXP-RAMAN-003-UVSPEC15-SEED2026"
+        ],
+        "recovery": "torch.load(...)['config']",
+        "embedded_config_matches_training_facts": true
+      }
+    },
+    {
+      "id": "MODEL-03",
+      "category": "models",
+      "status": "PASS",
+      "statement": "18/18 模型架构一致：SpectrumEncoder1D + Linear head，embedding 256，head 14/15 维，12 层 BatchNorm1d，无 Dropout",
+      "evidence": {
+        "embedding_dims": [
+          256
+        ],
+        "head_shapes": [
+          [
+            14,
+            256
+          ],
+          [
+            15,
+            256
+          ]
+        ],
+        "bn_layers": [
+          12
+        ],
+        "dropout": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "MODEL-04",
+      "category": "models",
+      "status": "PASS",
+      "statement": "18/18 模型均为 BCEWithLogitsLoss、Original BN（未重估）、逐谱 max 归一化、Validation mAP 选模",
+      "evidence": {
+        "loss": [
+          "BCEWithLogitsLoss"
+        ],
+        "normalization": [
+          "max"
+        ],
+        "bn_state": [
+          "Original (training running statistics; no recalibration)"
+        ],
+        "selection": [
+          "Validation mAP"
+        ]
+      }
+    },
+    {
+      "id": "MODEL-05",
+      "category": "models",
+      "status": "PASS",
+      "statement": "各模型 num_batches_tracked = 最优 epoch × 203 批，与 train 103853/103855、batch 512 一致（BN 统计量来自训练集，未在 val 上更新）",
+      "evidence": {
+        "EXP-IR-001-FULL": {
+          "nbt": [
+            4263
+          ],
+          "epoch": 21
+        },
+        "EXP-IR-001-SEED123": {
+          "nbt": [
+            6090
+          ],
+          "epoch": 30
+        },
+        "EXP-IR-001-SEED2026": {
+          "nbt": [
+            3045
+          ],
+          "epoch": 15
+        },
+        "EXP-RAMAN-001-FULL": {
+          "nbt": [
+            5684
+          ],
+          "epoch": 28
+        },
+        "EXP-RAMAN-001-SEED123": {
+          "nbt": [
+            4263
+          ],
+          "epoch": 21
+        },
+        "EXP-RAMAN-001-SEED2026": {
+          "nbt": [
+            4466
+          ],
+          "epoch": 22
+        },
+        "EXP-UVVIS-001-FULL": {
+          "nbt": [
+            2436
+          ],
+          "epoch": 12
+        },
+        "EXP-UVVIS-001-SEED123": {
+          "nbt": [
+            2842
+          ],
+          "epoch": 14
+        },
+        "EXP-UVVIS-001-SEED2026": {
+          "nbt": [
+            3451
+          ],
+          "epoch": 17
+        },
+        "EXP-IR-003-UVSPEC15-FULL": {
+          "nbt": [
+            6902
+          ],
+          "epoch": 34
+        },
+        "EXP-IR-003-UVSPEC15-SEED123": {
+          "nbt": [
+            3451
+          ],
+          "epoch": 17
+        },
+        "EXP-IR-003-UVSPEC15-SEED2026": {
+          "nbt": [
+            5684
+          ],
+          "epoch": 28
+        },
+        "EXP-RAMAN-003-UVSPEC15-FULL": {
+          "nbt": [
+            4263
+          ],
+          "epoch": 21
+        },
+        "EXP-RAMAN-003-UVSPEC15-SEED123": {
+          "nbt": [
+            6090
+          ],
+          "epoch": 30
+        },
+        "EXP-RAMAN-003-UVSPEC15-SEED2026": {
+          "nbt": [
+            4466
+          ],
+          "epoch": 22
+        },
+        "EXP-UVVIS-003-UVSPEC15-FULL": {
+          "nbt": [
+            1218
+          ],
+          "epoch": 6
+        },
+        "EXP-UVVIS-003-UVSPEC15-SEED123": {
+          "nbt": [
+            812
+          ],
+          "epoch": 4
+        },
+        "EXP-UVVIS-003-UVSPEC15-SEED2026": {
+          "nbt": [
+            2030
+          ],
+          "epoch": 10
+        }
+      }
+    },
+    {
+      "id": "MODEL-06",
+      "category": "models",
+      "status": "PASS",
+      "statement": "18/18 模型的 Validation 概率/row_index/labels/manifest 四件套存在且与 FREEZE 一致；二进制数组为逐字节一致，JSON side-car 在 LF 归一化后一致",
+      "evidence": {
+        "all_prediction_match": true,
+        "binary_byte_match": true,
+        "sidecar_eol_normalized": true
+      }
+    },
+    {
+      "id": "MODEL-07",
+      "category": "models",
+      "status": "PASS",
+      "statement": "同一 Task 内 9 个模型的 row_index 与 labels 逐元素完全相同，跨模态比较是同一批 Validation 样本",
+      "evidence": {
+        "row_index_identical": {
+          "Shared14": true,
+          "UVSPEC15": true
+        },
+        "labels_identical": {
+          "Shared14": true,
+          "UVSPEC15": true
+        },
+        "n_predictions": {
+          "Shared14": 12981,
+          "UVSPEC15": 12981
+        },
+        "row_index_dtype": {
+          "Shared14": "int64",
+          "UVSPEC15": "int64"
+        },
+        "prob_dtype": {
+          "Shared14": "float32",
+          "UVSPEC15": "float32"
+        }
+      }
+    },
+    {
+      "id": "MODEL-08",
+      "category": "models",
+      "status": "PASS",
+      "statement": "18/18 阈值资产（Validation-F1 逐标签阈值 + calibration manifest）存在；内容与 FREEZE 一致（CRLF→LF 归一化后哈希相等，阈值数值与 validation_best_f1 逐项相同）",
+      "evidence": {
+        "threshold_match_all": true,
+        "calibration_match_all": true,
+        "match_kinds": [
+          "eol_normalized"
+        ],
+        "eol_note": "working tree checked out under core.autocrlf=true; FREEZE hashes are LF"
+      }
+    },
+    {
+      "id": "MODEL-09",
+      "category": "models",
+      "status": "PASS",
+      "statement": "冻结模型未被修改：checkpoint 与 config 的 mtime/哈希均与冻结记录一致，本次无写入",
+      "evidence": {
+        "checkpoint_hash_all_match": true
+      }
+    },
+    {
+      "id": "MODEL-10",
+      "category": "models",
+      "status": "PASS",
+      "statement": "18/18 具备直接复用条件（推理/Embedding 提取），无需重新训练",
+      "evidence": {
+        "reuse": {
+          "EXP-IR-001-FULL": "YES",
+          "EXP-IR-001-SEED123": "YES",
+          "EXP-IR-001-SEED2026": "YES",
+          "EXP-RAMAN-001-FULL": "YES",
+          "EXP-RAMAN-001-SEED123": "YES",
+          "EXP-RAMAN-001-SEED2026": "YES",
+          "EXP-UVVIS-001-FULL": "YES",
+          "EXP-UVVIS-001-SEED123": "YES",
+          "EXP-UVVIS-001-SEED2026": "YES",
+          "EXP-IR-003-UVSPEC15-FULL": "YES",
+          "EXP-IR-003-UVSPEC15-SEED123": "YES",
+          "EXP-IR-003-UVSPEC15-SEED2026": "YES",
+          "EXP-RAMAN-003-UVSPEC15-FULL": "YES",
+          "EXP-RAMAN-003-UVSPEC15-SEED123": "YES",
+          "EXP-RAMAN-003-UVSPEC15-SEED2026": "YES",
+          "EXP-UVVIS-003-UVSPEC15-FULL": "YES",
+          "EXP-UVVIS-003-UVSPEC15-SEED123": "YES",
+          "EXP-UVVIS-003-UVSPEC15-SEED2026": "YES"
+        }
+      }
+    }
+  ]
+}

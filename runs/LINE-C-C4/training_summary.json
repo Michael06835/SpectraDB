@@ -1,0 +1,92 @@
+{
+  "phase": "C4",
+  "n_runs": 6,
+  "n_skipped": 0,
+  "skipped": [],
+  "results": [
+    {
+      "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+      "best_epoch": 25,
+      "best_ap": 0.982440078272318,
+      "epochs": 33,
+      "seconds": 34.5,
+      "params": 209848,
+      "gate_shape": [
+        12981,
+        14,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+      "best_epoch": 27,
+      "best_ap": 0.9844514393466012,
+      "epochs": 35,
+      "seconds": 35.2,
+      "params": 209848,
+      "gate_shape": [
+        12981,
+        14,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+      "best_epoch": 14,
+      "best_ap": 0.9735356224972087,
+      "epochs": 22,
+      "seconds": 22.7,
+      "params": 209848,
+      "gate_shape": [
+        12981,
+        14,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+      "best_epoch": 19,
+      "best_ap": 0.9671451809089356,
+      "epochs": 27,
+      "seconds": 27.9,
+      "params": 210748,
+      "gate_shape": [
+        12981,
+        15,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+      "best_epoch": 30,
+      "best_ap": 0.9644633981400286,
+      "epochs": 38,
+      "seconds": 39.3,
+      "params": 210748,
+      "gate_shape": [
+        12981,
+        15,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "best_epoch": 20,
+      "best_ap": 0.9657808702359251,
+      "epochs": 28,
+      "seconds": 29.1,
+      "params": 210748,
+      "gate_shape": [
+        12981,
+        15,
+        3
+      ],
+      "reload_ok": true
+    }
+  ]
+}

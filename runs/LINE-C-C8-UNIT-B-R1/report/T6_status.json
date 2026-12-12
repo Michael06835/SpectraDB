@@ -1,0 +1,6 @@
+{
+  "source": "runs/LINE-C-C7-VERIFY-R1/c7_per_label_bootstrap_report.json",
+  "effects": "runs/LINE-C-C7-VERIFY-R1/c7_per_label_bootstrap_effects.npz",
+  "exists": true,
+  "note": "\u9010\u6807\u7b7e AP \u6b63\u5f0f CI \u590d\u7528\uff1bF1 \u5b9a\u5411\u8865\u5145\u672a\u5728\u672c\u8f6e\u6267\u884c"
+}

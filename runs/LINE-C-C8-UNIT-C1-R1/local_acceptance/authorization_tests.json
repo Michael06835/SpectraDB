@@ -1,0 +1,310 @@
+{
+  "n": 48,
+  "n_pass": 47,
+  "n_skipped": 1,
+  "results": [
+    {
+      "case": "valid freeze and approval",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true
+    },
+    {
+      "case": "missing approval",
+      "expected": "FileNotFoundError",
+      "actual": "FileNotFoundError",
+      "passed": true
+    },
+    {
+      "case": "empty approver",
+      "expected": "approved_by",
+      "actual": "AuthError: approved_by empty or not a string",
+      "passed": true
+    },
+    {
+      "case": "null approver",
+      "expected": "approved_by",
+      "actual": "AuthError: approved_by empty or not a string",
+      "passed": true
+    },
+    {
+      "case": "invalid time",
+      "expected": "not a valid ISO",
+      "actual": "AuthError: approval.approved_at not a valid ISO datetime",
+      "passed": true
+    },
+    {
+      "case": "no timezone",
+      "expected": "timezone",
+      "actual": "AuthError: approval.approved_at must carry timezone",
+      "passed": true
+    },
+    {
+      "case": "early approval",
+      "expected": "outside freeze-to-now",
+      "actual": "AuthError: approval time outside freeze-to-now interval",
+      "passed": true
+    },
+    {
+      "case": "future approval",
+      "expected": "outside freeze-to-now",
+      "actual": "AuthError: approval time outside freeze-to-now interval",
+      "passed": true
+    },
+    {
+      "case": "wrong binding",
+      "expected": "not bound",
+      "actual": "AuthError: approval not bound to this freeze sha",
+      "passed": true
+    },
+    {
+      "case": "nonboolean synthetic",
+      "expected": "boolean",
+      "actual": "AuthError: synthetic must be boolean",
+      "passed": true
+    },
+    {
+      "case": "real approval in synthetic namespace",
+      "expected": "synthetic-only",
+      "actual": "AuthError: synthetic-only approval required",
+      "passed": true
+    },
+    {
+      "case": "future freeze",
+      "expected": "future freeze",
+      "actual": "AuthError: future freeze time",
+      "passed": true
+    },
+    {
+      "case": "candidate",
+      "expected": "not FROZEN",
+      "actual": "AuthError: freeze schema or status is not FROZEN",
+      "passed": true
+    },
+    {
+      "case": "wrong trained",
+      "expected": "authoritative set",
+      "actual": "AuthError: freeze trained does not match authoritative set",
+      "passed": true
+    },
+    {
+      "case": "wrong c8",
+      "expected": "authoritative set",
+      "actual": "AuthError: freeze c8 does not match authoritative set",
+      "passed": true
+    },
+    {
+      "case": "wrong excluded",
+      "expected": "authoritative set",
+      "actual": "AuthError: freeze excluded does not match authoritative set",
+      "passed": true
+    },
+    {
+      "case": "only one checkpoint",
+      "expected": "incomplete",
+      "actual": "AuthError: incomplete checkpoint coverage",
+      "passed": true
+    },
+    {
+      "case": "missing role",
+      "expected": "required dependency",
+      "actual": "AuthError: missing or duplicate required dependency role",
+      "passed": true
+    },
+    {
+      "case": "empty assets",
+      "expected": "empty",
+      "actual": "AuthError: empty or unsupported asset table; use explicit list",
+      "passed": true
+    },
+    {
+      "case": "nested map rejected",
+      "expected": "unsupported",
+      "actual": "AuthError: empty or unsupported asset table; use explicit list",
+      "passed": true
+    },
+    {
+      "case": "duplicate path",
+      "expected": "duplicate asset path",
+      "actual": "AuthError: duplicate asset path",
+      "passed": true
+    },
+    {
+      "case": "checkpoint sha",
+      "expected": "sha mismatch",
+      "actual": "AuthError: asset sha mismatch: LC-C2-CONCAT_LINEAR-IR_Raman-Shared14-S123.pt",
+      "passed": true
+    },
+    {
+      "case": "config sha",
+      "expected": "sha mismatch",
+      "actual": "AuthError: asset sha mismatch: LC-C2-CONCAT_LINEAR-IR_Raman-Shared14-S123.json",
+      "passed": true
+    },
+    {
+      "case": "threshold_registry sha",
+      "expected": "sha mismatch",
+      "actual": "AuthError: asset sha mismatch: thresholds.json",
+      "passed": true
+    },
+    {
+      "case": "wrong config with valid sha",
+      "expected": "config identity",
+      "actual": "AuthError: config identity or parameter mismatch",
+      "passed": true
+    },
+    {
+      "case": "missing dependency file",
+      "expected": "asset missing",
+      "actual": "AuthError: asset missing or not regular: split.npz",
+      "passed": true
+    },
+    {
+      "case": "path escape",
+      "expected": "path escape",
+      "actual": "AuthError: path escape or absolute path",
+      "passed": true
+    },
+    {
+      "case": "absolute path",
+      "expected": "absolute path",
+      "actual": "AuthError: path escape or absolute path",
+      "passed": true
+    },
+    {
+      "case": "symlink escape",
+      "expected": "path escapes root",
+      "actual": "[WinError 1314] 客户端没有所需的特权。: 'C:\\\\Users\\\\杨兆宇\\\\AppData\\\\Local\\\\Temp\\\\c8-c1-synthetic-06s0tybd' -> 'C:\\\\Users\\\\杨兆宇\\\\AppData\\\\Local\\\\Temp\\\\c8-c1-synthetic-06s0tybd\\\\main\\\\assets\\\\outside-link'",
+      "passed": null
+    },
+    {
+      "case": "duplicate JSON",
+      "expected": "duplicate json key",
+      "actual": "AuthError: duplicate json key: 'a'",
+      "passed": true
+    },
+    {
+      "case": "matrix SHA",
+      "expected": "matrix sha mismatch",
+      "actual": "AuthError: experiment matrix sha mismatch",
+      "passed": true
+    },
+    {
+      "case": "real entry disabled",
+      "expected": "real execution disabled",
+      "actual": "AuthError: real execution disabled at C-1",
+      "passed": true
+    },
+    {
+      "case": "no lock state",
+      "expected": "lock missing",
+      "actual": "AuthError: execution lock missing",
+      "passed": true
+    },
+    {
+      "case": "existing output",
+      "expected": "output dir exists",
+      "actual": "AuthError: output dir exists",
+      "passed": true
+    },
+    {
+      "case": "unified claim",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true
+    },
+    {
+      "case": "changed output second claim",
+      "expected": "already claimed",
+      "actual": "AuthError: execution lock already claimed",
+      "passed": true
+    },
+    {
+      "case": "skip state",
+      "expected": "illegal transition",
+      "actual": "AuthError: illegal transition STARTED -> STATS_COMPLETE",
+      "passed": true
+    },
+    {
+      "case": "empty state",
+      "expected": "invalid execution state",
+      "actual": "AuthError: invalid execution state or binding",
+      "passed": true
+    },
+    {
+      "case": "prediction complete",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true
+    },
+    {
+      "case": "reverse transition",
+      "expected": "illegal transition",
+      "actual": "AuthError: illegal transition PREDICTIONS_COMPLETE -> STARTED",
+      "passed": true
+    },
+    {
+      "case": "stats complete",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true
+    },
+    {
+      "case": "completed",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true
+    },
+    {
+      "case": "terminal",
+      "expected": "terminal",
+      "actual": "AuthError: COMPLETED is terminal",
+      "passed": true
+    },
+    {
+      "case": "failed state",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true
+    },
+    {
+      "case": "failed restart",
+      "expected": "terminal",
+      "actual": "AuthError: FAILED is terminal",
+      "passed": true
+    },
+    {
+      "case": "initialization failure",
+      "expected": "injected init failure",
+      "actual": "AuthError: injected init failure",
+      "passed": true
+    },
+    {
+      "case": "retry after init failure",
+      "expected": "already claimed",
+      "actual": "AuthError: execution lock already claimed",
+      "passed": true
+    },
+    {
+      "case": "concurrent unified entry",
+      "expected": "one success one rejection",
+      "actual": [
+        {
+          "stdout": "ok",
+          "stderr": "",
+          "returncode": 0
+        },
+        {
+          "stdout": "rejected: execution lock already claimed",
+          "stderr": "",
+          "returncode": 0
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "source_sha256": "75cdfba2a2abd7e69fedf62b1d547de4b0ff2a1e88be563ce868655569a34f90",
+  "protocol_sha256": "120a27cc5943216535a20a9300236b5fdbf4cb64904e9b4383900fe62c08b9d8",
+  "matrix_sha256": "84a4e1a768a7fa39d2e44d72b05b4555f59871867a75b2ba97dd1f7f1e30f831",
+  "status": "PASS"
+}

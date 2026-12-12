@@ -1,0 +1,6 @@
+{
+  "best_epoch": 40,
+  "best_val_macro_ap": 0.5594442043698022,
+  "epochs_run": 48,
+  "patience": 8
+}

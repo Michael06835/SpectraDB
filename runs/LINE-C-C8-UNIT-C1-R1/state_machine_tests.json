@@ -1,0 +1,66 @@
+{
+  "source": "derived from the same authorization_tests.json run",
+  "cases": {
+    "skip state": {
+      "case": "skip state",
+      "expected": "illegal transition",
+      "actual": "AuthError: illegal transition STARTED -> STATS_COMPLETE",
+      "passed": true
+    },
+    "reverse transition": {
+      "case": "reverse transition",
+      "expected": "illegal transition",
+      "actual": "AuthError: illegal transition PREDICTIONS_COMPLETE -> STARTED",
+      "passed": true
+    },
+    "completed": {
+      "case": "completed",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true
+    },
+    "terminal": {
+      "case": "terminal",
+      "expected": "terminal",
+      "actual": "AuthError: COMPLETED is terminal",
+      "passed": true
+    },
+    "failed restart": {
+      "case": "failed restart",
+      "expected": "terminal",
+      "actual": "AuthError: FAILED is terminal",
+      "passed": true
+    },
+    "no lock state": {
+      "case": "no lock state",
+      "expected": "lock missing",
+      "actual": "AuthError: execution lock missing",
+      "passed": true
+    },
+    "empty state": {
+      "case": "empty state",
+      "expected": "invalid execution state",
+      "actual": "AuthError: invalid execution state or binding",
+      "passed": true
+    },
+    "prediction complete": {
+      "case": "prediction complete",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true
+    },
+    "stats complete": {
+      "case": "stats complete",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true
+    },
+    "failed state": {
+      "case": "failed state",
+      "expected": "accepted",
+      "actual": "accepted",
+      "passed": true
+    }
+  },
+  "pass": true
+}

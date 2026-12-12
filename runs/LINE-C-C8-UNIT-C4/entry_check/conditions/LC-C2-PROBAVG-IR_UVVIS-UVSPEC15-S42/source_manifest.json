@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-PROBAVG-IR_UVVIS-UVSPEC15-S42",
+  "task": "UVSPEC15",
+  "seed": 42,
+  "config": "none_prob_average",
+  "device": "frozen_probs",
+  "probs_sha256": "de1e41a56df86839ee5f03941db9551d66dae3a35282fb3177cec8efde0130f4",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "4109a6f91392b086ed0260ec21e0f5415e8d4369d9b216027a7eec838702f383"
+}

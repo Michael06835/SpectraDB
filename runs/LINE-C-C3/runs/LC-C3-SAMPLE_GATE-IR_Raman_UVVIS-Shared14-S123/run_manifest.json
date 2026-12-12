@@ -1,0 +1,60 @@
+{
+  "schema": "line-c/c3c4/run-manifest/v1",
+  "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S123",
+  "created_at": "2026-12-08T19:01:26.632428+08:00",
+  "task": "Shared14",
+  "modalities": "IR+Raman+UVVIS",
+  "seed": 123,
+  "config": "sample_gate",
+  "trainable_params": 150161,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "assets": [
+    {
+      "experiment_id": "EXP-IR-001-SEED123",
+      "row_index_train_sha256": "0a58bf3ea2228857901e35e36727837db7d789c0615949be06d4d54eff1f2f66",
+      "row_index_val_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4"
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-SEED123",
+      "row_index_train_sha256": "0a58bf3ea2228857901e35e36727837db7d789c0615949be06d4d54eff1f2f66",
+      "row_index_val_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-SEED123",
+      "row_index_train_sha256": "0a58bf3ea2228857901e35e36727837db7d789c0615949be06d4d54eff1f2f66",
+      "row_index_val_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4"
+    }
+  ],
+  "outputs": {
+    "best_model.pt": "1187c2ba9b8a7f65439ed79fc85a0a15747c1e357fcacf9e85f0de5f90fc8bcb",
+    "validation_probabilities.npy": "c5bbf691c3f45105360b3d999f321ab7121e71c25144260681f63655d077e68f",
+    "validation_labels.npy": "707635e9607797069596590e5d0ce06f187d074b1b0b544214032a9b1c51d0c1",
+    "thresholds.json": "ffbde1337c316b38c5ffa8ddc50e9fb7349cee9a109ad7954dcd689d3d89699e",
+    "training_log.csv": "45bb3a2d4a5e24bb082e4255c9683108dbc3527e2e0dc36c6a237928e6daf289",
+    "gate_validation.npy": "44e86a589ad4aef8319d84b287e53e6c785890719de0f816fd339c7277ccc0f1"
+  },
+  "gate": {
+    "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S123",
+    "kind": "static",
+    "shape": [
+      12981,
+      3
+    ],
+    "dtype": "float32",
+    "row_index_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4",
+    "gate_sha256": "44e86a589ad4aef8319d84b287e53e6c785890719de0f816fd339c7277ccc0f1",
+    "aligned_to": "validation_row_index.npy",
+    "n_rows": 12981,
+    "static_check_max_row_diff": 8.198243855160083e-15
+  },
+  "diagnostic": {
+    "seed": 20261208,
+    "n": 20000,
+    "index_sha256": "ed7e976a4632fceb5e5c6fb31d950f14c72b295ed3a38851db3f9f54d2f75307",
+    "independent_of_training_rng": true
+  },
+  "seconds": 304.1,
+  "device": "cuda"
+}

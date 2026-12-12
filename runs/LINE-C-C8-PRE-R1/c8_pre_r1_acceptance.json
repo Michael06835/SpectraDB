@@ -1,0 +1,35 @@
+{
+  "schema": "line-c/c8-pre-r1/acceptance/v1",
+  "checked_at": "2026-12-09T13:20:56.764835+08:00",
+  "checks": {
+    "guard_6": true,
+    "encoders_18_finite": true,
+    "synthetic_covers_36": true,
+    "replay_180": true,
+    "replay_within_1e5": true,
+    "replay_within_1e6_ratio": true,
+    "stats_sanity_12": true,
+    "line_b_lf_verified": true,
+    "line_b_raw_differs": true,
+    "freeze_r2_candidate": true,
+    "freeze_protocol_unchanged": true,
+    "no_test_access": true
+  },
+  "evidence": {
+    "guard": "6/6",
+    "encoders": "18/18",
+    "synthetic_configs": 36,
+    "replay_worst_abs_diff": {
+      "diff": 5.036592483520508e-06,
+      "eid": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S42"
+    },
+    "replay_over_1e6": 6,
+    "replay_seconds": 43.3,
+    "stats_draws": 20,
+    "line_b_threshold": "LF-normalized SHA matches freeze; raw bytes differ (CRLF)"
+  },
+  "warn": [
+    "6 个 permuted_infer 回放差异 >1e-6（max 5.04e-6），归因于 GPU 归约非确定性，正式容差不因此放宽"
+  ],
+  "status": "PASS"
+}

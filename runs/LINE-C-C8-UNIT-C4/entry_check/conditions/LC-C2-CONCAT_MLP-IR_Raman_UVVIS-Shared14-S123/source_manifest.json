@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S123",
+  "task": "Shared14",
+  "seed": 123,
+  "config": "concat_mlp",
+  "device": "cuda",
+  "probs_sha256": "b76570a6c24bb5e44c6dd4ae38a4cc52f6c3eb41560efd616b4af3b6002a3b94",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "f9f166b9bf225a149b2c359a92fdf02bc80db167697664dff74e3756298b1169"
+}

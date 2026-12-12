@@ -1,0 +1,9 @@
+{
+  "schema": "line-c/c8/run/v1",
+  "split": "val",
+  "n_conditions": 180,
+  "device": "cuda",
+  "started_at": "2026-12-10T16:23:07.611555",
+  "finished_at": "2026-12-10T16:23:50.395804+08:00",
+  "note": "unit A: inference + dual-threshold evaluation only"
+}

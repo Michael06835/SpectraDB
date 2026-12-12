@@ -1,0 +1,14 @@
+{
+  "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S123",
+  "kind": "static",
+  "shape": [
+    12981,
+    3
+  ],
+  "dtype": "float32",
+  "row_index_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4",
+  "gate_sha256": "4cdf86a89a691c969a1564ea8f182fd61d15ebca68438a162d7cb48f8dfd37fc",
+  "aligned_to": "validation_row_index.npy",
+  "n_rows": 12981,
+  "static_check_max_row_diff": 0.0
+}

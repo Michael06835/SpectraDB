@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S123",
+  "task": "Shared14",
+  "seed": 123,
+  "config": "sample_gate",
+  "device": "cuda",
+  "probs_sha256": "04e7862c2a40ced22a28e5b7d4041547a9247c2efdf1cdeb84da33e2d4a3f93f",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "f9f166b9bf225a149b2c359a92fdf02bc80db167697664dff74e3756298b1169"
+}

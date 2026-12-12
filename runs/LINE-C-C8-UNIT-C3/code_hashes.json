@@ -1,0 +1,28 @@
+{
+  "schema": "line-c/c8/unit-c3/code-hashes/v1",
+  "new_code": {
+    "c8_final_runner.py": "e852f683c9dd9b6ade1185f90fbfa7d9a40dd553e0f1e70f5c394c333bc024c8",
+    "c8_test_adapter.py": "c8a62ae4d06592ae43841eca4f39a8a41fc420d57053042cb2a9533c89382d13"
+  },
+  "authorization": {
+    "c8_authorization.py": "75cdfba2a2abd7e69fedf62b1d547de4b0ff2a1e88be563ce868655569a34f90"
+  },
+  "locked": {
+    "c8_runner.py": {
+      "sha256": "1d947368ae30944ba2e2ce4dc5c17c3afba2e7cbfaeddcc7c4f78ba21383bc4b",
+      "unchanged": true
+    },
+    "c8_statistics.py": {
+      "sha256": "9702713c21072e52370c756c8171c2fa5df9d461cb24ba4f63528cd30f19e1be",
+      "unchanged": true
+    },
+    "c8_unit_b_output.py": {
+      "sha256": "663d2edf01648923b19f96ddca3b543951e27c124db0c3368ba5cb89d2f4b37d",
+      "unchanged": true
+    },
+    "c8_unit_c_adapter.py": {
+      "sha256": "534bd649884cc5193601cbf9048c36d15fdee949ebc71cc3c759aef4e60d5ba3",
+      "unchanged": true
+    }
+  }
+}

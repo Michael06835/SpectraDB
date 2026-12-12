@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+  "task": "Shared14",
+  "seed": 123,
+  "config": "label_gate",
+  "device": "cuda",
+  "probs_sha256": "bdc754698bc0a04771bb660177df263db47a891e7f4ba9b1a63bcf9cef777a85",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "1fea399dd881b734b337fe0ed691f5daefb76db362d522feb9996941e8984f6e"
+}

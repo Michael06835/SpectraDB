@@ -1,0 +1,33 @@
+{
+  "schema": "line-c/c8/condition/v2",
+  "experiment_id": "LC-C2-SINGLE_HEAD-UVVIS-Shared14-S42",
+  "split": "val",
+  "task": "Shared14",
+  "seed": 42,
+  "config": "single_head",
+  "modalities": "UVVIS",
+  "weights": {
+    "kind": "trained_checkpoint",
+    "checkpoint_path": "runs\\LINE-C-C2\\runs\\LC-C2-SINGLE_HEAD-UVVIS-Shared14-S42\\best_model.pt",
+    "checkpoint_sha256": "015c44cca996b0baa617596b63ded07bc3d185c94044f45d7983098f3574a358",
+    "config_sha256": "a92f19aeec0ea1f2594f11ceb01eaf6af424d56145993936d7001235771ae18a"
+  },
+  "encoder_sources": {
+    "uvvis": "EXP-UVVIS-001-FULL"
+  },
+  "condition_source": {
+    "seed": 42
+  },
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "cecf19fa0bfc760ce0bb568a7b22c9c299bef0cd4a03c58219bb848ed865e509",
+  "probs_sha256": "b4cb7c4f9f1edc74c87352b75b70c71b1de44c178336fdc28e169c0c532b08c2",
+  "aux_sha256": null,
+  "gate_sha256": null,
+  "threshold_source": "runs/LINE-C-C2-VERIFY-R1/corrected_thresholds/LC-C2-SINGLE_HEAD-UVVIS-Shared14-S42.json",
+  "thresholds_sha256": "3d07dcc0d893cb73b96d6de638abc2361df371f4d55cf0f07cbd97a518b043b3",
+  "device": "cuda",
+  "batch_size": 4096,
+  "dtype": "float32",
+  "amp": false,
+  "created_at": "2026-12-10T16:23:10.615519+08:00"
+}

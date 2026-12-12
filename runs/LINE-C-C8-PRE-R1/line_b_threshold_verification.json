@@ -1,0 +1,74 @@
+{
+  "schema": "line-c/c8-pre-r1/line-b-thresholds/v1",
+  "records": [
+    {
+      "task": "Shared14",
+      "seed": 42,
+      "run": "EXP-IR-001-FULL",
+      "raw_sha256": "efd12f043832007e48b176ddac847100fbc77e3a648735ffd3cf5a642ebc50c4",
+      "lf_sha256": "1cc92a75bb2e1f8b299fcf6333c01ec06d5749031383f65443fabb0096ed63c1",
+      "freeze_sha256": "1cc92a75bb2e1f8b299fcf6333c01ec06d5749031383f65443fabb0096ed63c1",
+      "matches_raw": false,
+      "matches_lf": true,
+      "size": 2900
+    },
+    {
+      "task": "Shared14",
+      "seed": 123,
+      "run": "EXP-IR-001-SEED123",
+      "raw_sha256": "c246606950bcf15345d016bff61892636a044f80e346ec4688a4133c945590b1",
+      "lf_sha256": "f24079970a2e04ea10e8241285ef089cfda5ba5fca103141e6a885768be773a6",
+      "freeze_sha256": "f24079970a2e04ea10e8241285ef089cfda5ba5fca103141e6a885768be773a6",
+      "matches_raw": false,
+      "matches_lf": true,
+      "size": 2907
+    },
+    {
+      "task": "Shared14",
+      "seed": 2026,
+      "run": "EXP-IR-001-SEED2026",
+      "raw_sha256": "cecd65485ec53f8cf33a42acde75657f6578d8b33e5f109eaf7e9e74ad1c2aff",
+      "lf_sha256": "18e8136f8019b43458a1780bb4094351829a1d0365f24e2bfaa4a4c63fea935d",
+      "freeze_sha256": "18e8136f8019b43458a1780bb4094351829a1d0365f24e2bfaa4a4c63fea935d",
+      "matches_raw": false,
+      "matches_lf": true,
+      "size": 2906
+    },
+    {
+      "task": "UVSPEC15",
+      "seed": 42,
+      "run": "EXP-RAMAN-003-UVSPEC15-FULL",
+      "raw_sha256": "57107cfe0ee58d63681eaa06128bc1478bbd6ed548b1672c3c2a5555f82ccabd",
+      "lf_sha256": "941f1edf5c0d282abcce5e4f34fc77dbe4535ad45893d502c978170394a226d9",
+      "freeze_sha256": "941f1edf5c0d282abcce5e4f34fc77dbe4535ad45893d502c978170394a226d9",
+      "matches_raw": false,
+      "matches_lf": true,
+      "size": 4430
+    },
+    {
+      "task": "UVSPEC15",
+      "seed": 123,
+      "run": "EXP-RAMAN-003-UVSPEC15-SEED123",
+      "raw_sha256": "6ca243cfc63132ccd4157dac983f42b189d571a805ab9a670fb56869d8247a85",
+      "lf_sha256": "2c7ded918193796cacb91ba71c3102049f5f51d6bdacc648aa51047ab52a6814",
+      "freeze_sha256": "2c7ded918193796cacb91ba71c3102049f5f51d6bdacc648aa51047ab52a6814",
+      "matches_raw": false,
+      "matches_lf": true,
+      "size": 4429
+    },
+    {
+      "task": "UVSPEC15",
+      "seed": 2026,
+      "run": "EXP-RAMAN-003-UVSPEC15-SEED2026",
+      "raw_sha256": "e9f14abc4b27cc760ce42c19ea472fca581b84b3cf88c87ab2b70dba2806d3aa",
+      "lf_sha256": "72a694f85d428aa56293216baf05eb08e32e5bb68f90ee91b45ad3efadd48f18",
+      "freeze_sha256": "72a694f85d428aa56293216baf05eb08e32e5bb68f90ee91b45ad3efadd48f18",
+      "matches_raw": false,
+      "matches_lf": true,
+      "size": 4435
+    }
+  ],
+  "all_match_raw": false,
+  "all_match_lf": true,
+  "note": "若仅 LF 匹配，则差异为换行符；若两者均不匹配则停止并报告"
+}

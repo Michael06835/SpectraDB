@@ -1,0 +1,28 @@
+{
+  "schema": "line-c/c8-unit-b/report/v1",
+  "formal_rows": 60,
+  "core": 42,
+  "exploratory": 18,
+  "sources_ok": true,
+  "HC1_shared": "PROVISIONAL_SUPPORTED",
+  "HC1_uv": "PROVISIONAL_SUPPORTED",
+  "HC3_shared": "negative",
+  "HC6_shared": "NOT_APPLICABLE",
+  "files": [
+    "HC_status.json",
+    "S1_sensitivity.csv",
+    "T10_mask_interventions.csv",
+    "T1_condition_metrics.csv",
+    "T2_family1.csv",
+    "T3_family2.csv",
+    "T4_family3_family4.csv",
+    "T5_family5_C6AUX.csv",
+    "T6_status.json",
+    "T7_train_validation_test.csv",
+    "T8_parameters.csv",
+    "T9_gate_correlations.csv",
+    "T9_subgroups.csv",
+    "T_exploratory.csv",
+    "unit_b_formal_report.md"
+  ]
+}

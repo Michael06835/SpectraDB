@@ -1,0 +1,47 @@
+{
+  "schema": "line-c/c8-r1/verification/v1",
+  "families": {
+    "Shared14": {
+      "concat_mlp_3m-best_single": 0.022486054782191345,
+      "concat_linear_3m-best_single": 0.01912260834839241
+    },
+    "UVSPEC15": {
+      "concat_mlp_3m-best_single": 0.024995719588401927,
+      "concat_linear_3m-best_single": 0.018127211889955364
+    }
+  },
+  "thresholds": {
+    "n": 180,
+    "n_compared": 178,
+    "worst_diff": 9.032285883181501e-05
+  },
+  "guard": {
+    "real_structure_accepted": true,
+    "negatives": {
+      "dup_ids": {
+        "rejected": true,
+        "msg": "144 unique model ids required"
+      },
+      "empty_dep": {
+        "rejected": true,
+        "msg": "required dependencies missing: ['labels']"
+      },
+      "bad_time": {
+        "rejected": false
+      },
+      "bad_time2": {
+        "rejected": true,
+        "msg": "approval time invalid"
+      }
+    },
+    "all_negatives_rejected": false
+  },
+  "dual_split": {
+    "same_length": true,
+    "row_index_distinct": true,
+    "outputs_differ": true,
+    "sem_differ": true,
+    "labels_distinct": true,
+    "max_output_diff": 0.2334529459476471
+  }
+}

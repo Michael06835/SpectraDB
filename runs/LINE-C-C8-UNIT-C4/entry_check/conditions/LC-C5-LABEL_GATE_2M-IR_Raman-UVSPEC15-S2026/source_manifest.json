@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-UVSPEC15-S2026",
+  "task": "UVSPEC15",
+  "seed": 2026,
+  "config": "label_gate_2m",
+  "device": "cuda",
+  "probs_sha256": "3b1b39d2fec4371af19d8cba3855b05e1dafea9ebac62cc94eeb3cc4a29d940c",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "4109a6f91392b086ed0260ec21e0f5415e8d4369d9b216027a7eec838702f383"
+}

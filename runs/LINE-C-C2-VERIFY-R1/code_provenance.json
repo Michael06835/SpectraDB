@@ -1,0 +1,31 @@
+{
+  "schema": "line-c/c2-r1/code-provenance/v1",
+  "note": "C2 训练期实际执行代码（training/line_c/train_fusion.py 等）的字节已不可恢复；本文件登记的是 C2-R1 阶段代码，**不代表** C2 训练时的代码版本。",
+  "c2_training_code_status": "unknown",
+  "files": {
+    "training/line_c/bootstrap_ap.py": {
+      "sha256": "c0488a382e68d9ab39d44fa439e5fdfa261dc9aadbc1d57347fa715e54db3b70",
+      "bytes": 2717
+    },
+    "training/line_c/metrics.py": {
+      "sha256": "91e816444c038092137fa1847365408550d00ef3597d6abe77e4cb02dee160ad",
+      "bytes": 6111
+    },
+    "training/line_c/c2_r1_pipeline.py": {
+      "sha256": "23c08527e2b0f73da5ec121cb39245f72b8fa280c19c6056a7a5e5037cccbb84",
+      "bytes": 34008
+    },
+    "training/line_c/algorithm_tests.py": {
+      "sha256": "40b7056542f07f38f08d78c4c4b7cc0f8ddef0307505362b29e0b5db57cd38bd",
+      "bytes": 7531
+    },
+    "training/line_c/common.py": {
+      "sha256": "ef72eb8b6211d72c26ebffe415943c07b737584b1adbe7cf7284b90aa4e1bde6",
+      "bytes": 8237
+    },
+    "training/line_c/datasets/multimodal_embedding_dataset.py": {
+      "sha256": "7ac3d55780d40e4fba0ddfbb0d2309160f749d823ef97be2eb0a84201856800d",
+      "bytes": 10011
+    }
+  }
+}

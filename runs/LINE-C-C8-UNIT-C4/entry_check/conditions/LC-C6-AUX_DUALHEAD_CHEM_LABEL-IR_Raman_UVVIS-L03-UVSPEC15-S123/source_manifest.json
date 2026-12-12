@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S123",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "config": "aux_dualhead_chem_label",
+  "device": "cuda",
+  "probs_sha256": "2871d5898854e562e75eefd775eaee524888b2b02919f531fbca351b2d29f4bd",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "4109a6f91392b086ed0260ec21e0f5415e8d4369d9b216027a7eec838702f383"
+}

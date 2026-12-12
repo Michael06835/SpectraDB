@@ -1,0 +1,10 @@
+{
+  "schema": "line-c/c8/run/v1",
+  "split": "val",
+  "started_at": "2026-12-09T16:05:29.002069",
+  "finished_at": "2026-12-09T16:06:45.177390",
+  "n_conditions": 180,
+  "bootstrap_draws": 20,
+  "test_accessed": false,
+  "note": "同一核心代码；Test 仅在正式 FROZEN + 批准凭证后执行"
+}

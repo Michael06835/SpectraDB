@@ -1,0 +1,8 @@
+{
+  "n_draws": 2000,
+  "n_clusters": 5,
+  "scaffold_sha256": "6efe3c51e5f2f49f700e1d35f8805755b65e0310141185a8d98ff149f6b33508",
+  "draw_sha256": "1ad54728eef123263c58ec982729e2d44b669d09d2648f3cdd68ae2bab609cea",
+  "W_sha256": "c1864fe7b9a7e7d5e947dd3cb2514a3ba6685f077a8bc7ac1110139c6cdcadfc",
+  "row0_is_point_estimate": true
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "line-c/c7-pre/production-loader-integration/v1",
+  "checks": {
+    "imports_loader": true,
+    "no_direct_np_load": true,
+    "calls_loader": true,
+    "produces_semantic": true
+  },
+  "detail": {
+    "calls": [
+      [
+        42,
+        "semantic"
+      ]
+    ],
+    "train_shape": [
+      103853,
+      15
+    ],
+    "val_shape": [
+      12981,
+      15
+    ]
+  },
+  "status": "PASS"
+}

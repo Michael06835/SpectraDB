@@ -1,0 +1,27 @@
+{
+  "schema": "line-c/c5/acceptance/v1",
+  "checked_at": "2026-12-09T00:45:11.719253+08:00",
+  "checks": {
+    "ids_match_matrix_36": true,
+    "n_train_30": true,
+    "n_infer_6": true,
+    "thresholds_verified": true,
+    "bootstrap_2000_2852": true,
+    "draw_sha": true,
+    "init_equal_12": true,
+    "train_products_hashes": true,
+    "params_match": true,
+    "infer_uses_same_checkpoint": true,
+    "gate_shapes_and_sums": true,
+    "freeze_unchanged": true,
+    "c2_probs_unchanged": true,
+    "no_test_access": true,
+    "c5_pre_pass": true
+  },
+  "counts": {
+    "conditions_total": 72,
+    "trained": 30,
+    "permuted_infer": 6
+  },
+  "status": "PASS"
+}

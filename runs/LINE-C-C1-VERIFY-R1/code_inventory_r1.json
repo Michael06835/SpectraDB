@@ -1,0 +1,47 @@
+{
+  "schema": "line-c/c1-r1/code-inventory/v1",
+  "created_at": "2026-12-08T00:43:44.757683+08:00",
+  "note": "C1 与 C1-R1 阶段实际使用的代码（已冻结的 CNN/Dataset 未修改）",
+  "files": {
+    "training/line_c/common.py": {
+      "sha256": "ef72eb8b6211d72c26ebffe415943c07b737584b1adbe7cf7284b90aa4e1bde6",
+      "bytes": 8237
+    },
+    "training/line_c/extract_embeddings.py": {
+      "sha256": "b68e3e4a92bd4c7574b642ff8a43da339af9472d0d646d5fbf85de3365cb2464",
+      "bytes": 13497
+    },
+    "training/line_c/verify_embedding_cache.py": {
+      "sha256": "baef665a6ef51d51ec466308f8259217e678b6118d21f45d3dcd760fc002f466",
+      "bytes": 12206
+    },
+    "training/line_c/verify_cache_r1.py": {
+      "sha256": "1c13140b775c4025d16648a5160f2691c6cae56abe6f1e21df02a3d6ed2fc382",
+      "bytes": 19051
+    },
+    "training/line_c/synthetic_tests.py": {
+      "sha256": "5da57fe0fb75be323a8212e67cf8faa3619aa9add2083b01005e3c62379ac8c7",
+      "bytes": 5062
+    },
+    "training/line_c/negative_tests_r1.py": {
+      "sha256": "4c66a3dc524c8dd86ef5d80608f2e77ef263a41294e65735fe11a1907dd58e2a",
+      "bytes": 15597
+    },
+    "training/line_c/metrics.py": {
+      "sha256": "7884b981f1da364ea8031690bbced623c0eefe975b46addad0feeabfad014787",
+      "bytes": 4990
+    },
+    "training/line_c/datasets/multimodal_embedding_dataset.py": {
+      "sha256": "d2904e4f8994ac36d21382228beb01ac1518c87696b5c0f87d3a12cb08ab1a5a",
+      "bytes": 9900
+    },
+    "training/line_c/models/__init__.py": {
+      "sha256": "a6a3976114bcab1c51782bb9dbc56e8cf58c78c5c6fd64d8eeedc353573b723c",
+      "bytes": 1417
+    },
+    "training/line_c/models/fusion.py": {
+      "sha256": "12d0e27930c4e63b7af66f1f87427950fa31c996e9c816a2e41e285ebfb404ff",
+      "bytes": 10196
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "line-c/c3-c4/acceptance/v1",
+  "checked_at": "2026-12-08T19:39:11.600030+08:00",
+  "regenerated_by": "training/line_c/c3c4_finalize.py（accepance 字段 bug 修复后从既有产物重建，未重跑 bootstrap）",
+  "checks": {
+    "n_new_conditions_24": true,
+    "ids_match_matrix": true,
+    "all_probs_valid": true,
+    "params_match_matrix": true,
+    "gate_shapes_ok": true,
+    "thresholds_verified": true,
+    "gate_row_sums_ok": true,
+    "draw_matrix_sha_ok": true,
+    "draw_shape_ok": true,
+    "contrasts_28": true,
+    "bootstrap_2000": true,
+    "bootstrap_effective_draws": true,
+    "freeze_unchanged": true,
+    "no_test_access": true
+  },
+  "counts": {
+    "new_conditions": 24,
+    "contrasts": 28,
+    "scaffolds": 2852,
+    "bootstrap_B": 2000
+  },
+  "status": "PASS"
+}

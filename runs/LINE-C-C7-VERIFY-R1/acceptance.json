@@ -1,0 +1,33 @@
+{
+  "schema": "line-c/c7-r1/acceptance/v1",
+  "checked_at": "2026-12-09T12:47:19.451364+08:00",
+  "checks": {
+    "conditions_192": true,
+    "metrics_192": true,
+    "per_label_2784": true,
+    "c8_thresholds_180": true,
+    "ranking_114_runs": true,
+    "configs_19_per_task": true,
+    "params_concat_mlp_3m": true,
+    "params_concat_linear_3m": true,
+    "params_concat_proj": true,
+    "params_capacity": true,
+    "mask_f1_reference_shared": true,
+    "mask_f1_reference_uv": true,
+    "bootstrap_groups_20": true,
+    "overwrite_unchanged": true,
+    "c8_pre_pass": true,
+    "freeze_r1_candidate": true,
+    "docs_history_ok": true,
+    "freeze_unchanged": true,
+    "no_test_access": true
+  },
+  "counts": {
+    "conditions": 192,
+    "per_label": 2784,
+    "c8_thresholds": 180,
+    "ranking_runs": 114,
+    "bootstrap_groups": 20
+  },
+  "status": "PASS"
+}

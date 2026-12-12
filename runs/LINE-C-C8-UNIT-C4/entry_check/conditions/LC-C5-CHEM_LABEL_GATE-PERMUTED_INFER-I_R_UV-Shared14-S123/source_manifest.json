@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S123",
+  "task": "Shared14",
+  "seed": 123,
+  "config": "chem_label_gate_permuted_infer",
+  "device": "frozen_probs",
+  "probs_sha256": "06b2bdf7dab658035088504f43e4d68b2c015cabbb72cba5d32d3919cdde7300",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "f9f166b9bf225a149b2c359a92fdf02bc80db167697664dff74e3756298b1169"
+}

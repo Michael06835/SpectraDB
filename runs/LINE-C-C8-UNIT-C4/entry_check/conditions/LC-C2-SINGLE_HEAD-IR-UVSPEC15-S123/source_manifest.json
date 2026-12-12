@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-SINGLE_HEAD-IR-UVSPEC15-S123",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "config": "single_head",
+  "device": "cuda",
+  "probs_sha256": "894d2f3a76c91b1f96fd4aa597e1249c01b5c88e772b1a2916b9f8881c16d9e9",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "4109a6f91392b086ed0260ec21e0f5415e8d4369d9b216027a7eec838702f383"
+}

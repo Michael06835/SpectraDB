@@ -1,0 +1,113 @@
+{
+  "condition": "LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S42",
+  "task": "UVSPEC15",
+  "seed": 42,
+  "algorithm": "grouped_unique_scores_v2",
+  "thresholds": {
+    "0": {
+      "threshold": 0.6849929690361023,
+      "best_f1": 0.9846792211937441,
+      "verified_f1": 0.9846792211937441,
+      "verified": true,
+      "status": "defined"
+    },
+    "1": {
+      "threshold": 0.6878700256347656,
+      "best_f1": 0.9368562472010747,
+      "verified_f1": 0.9368562472010747,
+      "verified": true,
+      "status": "defined"
+    },
+    "2": {
+      "threshold": 0.49189117550849915,
+      "best_f1": 0.9484276729559749,
+      "verified_f1": 0.9484276729559749,
+      "verified": true,
+      "status": "defined"
+    },
+    "3": {
+      "threshold": 0.3025962710380554,
+      "best_f1": 0.9766177270255574,
+      "verified_f1": 0.9766177270255574,
+      "verified": true,
+      "status": "defined"
+    },
+    "4": {
+      "threshold": 0.33268386125564575,
+      "best_f1": 0.9906172839506173,
+      "verified_f1": 0.9906172839506173,
+      "verified": true,
+      "status": "defined"
+    },
+    "5": {
+      "threshold": 0.1533806324005127,
+      "best_f1": 0.9901185770750988,
+      "verified_f1": 0.9901185770750988,
+      "verified": true,
+      "status": "defined"
+    },
+    "6": {
+      "threshold": 0.27394527196884155,
+      "best_f1": 0.9214175654853621,
+      "verified_f1": 0.9214175654853621,
+      "verified": true,
+      "status": "defined"
+    },
+    "7": {
+      "threshold": 0.4155145585536957,
+      "best_f1": 0.9213675213675213,
+      "verified_f1": 0.9213675213675213,
+      "verified": true,
+      "status": "defined"
+    },
+    "8": {
+      "threshold": 0.03909359499812126,
+      "best_f1": 0.8787878787878788,
+      "verified_f1": 0.8787878787878788,
+      "verified": true,
+      "status": "defined"
+    },
+    "9": {
+      "threshold": 0.021537715569138527,
+      "best_f1": 0.9216300940438872,
+      "verified_f1": 0.9216300940438872,
+      "verified": true,
+      "status": "defined"
+    },
+    "10": {
+      "threshold": 0.2206880748271942,
+      "best_f1": 0.9035294117647059,
+      "verified_f1": 0.9035294117647059,
+      "verified": true,
+      "status": "defined"
+    },
+    "11": {
+      "threshold": 0.8898155689239502,
+      "best_f1": 0.9801801801801802,
+      "verified_f1": 0.9801801801801802,
+      "verified": true,
+      "status": "defined"
+    },
+    "12": {
+      "threshold": 0.7915138602256775,
+      "best_f1": 0.9611801242236024,
+      "verified_f1": 0.9611801242236024,
+      "verified": true,
+      "status": "defined"
+    },
+    "13": {
+      "threshold": 0.49818816781044006,
+      "best_f1": 0.9293948126801153,
+      "verified_f1": 0.9293948126801153,
+      "verified": true,
+      "status": "defined"
+    },
+    "14": {
+      "threshold": 0.44099441170692444,
+      "best_f1": 0.8948194662480377,
+      "verified_f1": 0.8948194662480377,
+      "verified": true,
+      "status": "defined"
+    }
+  }
+}

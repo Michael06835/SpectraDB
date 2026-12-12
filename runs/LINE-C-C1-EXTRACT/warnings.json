@@ -1,0 +1,168 @@
+{
+  "schema": "line-c/c1/warnings/v1",
+  "n_warnings": 24,
+  "warnings": [
+    {
+      "experiment_id": "EXP-IR-001-FULL",
+      "type": "zero_variance_dims",
+      "detail": 118,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-IR-001-SEED123",
+      "type": "zero_variance_dims",
+      "detail": 125,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-IR-001-SEED2026",
+      "type": "zero_variance_dims",
+      "detail": 124,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-FULL",
+      "type": "zero_variance_dims",
+      "detail": 136,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-SEED123",
+      "type": "zero_variance_dims",
+      "detail": 127,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-SEED2026",
+      "type": "zero_variance_dims",
+      "detail": 120,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-FULL",
+      "type": "duplicate_embedding_rows",
+      "detail": {
+        "train": 6,
+        "val": 17
+      },
+      "note": "需调查表征坍缩/索引/提取；Val 同分子重复属预期"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-FULL",
+      "type": "zero_variance_dims",
+      "detail": 144,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-SEED123",
+      "type": "duplicate_embedding_rows",
+      "detail": {
+        "train": 6,
+        "val": 17
+      },
+      "note": "需调查表征坍缩/索引/提取；Val 同分子重复属预期"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-SEED123",
+      "type": "zero_variance_dims",
+      "detail": 131,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-SEED2026",
+      "type": "duplicate_embedding_rows",
+      "detail": {
+        "train": 6,
+        "val": 17
+      },
+      "note": "需调查表征坍缩/索引/提取；Val 同分子重复属预期"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-SEED2026",
+      "type": "zero_variance_dims",
+      "detail": 134,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-FULL",
+      "type": "zero_variance_dims",
+      "detail": 129,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-SEED123",
+      "type": "zero_variance_dims",
+      "detail": 127,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-SEED2026",
+      "type": "zero_variance_dims",
+      "detail": 123,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-FULL",
+      "type": "zero_variance_dims",
+      "detail": 123,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED123",
+      "type": "zero_variance_dims",
+      "detail": 124,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED2026",
+      "type": "zero_variance_dims",
+      "detail": 130,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-FULL",
+      "type": "duplicate_embedding_rows",
+      "detail": {
+        "train": 6,
+        "val": 17
+      },
+      "note": "需调查表征坍缩/索引/提取；Val 同分子重复属预期"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-FULL",
+      "type": "zero_variance_dims",
+      "detail": 130,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED123",
+      "type": "duplicate_embedding_rows",
+      "detail": {
+        "train": 6,
+        "val": 17
+      },
+      "note": "需调查表征坍缩/索引/提取；Val 同分子重复属预期"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED123",
+      "type": "zero_variance_dims",
+      "detail": 125,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED2026",
+      "type": "duplicate_embedding_rows",
+      "detail": {
+        "train": 6,
+        "val": 17
+      },
+      "note": "需调查表征坍缩/索引/提取；Val 同分子重复属预期"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED2026",
+      "type": "zero_variance_dims",
+      "detail": 125,
+      "note": ">1% 维度零方差，调查表征坍缩或投影异常"
+    }
+  ]
+}

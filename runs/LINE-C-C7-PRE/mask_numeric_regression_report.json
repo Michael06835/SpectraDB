@@ -1,0 +1,88 @@
+{
+  "schema": "line-c/c7-pre/mask-numeric-regression/v1",
+  "n_tests": 11,
+  "n_pass": 11,
+  "status": "PASS",
+  "note": "覆盖次正规数、三种模态遮蔽、attention 路径、C4/C5/C6 checkpoint",
+  "results": [
+    {
+      "test": "mask_numeric_[1e-30, 1e-30, 1.0]",
+      "pass": true,
+      "detail": {
+        "got": [
+          0.5,
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "test": "mask_numeric_[1e-30, 3e-30, 1.0]",
+      "pass": true,
+      "detail": {
+        "got": [
+          0.25,
+          0.75,
+          0.0
+        ]
+      }
+    },
+    {
+      "test": "mask_numeric_[1e-38, 0.0, 1.0]",
+      "pass": true,
+      "detail": {
+        "got": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "test": "mask_numeric_[0.0, 0.0, 1.0]",
+      "pass": true,
+      "detail": {
+        "got": [
+          0.5,
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "test": "attention_mask_UVVIS",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "attention_mask_IR",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "attention_mask_Raman",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "attention_extreme_logits",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "checkpoint_mask_C4",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "checkpoint_mask_C5",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "checkpoint_mask_C6",
+      "pass": true,
+      "detail": {}
+    }
+  ]
+}

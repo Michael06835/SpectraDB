@@ -1,0 +1,46 @@
+{
+  "schema": "line-c/c1-r1/acceptance/v1",
+  "checked_at": "2026-12-08T00:43:35.802585+08:00",
+  "n_models": 18,
+  "n_pass": 18,
+  "n_fail": 0,
+  "checks": {
+    "B1_36_embedding_hashes": true,
+    "B2_36_index_hashes": true,
+    "B3_18_std_hashes": true,
+    "B4_manifest_identity": true,
+    "B5_checkpoint_hash": true,
+    "B6_reference_assets": true,
+    "B7_data_area_nbytes": true,
+    "B8_std_recompute": true,
+    "B9_head_replay": true,
+    "B10_spot_check": true,
+    "B11_split_access_controlled": true,
+    "B12_test_refused": true,
+    "A10_warnings_evidence": true,
+    "A11_controlled_access": true
+  },
+  "a10_evidence": {
+    "n_warnings": 24,
+    "zero_variance_models": 18,
+    "duplicate_models": 6,
+    "duplicate_groups_same_molecule": 138,
+    "duplicate_groups_different_molecule": 0,
+    "duplicate_groups_unknown": 0,
+    "evidence_recorded": true,
+    "note": "重复组身份经 canonical SMILES 核验；near-zero-variance 仅数值事实，不作为索引错误或神经元恒零的证明"
+  },
+  "a11_evidence": {
+    "split_calls": [
+      "train",
+      "val"
+    ],
+    "test_refused": true,
+    "proof_scope": "self_registered_scope_only（自登记访问证据，非系统级监控）"
+  },
+  "expected_data_bytes": 2153484288,
+  "observed_data_bytes": 2153484288,
+  "tolerance": 1e-06,
+  "failures": [],
+  "status": "PASS"
+}

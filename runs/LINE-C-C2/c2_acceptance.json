@@ -1,0 +1,24 @@
+{
+  "schema": "line-c/c2/acceptance/v1",
+  "checked_at": "2026-12-08T02:23:53.700383+08:00",
+  "regenerated_by": "training/line_c/finalize_c2.py（计数修正后从既有产物重建，不重跑 bootstrap）",
+  "n_conditions": 72,
+  "n_trained_runs": 42,
+  "n_baseline_conditions": 30,
+  "expected": {
+    "total": 72,
+    "trained": 42,
+    "baseline": 30
+  },
+  "all_conditions_present": true,
+  "counts_correct": true,
+  "finite_probabilities": true,
+  "bootstrap": {
+    "B": 2000,
+    "rng": 20261207,
+    "self_check_ap_diff": 5.551115123125783e-17,
+    "timing_seconds": 617.9
+  },
+  "uv_per_label_rows": 29,
+  "status": "PASS"
+}

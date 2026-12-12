@@ -1,0 +1,15 @@
+{
+  "initialization_failure": {
+    "case": "initialization failure",
+    "expected": "injected init failure",
+    "actual": "AuthError: injected init failure",
+    "passed": true
+  },
+  "retry_after_failure": {
+    "case": "retry after init failure",
+    "expected": "already claimed",
+    "actual": "AuthError: execution lock already claimed",
+    "passed": true
+  },
+  "lock_retained": true
+}

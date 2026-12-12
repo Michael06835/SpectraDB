@@ -1,0 +1,131 @@
+{
+  "schema": "line-c/c1/row-alignment/v1",
+  "models": [
+    {
+      "experiment_id": "EXP-IR-001-FULL",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-IR-001-SEED123",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-IR-001-SEED2026",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-FULL",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-SEED123",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-SEED2026",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-FULL",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-SEED123",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-SEED2026",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-FULL",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-SEED123",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-SEED2026",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-FULL",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED123",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED2026",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-FULL",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED123",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED2026",
+      "train_row_match": true,
+      "val_row_match": true,
+      "train_row_unique": true,
+      "val_row_unique": true
+    }
+  ]
+}

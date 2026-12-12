@@ -1,0 +1,15 @@
+{
+  "schema": "line-c/c8/condition/v1",
+  "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+  "split": "val",
+  "task": "UVSPEC15",
+  "seed": 2026,
+  "config": "label_gate",
+  "modalities": "IR+Raman+UVVIS",
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "b136b781c1728c9c936d9b12bcc4cd9bc9b1fa8be495622c20ab8399b94695f0",
+  "probs_sha256": "d4fa9e404b43338c915f7701c9baf3c49e1bd1cd0fb3c0ec34539c8c11c8f470",
+  "threshold_source": "runs\\LINE-C-C4\\runs\\LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026\\thresholds.json",
+  "device": "cpu",
+  "created_at": "2026-12-10T16:02:12.852499+08:00"
+}

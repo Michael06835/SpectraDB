@@ -1,0 +1,8 @@
+id,definition,completed_comparisons,evidence,missing,provisional
+HC1,IR/Raman 融合优于最佳单模态,C2/C3/C4/C5 已报告 concat/门控 vs best_single,concat MLP 3m 与 label_gate 家族在 Validation 上高于 best_single,C7 容量匹配对照与 C8 Test,部分支持（Validation-only）
+HC2,UV 对 Shared14 有增量,C2 3m−2m（concat / 概率平均）,learning concat 为正、概率平均为负,C7 遮蔽干预,部分支持（依赖融合方式）
+HC3,动态样本门控优于容量匹配 MLP,sample_gate vs capacity_matched_mlp,capacity_matched_mlp 属 C7，未训练,C7 训练与比较,NOT EXECUTED
+HC4,化学语义条件提供独立贡献,C5 chem vs matched / permuted_train / permuted_infer,仅 permuted_infer 稳定为正；vs matched 与 permuted_train 的 CI 跨 0,C7/C8,部分证据，独立贡献未获充分支持
+HC5,Gate 权重与化学证据一致,C7 机制分析,尚未执行,C7,NOT EXECUTED
+HC6,化学语义缓解 UV 负迁移,Family4 delta_concat / delta_chem / delta_mitigation,两 Task delta_concat 均为正，负迁移前提不成立,无（条件不成立）,NOT_APPLICABLE
+C6-AUX,辅助监督带来主任务增益,Family5 8 组,7/8 组 CI 跨 0；仅 UVSPEC15 concat λ0.1 约 +0.0010,C8,未获稳定增益

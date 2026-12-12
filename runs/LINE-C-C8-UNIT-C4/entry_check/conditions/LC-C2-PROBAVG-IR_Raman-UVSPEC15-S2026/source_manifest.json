@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-PROBAVG-IR_Raman-UVSPEC15-S2026",
+  "task": "UVSPEC15",
+  "seed": 2026,
+  "config": "none_prob_average",
+  "device": "frozen_probs",
+  "probs_sha256": "79cb5f4cd32b5c4816f9e05a06e151976b647804445503d2e52447e178958fdb",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "4109a6f91392b086ed0260ec21e0f5415e8d4369d9b216027a7eec838702f383"
+}

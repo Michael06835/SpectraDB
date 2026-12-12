@@ -1,0 +1,43 @@
+{
+  "schema": "line-c/c7/run-manifest/v1",
+  "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S2026",
+  "created_at": "2026-12-09T01:07:39.206899+08:00",
+  "task": "Shared14",
+  "config": "capacity_matched_mlp",
+  "seed": 2026,
+  "init_state_sha256": "31abea16c08980e78a77960aa9af848fa50b418b663ebcbc3b0ed2cc0a5e5fe3",
+  "shuffle_hashes_sha256": "34c53f0cb14314b9607e763b5709012682ae07b039f82f4c090f4745765af699",
+  "shuffle_hashes": [
+    "8588940246b4d5c9c08522cdad8960c7f42cad2352a792323c7945fa36cf4b4c",
+    "fdaca15718c7551667ea55ba8c4c56a00363940ad7f1f8990730abb8d4176e95",
+    "5571c57311c407e859915cd5af35d4f80c6a2c0b2a23a387bcbc5dd33d4e1f9c",
+    "3d0f4de1119e8bebd40259200b212d6ac24ae5b1d3ccad7b04d81dd8f5e32962",
+    "ca7599c39983e6ac6ca48417860ced145a158bc5e0763cc5ac5399ed308f1a8c",
+    "0cbacb28d918b0d76ce32bee0cac7ab6fd29b1294686b6415084c7b35f888ac4",
+    "523477bb7f063e4d0c7deb7784060591d8fed1fe0abcafe661b2a91e345bf7c2",
+    "bfa4aee85b55a897a5cfa719cfb6d53e899596010511b1f443c5e08d945b2bae",
+    "3ed1d0fec0c8f607a9767d5c3d7a04747249e0bb6028d228616945d0d2928f09",
+    "b16c315645feed35db22b73315020dc64bf7b9bdc4a122f53258ece87ed85a00",
+    "cbe576c26c3ad043b971290d8afaa0299d5edcfc2a4652d4bd30edeb22d0f834",
+    "6c61a88db4c09f612bd83eab129b670758f2a4dcdb27183cdcaa4a3aacd9aaef",
+    "a1a4e02dffefb89450a2b2e8959ac3ea36b388cf2a61348622ebe954196735c8",
+    "64fb6c0884e10a14e5f2bb334ead916e11bfd563c9377ce86a7867545736fb62",
+    "315031af19167672f9519cc4747452cde43eedb5f923f277af9966038bc17290",
+    "1b8648f9c2e50bc7844a89039e42c57e2f6cb96d3fec4ae604516d3ac608cb94",
+    "8d5584ada286f043141b609be866f0e081f8cd2b33c6e3248d3650606b4be545",
+    "9ee2a81adbd7ba02e8be02877611cfbb6614c1a0b49e348d67664cbe00eedbfb",
+    "fdb24decf7980b3cef5cc5b48e7a8aaefb6959114b708cd006fc131509a10a59"
+  ],
+  "trainable_params": 150350,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "outputs": {
+    "best_model.pt": "ef871f7f0c8c84ca41f4987b982083780f9779765abf27ee6ef251a640cca5f6",
+    "validation_probabilities.npy": "2304e2a9f81c183eacff9618db663cba141e60f70e54ff67d28fef8edf415c2c",
+    "validation_labels.npy": "707635e9607797069596590e5d0ce06f187d074b1b0b544214032a9b1c51d0c1",
+    "thresholds.json": "0c4f0044df5004b84668d85f27a1c7da2b090e6b6ed80ae1fb76a616245bef12",
+    "training_log.csv": "53cf3cd97269e7e10763f36680f7066d8f5114a00c177c130fece22e64e83044"
+  },
+  "seconds": 15.5
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "line-c/c8/condition/v1",
+  "experiment_id": "LC-C2-SINGLE_HEAD-UVVIS-UVSPEC15-S42",
+  "split": "val",
+  "task": "UVSPEC15",
+  "seed": 42,
+  "config": "single_head",
+  "modalities": "UVVIS",
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "b136b781c1728c9c936d9b12bcc4cd9bc9b1fa8be495622c20ab8399b94695f0",
+  "probs_sha256": "f7337741f5b9a2ab5426948d76df06533a1285ee9ddc1e79a2a63f809ee25726",
+  "threshold_source": "runs/LINE-C-C2-VERIFY-R1/corrected_thresholds/LC-C2-SINGLE_HEAD-UVVIS-UVSPEC15-S42.json",
+  "device": "cpu",
+  "created_at": "2026-12-10T16:01:59.275784+08:00"
+}

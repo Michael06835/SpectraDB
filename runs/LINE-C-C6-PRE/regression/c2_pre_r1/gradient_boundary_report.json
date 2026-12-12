@@ -1,0 +1,163 @@
+{
+  "schema": "line-c/c2-pre-r1/gradient/v1",
+  "aux_chem": [
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S42",
+      "gate_grad": 0.0,
+      "proj_grad": 85.48889452964067,
+      "aux_grad": 25.493864879012108,
+      "main_head_w_grad": 0.0,
+      "main_head_b_grad": 0.0,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S123",
+      "gate_grad": 0.0,
+      "proj_grad": 87.56426137685776,
+      "aux_grad": 29.156421199440956,
+      "main_head_w_grad": 0.0,
+      "main_head_b_grad": 0.0,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S2026",
+      "gate_grad": 0.0,
+      "proj_grad": 86.20747394114733,
+      "aux_grad": 30.422033458948135,
+      "main_head_w_grad": 0.0,
+      "main_head_b_grad": 0.0,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S42",
+      "gate_grad": 0.0,
+      "proj_grad": 91.00123493373394,
+      "aux_grad": 30.63933277130127,
+      "main_head_w_grad": 0.0,
+      "main_head_b_grad": 0.0,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S123",
+      "gate_grad": 0.0,
+      "proj_grad": 93.86207389831543,
+      "aux_grad": 31.381885707378387,
+      "main_head_w_grad": 0.0,
+      "main_head_b_grad": 0.0,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S2026",
+      "gate_grad": 0.0,
+      "proj_grad": 86.78060591220856,
+      "aux_grad": 34.430508971214294,
+      "main_head_w_grad": 0.0,
+      "main_head_b_grad": 0.0,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S42",
+      "gate_grad": 0.0,
+      "proj_grad": 91.79729788005352,
+      "aux_grad": 29.25313390791416,
+      "main_head_w_grad": 0.0,
+      "main_head_b_grad": 0.0,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S123",
+      "gate_grad": 0.0,
+      "proj_grad": 98.84400278329849,
+      "aux_grad": 31.86406460404396,
+      "main_head_w_grad": 0.0,
+      "main_head_b_grad": 0.0,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S2026",
+      "gate_grad": 0.0,
+      "proj_grad": 92.58150643110275,
+      "aux_grad": 31.010033816099167,
+      "main_head_w_grad": 0.0,
+      "main_head_b_grad": 0.0,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S42",
+      "gate_grad": 0.0,
+      "proj_grad": 88.15223354101181,
+      "aux_grad": 31.00708094239235,
+      "main_head_w_grad": 0.0,
+      "main_head_b_grad": 0.0,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S123",
+      "gate_grad": 0.0,
+      "proj_grad": 91.97473637759686,
+      "aux_grad": 30.919511079788208,
+      "main_head_w_grad": 0.0,
+      "main_head_b_grad": 0.0,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S2026",
+      "gate_grad": 0.0,
+      "proj_grad": 96.88117183744907,
+      "aux_grad": 29.12271176278591,
+      "main_head_w_grad": 0.0,
+      "main_head_b_grad": 0.0,
+      "pass": true
+    }
+  ],
+  "uv_mask": [
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+      "invariant_both_perturbed": true,
+      "changes_vs_unmasked": true,
+      "uv_gate_zero": true,
+      "renormalized": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+      "invariant_both_perturbed": true,
+      "changes_vs_unmasked": true,
+      "uv_gate_zero": true,
+      "renormalized": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+      "invariant_both_perturbed": true,
+      "changes_vs_unmasked": true,
+      "uv_gate_zero": true,
+      "renormalized": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+      "invariant_both_perturbed": true,
+      "changes_vs_unmasked": true,
+      "uv_gate_zero": true,
+      "renormalized": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+      "invariant_both_perturbed": true,
+      "changes_vs_unmasked": true,
+      "uv_gate_zero": true,
+      "renormalized": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "invariant_both_perturbed": true,
+      "changes_vs_unmasked": true,
+      "uv_gate_zero": true,
+      "renormalized": true,
+      "pass": true
+    }
+  ]
+}

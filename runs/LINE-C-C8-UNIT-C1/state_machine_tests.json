@@ -1,0 +1,28 @@
+{
+  "steps": [
+    {
+      "to": "STARTED",
+      "rejected": false
+    },
+    {
+      "to": "PREDICTIONS_COMPLETE",
+      "rejected": false
+    },
+    {
+      "to": "STATS_COMPLETE",
+      "rejected": false
+    },
+    {
+      "to": "COMPLETED",
+      "rejected": false
+    },
+    {
+      "to": "STARTED",
+      "rejected": true,
+      "actual": "COMPLETED is terminal",
+      "pass": true
+    }
+  ],
+  "failed_kept": true,
+  "pass": true
+}

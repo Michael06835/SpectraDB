@@ -1,0 +1,29 @@
+{
+  "schema": "line-c/c8/test-predictions-verification/v1",
+  "state": "PREDICTIONS_COMPLETE",
+  "rows": 12981,
+  "n_main": 180,
+  "n_aux": 36,
+  "n_gate": 72,
+  "n_thresholds": 180,
+  "n_encoder": 18,
+  "n_scaffolds": 2853,
+  "draw_shape": [
+    2000,
+    2853
+  ],
+  "issues": [],
+  "checks": {
+    "state_predictions_complete": true,
+    "rows_12981": true,
+    "main_180": true,
+    "aux_36": true,
+    "gate_72": true,
+    "thresholds_180": true,
+    "encoder_18": true,
+    "scaffolds_2853": true,
+    "draw_2000x2853": true,
+    "no_issues": true
+  },
+  "pass": true
+}

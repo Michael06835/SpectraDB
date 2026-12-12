@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S42",
+  "task": "UVSPEC15",
+  "seed": 42,
+  "config": "aux_dualhead_concat",
+  "device": "cuda",
+  "probs_sha256": "f7b1f0caef75c44e2f204b0570c4afb8feeeeaa4928fe5c40a19b2308484dadb",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "667649ef7559844710200f749b971fc33728500cb2853ea6921058abb3c988b1"
+}

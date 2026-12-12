@@ -1,0 +1,11 @@
+{
+  "condition": "BEST_SINGLE|Raman|UVSPEC15|S123",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "kind": "best_single",
+  "average": "probabilities (not logits), equal weights",
+  "sources": [
+    "46f315945b40cc1c50a3129b567dc21200fb228014ff0e5da9a678c220e2aaf1"
+  ],
+  "created_at": "2026-12-08T10:43:52.909499+08:00"
+}

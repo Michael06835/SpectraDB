@@ -1,0 +1,93 @@
+{
+  "schema": "line-c/c0-b/freeze-candidate/v1",
+  "status": "CANDIDATE_NOT_FROZEN",
+  "protocol_version": "line-c-v1.0-draft.1",
+  "created_at": "2026-12-07T23:41:16.360041+08:00",
+  "line_b_freeze": {
+    "commit": "ab1e85dd0274e803bae074fc19acce47f6feb142",
+    "freeze_sha256": "65a84959356a9a1f7a6e1d6434449f607c75a4c224a17450f3345ba25bb92a0c"
+  },
+  "inputs": {
+    "checkpoints": "18 frozen Line B checkpoints (see runs/LINE-C-C0-AUDIT-R1/checkpoint_registry_r1.csv)",
+    "split": {
+      "path": "processed/qm9s/prepared/multimodal_complete_scaffold_split.npz",
+      "sha256": "4d37d902a5dc8ab904bf21aa1947f11931772ebea63128becb72a81f3bddc7bb"
+    },
+    "labels_shared14": {
+      "path": "processed/qm9s/prepared/functional_group_labels.npy",
+      "sha256": "a44323a3e8f4f3ef5bf75cf555f1b3996004844fc5ba22a8078e0fd1f73419a4"
+    },
+    "labels_uvspec15": {
+      "path": "processed/qm9s/prepared/uvspec15_labels.npy",
+      "sha256": "f08170df62972828076b4cfdb1136b2890b86a4eec36f280466180f5c64f1705"
+    }
+  },
+  "artifacts": {
+    "protocol": {
+      "path": "line_c_protocol_v1.0_DRAFT.md",
+      "sha256": "fd9e7acf86b93f4bfdde1448eb0d793435893097d6669d0f358c381c75de777a",
+      "bytes": 21937
+    },
+    "matrix": {
+      "path": "experiment_matrix.csv",
+      "sha256": "cba0c8ce456ab486289b3412155eb9a80f6a6cc7915ae852f5d57a96cbfd8216",
+      "bytes": 46228
+    },
+    "hypotheses": {
+      "path": "hypothesis_registry.json",
+      "sha256": "ca69f926e6bcc3c232f1ab4e8d37459c5851c994f079f7bdf734e4ce4d035ef2",
+      "bytes": 8196
+    },
+    "sap": {
+      "path": "statistical_analysis_plan.md",
+      "sha256": "d0bec5c31972df1c4cdf74a3e5832ac4f751fe680ea385afc81c7f7c1bb94221",
+      "bytes": 8346
+    },
+    "asset_resolution": {
+      "path": "asset_resolution_report.md",
+      "sha256": "c82cddda3fd454257abccd633124fbb7b5bbd3265d9b2e8b9609bcff5394c517",
+      "bytes": 8133
+    },
+    "correction": {
+      "path": "c0_a_correction_report.md",
+      "sha256": "d14549d9c02c43002979e8412c23465bdb983d5d05cf2fcf36adb9d3e33a6a5d",
+      "bytes": 8103
+    },
+    "c1_checklist": {
+      "path": "c1_acceptance_checklist.md",
+      "sha256": "258ded8b9afe624715fabf79b5e93e3bc7543adc804b34a8d3ce3f7325ef9791",
+      "bytes": 6903
+    },
+    "protocol_preflight": {
+      "path": "protocol_preflight.json",
+      "sha256": "2f21e54778e2c75cfae9d3cf84e6e1ad775d86b065b66028e8a25caa361cb63d",
+      "bytes": 7107
+    }
+  },
+  "c0_a_audit": {
+    "r0": "runs/LINE-C-C0-AUDIT/ (immutable)",
+    "r1_summary": {
+      "PASS": 35,
+      "WARN": 3,
+      "FAIL": 0,
+      "NOT VERIFIED": 3
+    }
+  },
+  "budget": {
+    "n_trained_runs": 114,
+    "n_eval_only": 36,
+    "n_total": 150
+  },
+  "pending_human_decisions": [
+    "批准 line_c_protocol_v1.0_DRAFT.md 为 FROZEN（或提出修订）",
+    "确认 114 个训练型 run 的计算预算与执行顺序（C2→C7）",
+    "确认 C5 允许 Shared14 使用 1 个额外 UVSPEC15-UVVIS Encoder（跨 Task 辅助分支）",
+    "确认 6 份派生 config 仅用于 C1 加载、不作历史原件",
+    "确认结构库主表须在 C7 前恢复，否则结构子群分析标记 NOT EXECUTED",
+    "确认 EOL 哈希口径规则（side-car=LF，protocol=CRLF）写入后续校验脚本",
+    "确认 Test 仅在 C8 导出一次，且结论标注 exploratory/post-hoc"
+  ],
+  "next_step_after_approval": "C1 (embedding extraction + head replay)",
+  "frozen": false,
+  "note": "本文件是冻结候选，不是冻结记录。人工批准后应复制为 FREEZE.json 并追加 approved_by / approved_at，状态改为 FROZEN。"
+}

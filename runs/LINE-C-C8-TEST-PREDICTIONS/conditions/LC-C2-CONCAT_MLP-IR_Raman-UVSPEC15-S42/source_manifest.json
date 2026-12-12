@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S42",
+  "task": "UVSPEC15",
+  "seed": 42,
+  "config": "concat_mlp",
+  "device": "cuda",
+  "probs_sha256": "1e6893a5e0da6e1898418b21de0febe707e2f2423ecdbcd8b11c82b5ed51392e",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "667649ef7559844710200f749b971fc33728500cb2853ea6921058abb3c988b1"
+}

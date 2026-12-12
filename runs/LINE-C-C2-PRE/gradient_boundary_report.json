@@ -1,0 +1,199 @@
+{
+  "schema": "line-c/c2-pre/gradient-boundary/v1",
+  "aux_chem": [
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S42",
+      "gate_grad_sum": 0.0,
+      "proj_grad_sum": 87.67971222102642,
+      "aux_head_grad_sum": 31.67726719379425,
+      "main_head_grad_sum": 0.0,
+      "gate_not_updated": true,
+      "proj_updated": true,
+      "aux_head_updated": true,
+      "main_head_not_updated": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S123",
+      "gate_grad_sum": 0.0,
+      "proj_grad_sum": 90.87406284362078,
+      "aux_head_grad_sum": 29.628058582544327,
+      "main_head_grad_sum": 0.0,
+      "gate_not_updated": true,
+      "proj_updated": true,
+      "aux_head_updated": true,
+      "main_head_not_updated": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S2026",
+      "gate_grad_sum": 0.0,
+      "proj_grad_sum": 81.80999533087015,
+      "aux_head_grad_sum": 29.664620488882065,
+      "main_head_grad_sum": 0.0,
+      "gate_not_updated": true,
+      "proj_updated": true,
+      "aux_head_updated": true,
+      "main_head_not_updated": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S42",
+      "gate_grad_sum": 0.0,
+      "proj_grad_sum": 89.0879871621728,
+      "aux_head_grad_sum": 29.077342733740807,
+      "main_head_grad_sum": 0.0,
+      "gate_not_updated": true,
+      "proj_updated": true,
+      "aux_head_updated": true,
+      "main_head_not_updated": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S123",
+      "gate_grad_sum": 0.0,
+      "proj_grad_sum": 84.79203122854233,
+      "aux_head_grad_sum": 30.59757860004902,
+      "main_head_grad_sum": 0.0,
+      "gate_not_updated": true,
+      "proj_updated": true,
+      "aux_head_updated": true,
+      "main_head_not_updated": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S2026",
+      "gate_grad_sum": 0.0,
+      "proj_grad_sum": 92.83041863888502,
+      "aux_head_grad_sum": 30.93447394669056,
+      "main_head_grad_sum": 0.0,
+      "gate_not_updated": true,
+      "proj_updated": true,
+      "aux_head_updated": true,
+      "main_head_not_updated": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S42",
+      "gate_grad_sum": 0.0,
+      "proj_grad_sum": 91.00449602305889,
+      "aux_head_grad_sum": 26.91694736480713,
+      "main_head_grad_sum": 0.0,
+      "gate_not_updated": true,
+      "proj_updated": true,
+      "aux_head_updated": true,
+      "main_head_not_updated": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S123",
+      "gate_grad_sum": 0.0,
+      "proj_grad_sum": 89.23951545357704,
+      "aux_head_grad_sum": 35.118006467819214,
+      "main_head_grad_sum": 0.0,
+      "gate_not_updated": true,
+      "proj_updated": true,
+      "aux_head_updated": true,
+      "main_head_not_updated": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S2026",
+      "gate_grad_sum": 0.0,
+      "proj_grad_sum": 95.60956825315952,
+      "aux_head_grad_sum": 28.253721326589584,
+      "main_head_grad_sum": 0.0,
+      "gate_not_updated": true,
+      "proj_updated": true,
+      "aux_head_updated": true,
+      "main_head_not_updated": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S42",
+      "gate_grad_sum": 0.0,
+      "proj_grad_sum": 94.11953940987587,
+      "aux_head_grad_sum": 31.875743597745895,
+      "main_head_grad_sum": 0.0,
+      "gate_not_updated": true,
+      "proj_updated": true,
+      "aux_head_updated": true,
+      "main_head_not_updated": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S123",
+      "gate_grad_sum": 0.0,
+      "proj_grad_sum": 98.45172856748104,
+      "aux_head_grad_sum": 29.392316356301308,
+      "main_head_grad_sum": 0.0,
+      "gate_not_updated": true,
+      "proj_updated": true,
+      "aux_head_updated": true,
+      "main_head_not_updated": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S2026",
+      "gate_grad_sum": 0.0,
+      "proj_grad_sum": 90.37669432163239,
+      "aux_head_grad_sum": 31.278204560279846,
+      "main_head_grad_sum": 0.0,
+      "gate_not_updated": true,
+      "proj_updated": true,
+      "aux_head_updated": true,
+      "main_head_not_updated": true,
+      "pass": true
+    }
+  ],
+  "uv_mask": [
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+      "logits_invariant_to_semantic_under_mask": true,
+      "output_changes_vs_unmasked": true,
+      "uv_gate_zero": true,
+      "gate_renormalized": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+      "logits_invariant_to_semantic_under_mask": true,
+      "output_changes_vs_unmasked": true,
+      "uv_gate_zero": true,
+      "gate_renormalized": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+      "logits_invariant_to_semantic_under_mask": true,
+      "output_changes_vs_unmasked": true,
+      "uv_gate_zero": true,
+      "gate_renormalized": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+      "logits_invariant_to_semantic_under_mask": true,
+      "output_changes_vs_unmasked": true,
+      "uv_gate_zero": true,
+      "gate_renormalized": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+      "logits_invariant_to_semantic_under_mask": true,
+      "output_changes_vs_unmasked": true,
+      "uv_gate_zero": true,
+      "gate_renormalized": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "logits_invariant_to_semantic_under_mask": true,
+      "output_changes_vs_unmasked": true,
+      "uv_gate_zero": true,
+      "gate_renormalized": true,
+      "pass": true
+    }
+  ]
+}

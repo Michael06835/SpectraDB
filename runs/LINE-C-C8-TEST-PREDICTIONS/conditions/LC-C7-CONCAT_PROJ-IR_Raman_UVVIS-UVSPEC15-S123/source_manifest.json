@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S123",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "config": "concat_proj",
+  "device": "cuda",
+  "probs_sha256": "116fbf54d35b93fd42e39b099d90a91a898f44677c7c0789dfea94987e8b0d9b",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "667649ef7559844710200f749b971fc33728500cb2853ea6921058abb3c988b1"
+}

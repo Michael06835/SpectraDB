@@ -1,0 +1,21 @@
+{
+  "schema": "line-c/c8-r1/document-audit/v1",
+  "before": {
+    "CHANGELOG.md": "f8d3789344eba130db2c7ab55ca3351cdb1d4637bd35ed0ff8764939c4409e50",
+    "AGENTS.md": "cbce4f6677ec857df0c130185ecc6cb227b6316af06e6e632cd8a6276e4d4687",
+    "TODO.md": "61f68f153a587a211796a2be4e17e7a12f6bbde75ccb168d91805c753681f768",
+    "README.md": "3e8a00a3229bb61c85222386151dff8c6a18f86b574ba236beec93be0d0c7549"
+  },
+  "after": {
+    "CHANGELOG.md": "03233cd460efb9c5e370b6ce3f3c9dbc9824887829c3ade54e72a0f5d083391c",
+    "AGENTS.md": "31eae12a9cb5289f77be04d867d6213b9cae72bf5f887570ada11689dba1bfc0",
+    "TODO.md": "61f68f153a587a211796a2be4e17e7a12f6bbde75ccb168d91805c753681f768",
+    "README.md": "3e8a00a3229bb61c85222386151dff8c6a18f86b574ba236beec93be0d0c7549"
+  },
+  "history_ok": true,
+  "subheads": [
+    "### 完成内容",
+    "### 当前进度",
+    "### 下一步计划"
+  ]
+}

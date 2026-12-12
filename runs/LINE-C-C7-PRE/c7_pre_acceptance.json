@@ -1,0 +1,22 @@
+{
+  "schema": "line-c/c7-pre/acceptance/v1",
+  "checked_at": "2026-12-09T00:49:13.700395+08:00",
+  "checks": {
+    "all_outputs_present": true,
+    "regression_pass": true,
+    "per_label_effects_16": true,
+    "exploratory_effects_24": true,
+    "per_label_shape_2000_L": true,
+    "c7_inventory_24": true,
+    "freeze_unchanged": true,
+    "structure_library_not_regenerated": true,
+    "no_c7_training_runs": true,
+    "no_test_access": true
+  },
+  "missing_outputs": [],
+  "counts": {
+    "per_label_arrays": 16,
+    "exploratory_arrays": 24
+  },
+  "status": "PASS"
+}

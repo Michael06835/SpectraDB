@@ -1,0 +1,10 @@
+{
+  "n": 180,
+  "bitwise_equal": 180,
+  "within_1e6": 180,
+  "max_abs_diff": 0.0,
+  "valf1_flips": 0,
+  "fixed05_flips": 0,
+  "metrics_match": 180,
+  "pass": true
+}

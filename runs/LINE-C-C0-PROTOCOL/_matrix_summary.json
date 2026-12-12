@@ -1,0 +1,24 @@
+{
+  "n_experiments": 150,
+  "n_trained_runs": 114,
+  "n_eval_only": 36,
+  "by_phase": {
+    "C2": 72,
+    "C3": 18,
+    "C4": 12,
+    "C5": 18,
+    "C6": 18,
+    "C7": 12
+  },
+  "by_role": {
+    "control": 36,
+    "negative_control": 6,
+    "primary": 90,
+    "secondary": 18
+  },
+  "by_task": {
+    "Shared14": 75,
+    "UVSPEC15": 75
+  },
+  "n_unique_configs": 19
+}

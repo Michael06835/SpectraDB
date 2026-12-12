@@ -1,0 +1,12 @@
+{
+  "condition": "PROBAVG|IR+UVVIS|UVSPEC15|S123",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "kind": "prob_average",
+  "average": "probabilities (not logits), equal weights",
+  "sources": [
+    "f6985b65b0766185dc2599834f9d088bfef72d27d026b05fe4b64ae798a06068",
+    "bff138f92fa90f6a16769591d342bdb0631ccc10ebbb8228f7f35066736fcc36"
+  ],
+  "created_at": "2026-12-08T10:43:52.980849+08:00"
+}

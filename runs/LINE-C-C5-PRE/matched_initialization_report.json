@@ -1,0 +1,66 @@
+{
+  "schema": "line-c/c5-pre/matched-initialization/v1",
+  "pairs": [
+    {
+      "task": "Shared14",
+      "seed": 42,
+      "hashes": {
+        "CHEM_LABEL_GATE": "4b850f8b22a0183bd3d142593d8ca0706611757ecc98bd4e78cb9124700169e0",
+        "CHEM_LABEL_GATE_MATCHED": "4b850f8b22a0183bd3d142593d8ca0706611757ecc98bd4e78cb9124700169e0",
+        "CHEM_LABEL_GATE_PERMUTED_TRAIN": "4b850f8b22a0183bd3d142593d8ca0706611757ecc98bd4e78cb9124700169e0"
+      },
+      "all_equal": true
+    },
+    {
+      "task": "Shared14",
+      "seed": 123,
+      "hashes": {
+        "CHEM_LABEL_GATE": "0d32190adecbb1e7bdb782145d617abfbe61438548a613b56192ddb56c6e81e5",
+        "CHEM_LABEL_GATE_MATCHED": "0d32190adecbb1e7bdb782145d617abfbe61438548a613b56192ddb56c6e81e5",
+        "CHEM_LABEL_GATE_PERMUTED_TRAIN": "0d32190adecbb1e7bdb782145d617abfbe61438548a613b56192ddb56c6e81e5"
+      },
+      "all_equal": true
+    },
+    {
+      "task": "Shared14",
+      "seed": 2026,
+      "hashes": {
+        "CHEM_LABEL_GATE": "ea32a8511893edc49e93c09f69bd037607a3a8fb7fde1630d67804272e9f4b9e",
+        "CHEM_LABEL_GATE_MATCHED": "ea32a8511893edc49e93c09f69bd037607a3a8fb7fde1630d67804272e9f4b9e",
+        "CHEM_LABEL_GATE_PERMUTED_TRAIN": "ea32a8511893edc49e93c09f69bd037607a3a8fb7fde1630d67804272e9f4b9e"
+      },
+      "all_equal": true
+    },
+    {
+      "task": "UVSPEC15",
+      "seed": 42,
+      "hashes": {
+        "CHEM_LABEL_GATE": "8bae09938cf12c891beb20b0b583e856e9c675272d4a7ff67efe3447a8692b68",
+        "CHEM_LABEL_GATE_MATCHED": "8bae09938cf12c891beb20b0b583e856e9c675272d4a7ff67efe3447a8692b68",
+        "CHEM_LABEL_GATE_PERMUTED_TRAIN": "8bae09938cf12c891beb20b0b583e856e9c675272d4a7ff67efe3447a8692b68"
+      },
+      "all_equal": true
+    },
+    {
+      "task": "UVSPEC15",
+      "seed": 123,
+      "hashes": {
+        "CHEM_LABEL_GATE": "71b99952b231c4e4b0b82dcf3ad09077f0aa04c2c7362eabcd1e65e59d4e0356",
+        "CHEM_LABEL_GATE_MATCHED": "71b99952b231c4e4b0b82dcf3ad09077f0aa04c2c7362eabcd1e65e59d4e0356",
+        "CHEM_LABEL_GATE_PERMUTED_TRAIN": "71b99952b231c4e4b0b82dcf3ad09077f0aa04c2c7362eabcd1e65e59d4e0356"
+      },
+      "all_equal": true
+    },
+    {
+      "task": "UVSPEC15",
+      "seed": 2026,
+      "hashes": {
+        "CHEM_LABEL_GATE": "f0928d2677e0af8a9d6c295414681c5062af0a88c2c92142fc15e2d8920bf8f8",
+        "CHEM_LABEL_GATE_MATCHED": "f0928d2677e0af8a9d6c295414681c5062af0a88c2c92142fc15e2d8920bf8f8",
+        "CHEM_LABEL_GATE_PERMUTED_TRAIN": "f0928d2677e0af8a9d6c295414681c5062af0a88c2c92142fc15e2d8920bf8f8"
+      },
+      "all_equal": true
+    }
+  ],
+  "all_equal": true
+}

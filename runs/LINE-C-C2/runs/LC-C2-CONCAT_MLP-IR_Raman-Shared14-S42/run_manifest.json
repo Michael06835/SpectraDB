@@ -1,0 +1,33 @@
+{
+  "schema": "line-c/c2/run-manifest/v1",
+  "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-Shared14-S42",
+  "created_at": "2026-12-08T00:46:55.863089+08:00",
+  "task": "Shared14",
+  "modalities": "IR+Raman",
+  "seed": 42,
+  "trainable_params": 269838,
+  "matrix_trainable_params": 269838,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "assets": [
+    {
+      "experiment_id": "EXP-IR-001-FULL",
+      "row_index_train_sha256": "0a58bf3ea2228857901e35e36727837db7d789c0615949be06d4d54eff1f2f66",
+      "row_index_val_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4"
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-FULL",
+      "row_index_train_sha256": "0a58bf3ea2228857901e35e36727837db7d789c0615949be06d4d54eff1f2f66",
+      "row_index_val_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4"
+    }
+  ],
+  "outputs": {
+    "best_model.pt": "abcdab46e9b44c3672c7c3fe162c745c1f2c84258cbaf3ca41da55106f3e4d03",
+    "validation_probabilities.npy": "60f79570486761a3eb984e7de24bc4a5579cacd3d500b9b795982431bcf043ed",
+    "validation_labels.npy": "707635e9607797069596590e5d0ce06f187d074b1b0b544214032a9b1c51d0c1",
+    "thresholds.json": "2ee42867c94138ade5aa37c8cef59e49979b228729d0f11d43e4ca5b66fe08cf",
+    "training_log.csv": "feba36840dcffbc9e67c1f0e05a88e83ccfd99e40182cdc436496bfd96256e45"
+  },
+  "seconds": 14.0
+}

@@ -1,0 +1,34 @@
+{
+  "T6_paired_ap_historical_intervals.csv": {
+    "path": "runs\\LINE-C-C8-UNIT-B-R2\\report\\T6_paired_ap_historical_intervals.csv",
+    "exists": true
+  },
+  "T7_train_validation_test.csv": {
+    "path": "runs\\LINE-C-C8-UNIT-B-R2\\report\\T7_train_validation_test.csv",
+    "exists": true
+  },
+  "T8_parameters.csv": {
+    "path": "runs\\LINE-C-C8-UNIT-B-R2\\report\\T8_parameters.csv",
+    "exists": true
+  },
+  "T9_gate_correlations.csv": {
+    "path": "runs\\LINE-C-C8-UNIT-B-R2\\report\\T9_gate_correlations.csv",
+    "exists": true
+  },
+  "T9_subgroups.csv": {
+    "path": "runs\\LINE-C-C8-UNIT-B-R2\\report\\T9_subgroups.csv",
+    "exists": true
+  },
+  "C6_AUX_auxiliary_metrics.csv": {
+    "path": "runs\\LINE-C-C8-UNIT-B-R2\\report\\C6_AUX_auxiliary_metrics.csv",
+    "exists": true
+  },
+  "T10_mask_interventions.csv": {
+    "path": "runs\\LINE-C-C7-ANALYSIS\\T10_mask_interventions.csv",
+    "exists": false
+  },
+  "S1_sensitivity.csv": {
+    "path": "runs\\LINE-C-C8-UNIT-B-R2\\report\\S1_sensitivity.csv",
+    "exists": true
+  }
+}

@@ -1,0 +1,154 @@
+--- CHANGELOG.md.before
++++ CHANGELOG.md.after
+@@ -370,126 +370,27 @@
+ ## 2026-12-08
+ ### 完成内容
+-* **Line C 协议正式冻结（`line-c-v1.0`）**：新增 `runs/LINE-C-C0-PROTOCOL-FINAL/`，冻结 11 份协议产物 + `final_errata.md` + 完整依赖链 `experiment_dependency_registry.json`；`FREEZE.json` 状态 `FROZEN`（`approved_by: null`，批准来源为人类指令，未记录姓名）。
+-* **C0-B-R2 → FINAL 的六项补正**（E1–E6）：C6 `aux_dualhead_chem_label` 继承化学语义输入（12 条记录）；C6 梯度边界与预登记评价；Generic Attention 输出投影与 `B×M×M` / `dim=-1`；原始 Embedding 与 Train-only z-score 分层；模态遮蔽政策（MASK-UV 同步屏蔽 15 维语义条件）；HC6 触发条件与 `nitro` 固定排除。
+-* **矩阵**：192 条实验（144 训练型 / 48 仅评估或干预），相对 Draft.2 仅 42 行按批准项变化（36 条 C6 + 6 条 attention 形状），实验 ID 集合与数量不变。
+-* **预检与负向测试**：`protocol_preflight.py` 扩展至 36 项（含 C6 语义继承、λ 同构、额外 Encoder 记账、Attention 一致性、依赖实际哈希核验、历史产物不可变），36/36 PASS；`negative_tests.py` 18 项（含“硬 FAIL 不得写 FREEZE.json”），18/18 PASS。
+-* **C1-A 基础设施**：新增 `training/line_c/{common,extract_embeddings,verify_embedding_cache,synthetic_tests}.py` 与 `training/line_c/datasets/multimodal_embedding_dataset.py`（未修改既有 CNN / Dataset 源码）。
+-* **C1-B 全量提取**：18 个冻结模型的 Train（103,853）+ Validation（12,981）256 维 FP32 Embedding 写入 `cache/line_c/embeddings/`，数据区 **2,153,484,288 字节**；18/18 Head Replay **max|Δ| = 0.0**；源谱抽查 0.0；A1–A11 + M6 全部通过（`runs/LINE-C-C1-EXTRACT/acceptance.json`）。
+-* **文档同步**：AGENTS.md、TODO.md、README.md 更新 Line C 状态（协议冻结、C1 完成、C2 未启动）。
+-### 关键调查与修正
+-* 首次全量提取在 `EXP-IR-001-SEED123` 触发硬门禁（replay 1.73e-6 > 1e-6）：根因为 replay 以整矩阵 GEMM 计算，cuBLAS 累加顺序与冻结导出的 batch 512 不同；改为按 512 分批后 18/18 均为 **0.0**，**容差未放宽**。
+-* M6 抽查首版以 batch 8 前向，在 `cudnn.allow_tf32=True` 下出现约 3e-3 假差异；改为连续 512 行/批后为 0.0。
+-* 环境问题：本环境 numpy 的 BLAS matmul 会崩溃（`0xC06D007F`），C1 全部矩阵运算改用 torch；后续脚本须避免 `numpy @` / `np.dot`。
+-### 当前进度
+-* Line C 协议已冻结，C1 已通过验收；C2-pre / C2 尚未启动，需人工批准。
+-### 下一步计划
+-* C2-pre（CPU 架构实例化验收）→ C2（concat / 概率平均 / best_single 基线）→ C3–C7 → C8。
+-* C7 前恢复结构库主表，否则结构子群分析标记 NOT EXECUTED。
+-
+-## 2026-12-08（C1-R1 / C2-pre / C2）
+-### 完成内容
+-* **C1-R1 补强**（`runs/LINE-C-C1-VERIFY-R1/`）：严格 Embedding 资产加载器（逐模态 row_index 与权威 split 逐元素一致、manifest 与缓存交叉校验、局部位置与全局 row_index 显式区分、Test 拒绝）；`replay_max_abs_error` 增加形状/有限性/[0,1] 校验并对 NaN 抛错；独立复核 18/18 通过（B1–B12 + A10/A11），36 个 Embedding / 36 个索引 / 18 个统计量文件哈希与 manifest 一致，数据区 2,153,484,288 字节，mean/std 独立重算偏差 < 5e-7，replay 0.0；负向测试 22/22。
+-* **C2-pre 架构验收**（`runs/LINE-C-C2-PRE/`）：实现 `training/line_c/models/fusion.py`、模型工厂与 `metrics.py`；144/144 训练型记录参数量与正式矩阵一致；门控形状/Softmax 维、λ 同构 12/12、辅助损失梯度边界 12/12、UV 遮蔽移除语义 6/6、数据集行映射通过。
+-* **C2 基础融合实验**（`runs/LINE-C-C2/`）：42 个训练 run（2 Task × 3 Seed × 7 配置）+ 30 个评价条件；2,000 次 scaffold bootstrap（RNG 20261207，共享抽样，整次 undefined 规则）。
+-### 主要结果（Validation-only，exploratory）
+-* Shared14：concat MLP 三模态 Macro-AP 0.9838±0.0039，双模态 0.9807±0.0023，best_single(IR) 0.9613±0.0063，单模态重训头(IR) 0.9508±0.0035。
+-* UVSPEC15：concat MLP 三模态 0.9807±0.0013，双模态 0.9770±0.0022，best_single(Raman) 0.9557±0.0005，单模态重训头(Raman) 0.9428±0.0014。
+-* UV 增量：学习型 concat 3m−2m 为正（Shared14 +0.0031，CI [0.0009,0.0055]；UVSPEC15 +0.0037，CI [0.0021,0.0057]）；固定概率平均 3m−2m 为负（−0.0026 / −0.0067，CI 不含 0）。
+-* Train/Val 差距：concat MLP 训练子样本 Macro-AP 达 1.0000，Val 0.98 → 二级过拟合风险需在 C7 关注。
+-### 修正
+-* `generic_attention` 漏建模态投影、`aux_dualhead_chem_label` 使用线性头 → C2-pre 拦下并修正（矩阵数字未改）。
+-* 逐标签阈值搜索由 O(unique×N) 改为排序前缀 O(N log N)；Bootstrap AP 改为加权前缀实现（与 sklearn 偏差 5.6e-17）。
+-* 环境：numpy BLAS matmul 仍会崩溃（0xC06D007F），全部矩阵运算使用 torch。
+-### 当前进度
+-C1-R1、C2-pre、C2 完成；C3 未启动。未访问 Test，未修改冻结协议/Line A/B 模型/C1 原始缓存。
+-### 下一步计划
+-* 人工复核 C2 后启动 C3（generic gating / attention）。
+-* C7 前恢复结构库主表。
+-
+-## 2026-12-08（C2-R1 统计补正与文档修复）
+-### 完成内容
+-* **CHANGELOG 时间顺序修复**：两个 2026-12-08 区块由顶部移至文件末尾，顺序为 `## 2026-12-08`（协议冻结 / C1）→ `## 2026-12-08（C1-R1 / C2-pre / C2）`；2026-06-13 … 2026-11-20 历史逐字不变，历史前缀重建 blob SHA-1 保持 `417a6cbc12d4efc7b663b58f782e0ffe2ce38289`。
+-* **Bootstrap AP tied-score 缺陷修复**（`training/line_c/bootstrap_ap.py`）：按唯一预测分数分组、组末更新 Precision/Recall；与 sklearn 在 `sample_weight` 与显式重复两种口径下误差 ≤ 1e-10；算法测试 16/16，真实 scaffold draw 最大偏差 5.6e-17。
+-* **Validation-F1 阈值修复**（`metrics.best_f1_thresholds`）：仅在唯一概率值组末计算 F1、并列取较小阈值、返回前用 `p >= threshold` 回验实际 F1；1044/1044 个标签阈值通过回验。42/42 训练条件原保存阈值次优（598/609 个标签阈值变化），以原保存阈值复算的 Macro-F1 最大提升 **+0.00290590**。
+-* **30 个零训练条件资产生成并核验**（`runs/LINE-C-C2-VERIFY-R1/conditions/`）：best_single 6 个、等权概率平均 24 个；核验冻结 Line B 概率哈希、row_index、标签顺序、有限性与范围；平均概率而非 logits；best_single 固定 Shared14=IR、UVSPEC15=Raman，未重新选择。
+-* **全量统计重算**（`c2_r1_pipeline.py`）：72 条件指标、逐标签指标、三 seed mean±sample SD、26 条配对差（新增 `probavg_3m − best_single`）、2,000 次 scaffold bootstrap（RNG 20261207，2,852 个 Validation scaffold，任务/Seed/条件共享 draw，draw matrix 与其 SHA256 落盘，逐重复有效标记与效应量落盘，逐标签 CI 落盘）。
+-* **敏感性分析**：Shared14 固定排除 `nitro` → best_single 0.976303、concat_mlp_2m 0.988833、concat_mlp_3m 0.990697、3m−best_single +0.014394、3m−2m +0.001864，与上层独立参考值一致；另报 support-weighted Macro-AP。
+-* **回归测试**：负向测试 22/22（修正测试脚本大小写键 `features['IR']` → `features['ir']`）；C2-pre-R1 144/144 参数量一致、gate/aux 形状硬门禁、UV 双通路遮蔽 6/6、辅助梯度边界含主头 bias 12/12（`runs/LINE-C-C2-PRE-R1/`）。
+-### 科学结果表述修正
+-* Shared14 concat MLP 的 UV 增量**并非三个 Seed 均为正**：Seed42 +0.007317、Seed123 +0.002641、**Seed2026 −0.000527**；UVSPEC15 三个 Seed 均为正。
+-* 三模态 MLP 相对 best_single 在两个任务上均为 **3/3 Seed 正增益**（Shared14 +0.0176/+0.0273/+0.0225；UVSPEC15 +0.0270/+0.0237/+0.0242）。
+-* 训练子样本 Macro-AP 为 0.9995–1.0000（**接近** 1.0，非严格等于）；Train/Val gap 存在，但**不能仅凭该差距确定二级过拟合的程度与来源**。
+-* 旧 Bootstrap CI 与修正后 CI 基本一致（最大变化 1.1e-4），点估计变化为 0（AP/AUROC/F1@0.5 差异均为 0）；**旧 CI 不再作为正式证据**，正式证据为 C2-R1 产物。
+-* C2 未验证动态门控或 chemistry-aware routing；全部结论仍为 Validation-only、exploratory。
+-### 修正
+-* 废弃 `finalize_c2.py` 的“删除后重写 + `finite_probabilities` 硬编码 True + 仅按数量判定 PASS”模式；改用严格验收器（ID 集合与冻结矩阵精确对应、逐条件哈希/对齐/范围、阈值回验、bootstrap 自检、draw matrix、原 C2 资产哈希不变）。
+-* C2 训练期实际执行代码字节已不可恢复，`code_provenance.json` 标记 `c2_training_code_status = unknown`，不以当前源码冒充历史执行版本。
+-### 当前进度
+-C2 训练完成；C2-R1 统计补正完成；C3 未启动。
+-### 下一步计划
+-* 等待人工验收 C2-R1；经批准后再启动 C3（generic gating / attention）。
+-
+-## 2026-12-08（C3-pre / C3 / C4）
+-### 完成内容
+-* **C3-pre 统计与工程补正**（`runs/LINE-C-C3-PRE/`）：修正 C2-R1 per-label `point` 字段（新增 `point_estimate` 与 `bootstrap_mean`，nitro 0.127686429 / 0.147909537 与参考一致）；支持度加权 Macro-AP 改为完整 14/15 标签（0.985130178 / 0.991630258 / 0.993350034）；新增统一统计模块 `validation_stats.py`；旧 `evaluate_fusion.py`、`finalize_c2.py` 增加显式弃用守卫；Line B FREEZE `65a84959…` 与 18 份概率/标签/索引哈希、24 个概率平均重算、C1 18 份 Embedding 实际重验全部通过；共用 draw matrix `e52fe758…`（2,000×2,852）与 scaffold 顺序哈希登记；回归 22/22 + 144/144 + 16/16 + 20/20。
+-* **C3 通用门控/注意力训练**（`runs/LINE-C-C3/`）：static_weight、sample_gate、generic_attention × 2 Task × 3 Seed = **18 run**；参数量 100,497/100,626、150,161/150,290、166,542/166,671 全部与矩阵一致；训练前源码快照已保存。
+-* **C4 标签级动态权重**（`runs/LINE-C-C4/`）：label_gate × 2 Task × 3 Seed = **6 run**；参数量 209,848 / 210,748 与矩阵一致；gate 形状 `[12981, L, 3]`、Softmax dim=2。
+-* **联合评价**（`runs/LINE-C-C3-C4-ANALYSIS/`）：24 条件指标、逐标签指标、28 条对照（含 10 条指定对照）、2,000 次共用 scaffold bootstrap、gate/attention 诊断、敏感性分析、严格验收 PASS（14/14）。
+-### 主要结果（Validation-only，exploratory）
+-* Shared14：static_weight 0.9803±0.0025、sample_gate 0.9705±0.0102、generic_attention 0.9764±0.0028、label_gate 0.9801±0.0058；best_single 0.9613、C2 concat MLP 3m 0.9838。
+-* UVSPEC15：static_weight 0.9765±0.0015、sample_gate 0.9684±0.0056、generic_attention 0.9714±0.0016、label_gate 0.9658±0.0013；best_single 0.9557、concat MLP 3m 0.9807。
+-* **样本级动态门控没有超过静态权重**：sample_gate − static_weight = −0.0098 [−0.0150,−0.0069]（Shared14）、−0.0081 [−0.0136,−0.0038]（UVSPEC15）。
+-* **标签级相对样本级无可分辨收益**：label_gate − sample_gate = +0.0097（CI 跨 0）/ −0.0026（CI 跨 0）。
+-* **四种门控/注意力在两个 Task 上均低于简单 concat MLP 3m**（CI 不含 0），但均高于 best_single（Shared14 sample_gate 的 CI 跨 0）。
+-* Gate 诊断：static 权重逐行完全相同（max row diff = 0.0），UV 权重 0.09–0.17；sample_gate 在 Shared14 把 UV 压到 ≈0（1.9% 单模态塌缩），UVSPEC15 45.4% 单模态塌缩；Shared14 seed123 完全塌缩为纯 Raman；attention 近似自注意力（对角 0.76 / 0.53）。
+-* **HC3 待完成**：`sample_gate − capacity_matched_mlp` 所需模型属 C7，未训练。
+-### 修正
+-* C3/C4 验收 `gate_shapes_ok` 曾因 `cross_seed_stability` 条目缺少 `config` 字段抛错；已修复并用 `c3c4_finalize.py` 从既有产物重建验收（未重跑 bootstrap）。
+-* `seed_summary.csv` 初版按 config 聚合导致 single_head/probavg 跨模态混淆；已按 modalities 重新聚合。
+-### 当前进度
+-C2 训练与 C2-R1 补正完成；C3-pre、C3（18 run）、C4（6 run）与联合评价完成；**C5 未启动**。
+-### 下一步计划
+-* 等待人工验收 C3+C4；经批准后启动 C5（chemistry-aware routing）。
+-
+-## 2026-12-08（C5-pre / C5）
+-### 完成内容
+-* **C5-pre 模态遮蔽缺陷修复**：`models/fusion.py` 改为先置零被遮蔽 Embedding、再置零其投影输出、再构造 c；`MASK-UVVIS` 同步置零语义条件；Gate 被遮蔽列严格为 0 并重新归一化；分母为零时仅未遮蔽模态等权（`[0,0,1]` → `[0.5,0.5,0]`）。20/20 遮蔽回归测试通过（6 个已训练 C4 checkpoint × 3 种 mask + 随机非零 Gate + 极端坍缩 + mask=None 与已保存预测一致）。
+-* **C5 条件缓存**（`cache/line_c/conditions/`）：3 个 seed 的 semantic（冻结 UVSPEC15 UV 头预测后再 Train-only z-score）、matched（固定随机投影 R SHA256 `6d3026c8…` + 独立统计量）、permutation（Train/Val 独立双射置换）；冻结头 replay 3/3（最大差异 0.0）。
+-* **C5 训练**（`runs/LINE-C-C5/`）：chem_sample_gate、chem_label_gate、chem_label_gate_matched、chem_label_gate_permuted_train、label_gate_2m × 2 Task × 3 Seed = **30 run**；参数量与矩阵 30/30 一致；三个 chem-label 变体同 Task/Seed 初始化哈希完全相同。
+-* **推断置换**：6 个 `chem_label_gate_permuted_infer` 条件复用同一 checkpoint，仅置换 Validation 语义行。
+-* **联合评价**（`runs/LINE-C-C5-ANALYSIS/`）：36 条件指标、13 条对照 + Family 4 复合差值、2,000 次共用 scaffold bootstrap、gate 诊断与逐标签关联；验收 PASS（15/15）。
+-### 主要结果（Validation-only，exploratory）
+-* Shared14：chem_label_gate 0.9812±0.0045、matched 0.9805、permuted_train 0.9796、chem_sample_gate 0.9755、label_gate_2m 0.9748；best_single 0.9613、concat MLP 3m 0.9838。
+-* UVSPEC15：chem_label_gate 0.9623±0.0059、matched 0.9637、permuted_train 0.9630、chem_sample_gate 0.9678、label_gate_2m 0.9612；best_single 0.9557、concat MLP 3m 0.9807。
+-* **HC4 未获支持**：vs matched 的 CI 均跨 0（+0.0007 / −0.0014），vs permuted_train 亦跨 0；但 vs permuted_infer 稳定为正（+0.0017 [+0.0002,+0.0029] / +0.0016 [+0.0009,+0.0027]），说明模型**使用**了语义条件，但不证明真实化学语义优于等维随机投影。
+-* **相对普通 label_gate**：Shared14 +0.0011（CI 跨 0）、UVSPEC15 −0.0035（CI 不含 0）；**相对 concat MLP 3m** 两个 Task 均更低（−0.0026 / −0.0184）。
+-* **HC6 NOT_APPLICABLE**：两个 Task 的 delta_concat 均为正（+0.0029 / +0.0037），负迁移前提不成立；仍报告 delta_chem（+0.0055 / +0.0010）与 delta_mitigation（+0.0026 / −0.0027）。
+-* 坍缩（样本–标签对）：chem_label_gate 43.23% / 70.21%，普通 label_gate 47.74% / 67.97%；语义条件未稳定降低坍缩。
+-### 修正
+-* **C3/C4 勘误**（`runs/LINE-C-C5-PRE/c3_c4_errata.md`）：新增阈值数应为 348（非 1044）；sample gate 坍缩须按三 seed 平均（Shared14 34.57%，UVSPEC15 34.35%）；label gate 统计单位为样本–标签对；sample_gate−static_weight 六组逐 seed 全为负；label_gate−concat MLP 29 个标签 ΔAP 全为负。
+-* C3/C4 `bootstrap_effects.npz` 的 per_label 仅 [1,L]（点估计而非逐次效应量），已在 `runs/LINE-C-C5-PRE/c3c4_per_label_bootstrap*` 补算 [B,L] 效应与有效标记。
+-* `c3c4_finalize.py` 增加防护：默认拒绝重建/覆盖历史 acceptance（需 `LINE_C_ALLOW_REBUILD_ACCEPTANCE=1`）。
+-### 当前进度
+-C1–C4 与 C2-R1 完成；C5-pre、C5（30 训练 + 6 干预）与联合评价完成；**C6 未启动**。
+-### 下一步计划
+-* 等待人工验收 C5；经批准后启动 C6（UV 专属辅助监督）。
+-
+-## 2026-12-09（C6-pre / C6）
+-### 完成内容
+-* **C6-pre 统计与工程补正**（`runs/LINE-C-C6-PRE/`）：Family4 点估计改为原始逐 seed 配对差（与参考逐位一致，Bootstrap 均值单列）；C5 Gate 坍缩改为逐 seed 表 + 三 seed mean±SD（修正"Seed42 当总体"）；`_mask_weights` 弃用 `clamp_min(1e-12)`，极小权重 `[1e-30,3e-30,1]`→`[0.25,0.75,0]`；新增干预阈值三口径（0.5 / 正常冻结阈值 / 重拟合 oracle-like）；条件资产严格核验（replay 1.79e-7 / 2.68e-7 / 3.58e-7，均 <1e-6）；回归 22/22 + 144/144 + 16/16 + 20/20 + 遮蔽 27/27 + 双头梯度 14/14。
+-* **C6 训练**（`runs/LINE-C-C6/`）：`aux_dualhead_concat` λ=0/0.1/0.3/1.0 × 2 Task × 3 Seed = 24 run；`aux_dualhead_chem_label` λ=0/0.3 × 2 × 3 = 12 run；共 **36 run**；12 个 (Task,Seed,trunk) 组内不同 λ 初始化哈希完全相同。
+-* **联合评价**（`runs/LINE-C-C6-ANALYSIS/`）：36 条件主/辅指标、8 组 Family5 正式对照、探索性比较（λ0 vs C2 concat MLP、λ0.3 vs C5 chem_label_gate 等）、2,000 次共用 scaffold bootstrap、Gate 诊断、敏感性分析；验收 PASS（13/13）。
+-### 主要结果（Validation-only，exploratory）
+-* Family5 8 组中仅 **UVSPEC15 concat λ0.1 − λ0** 的 CI 不含 0（+0.0010 [+0.0001,+0.0018]）；其余 7 组 CI 均跨 0。
+-* Shared14：concat λ0/0.1/0.3/1.0 = 0.9838/0.9838/0.9840/0.9841；chem λ0/0.3 = 0.9812/0.9822。
+-* UVSPEC15：concat = 0.9807/0.9817/0.9816/0.9812；chem λ0/0.3 = 0.9623/0.9606。
+-* **λ0 同构对照公平**：concat λ0 与 C2 concat MLP、chem λ0 与 C5 chem_label_gate 的预测逐元素相同（配对差 0.0000）。
+-* 辅助监督使 chem 双头样本–标签对坍缩下降（Shared14 45.71%→36.93%，UVSPEC15 66.01%→58.06%），但**不得据此宣称化学证据分工改善**。
+-* 辅助任务在 λ>0 时达 0.96–0.98，说明双头确实在学习辅助任务；主任务未因此稳定提升。
+-### 修正
+-* C5 报告勘误以新增 `c5_statistical_errata.json` 保存，不修改原报告；HC4 记为部分证据、独立贡献未获充分支持，正式判定留待 C7/C8。
+-* `c5_acceptance.py` / `c3c4_finalize.py` 等可覆盖历史验收的入口已加防护（需显式环境变量）。
+-### 当前进度
+-C1–C5 与 C2-R1 完成；C6-pre、C6（36 run）与联合评价完成；**C7 未启动**（前置依赖 `qm9s_structure_library.csv` 的来源与完整性仍待恢复）。
+-### 下一步计划
+-* 等待人工验收 C6；恢复结构库主表后，经批准启动 C7（正式遮蔽评价与模型冻结）。
++* **Line C 协议冻结（C0）**：`line-c-v1.0` 正式冻结（`runs/LINE-C-C0-PROTOCOL-FINAL/FREEZE.json`，SHA256 `120a27cc…`），192 条实验（144 训练 / 48 评价或干预）；E1–E6 六项补正；预检 36/36、负向测试 18/18。
++* **C1 Embedding 提取**：18 个冻结模型 ×（Train 103,853 + Val 12,981）× 256 维 FP32，数据区 2,153,484,288 字节；18/18 Head Replay = 0.0。
++* **C1-R1 补强**：严格资产加载器、replay 输入校验、独立哈希重算；18/18 通过，负向测试 22/22。
++* **C2-pre 架构验收**：实现融合模型与工厂；144/144 参数量与冻结矩阵一致；门控形状、λ 同构、梯度边界、UV 遮蔽全部通过。
++* **C2 基础融合**：42 训练 Run + 30 评价条件；Shared14 concat MLP 三模态 Macro-AP 0.9838±0.0039 vs best_single(IR) 0.9613±0.0063；UVSPEC15 0.9807±0.0013 vs best_single(Raman) 0.9557±0.0005。
++* **C2-R1 统计补正**：tied-score 安全 AP 与阈值算法（598/609 阈值修正，最大 Macro-F1 +0.0029）；30 个零训练条件资产核验；2,000 次共用 scaffold bootstrap；排除 nitro 与支持度加权敏感性核对。
++* **C3/C4 动态门控**：static_weight / sample_gate / generic_attention 18 Run、label_gate 6 Run；样本级动态门控未超过静态权重（−0.0098 / −0.0081），四类门控在两个 Task 上均低于 concat MLP 3m。
++* **C5-pre / C5 化学语义路由**：修复模态遮蔽信息泄漏（被遮蔽 Embedding/投影/语义先置零、门控列置零并重归一化）；构建 semantic / matched / permutation 条件缓存；chem_label_gate 族 30 训练 + 6 推断置换；HC4 记为部分证据、独立贡献未获充分支持，HC6 因 delta_concat 为正记 NOT_APPLICABLE。
++* **工程与文档**：numpy BLAS 故障改用 torch；CHANGELOG 恢复时间正序；AGENTS/TODO/README 同步。
++### 当前进度
++C1–C5 全部完成并通过独立验收；正式训练完成 96/144；C6 未启动。
++### 下一步计划
++* 人工验收 C5 后开展 C6 辅助化学监督。
++
++## 2026-12-09
++### 完成内容
++* **C6-pre 补正**：Family4 点估计改为原始逐 seed 配对差；Gate 坍缩按三 seed mean±SD 汇总；`_mask_weights` 修复 FP32 次正规数归一化；干预阈值三口径（0.5 / 冻结阈值 / 重拟合诊断）；条件资产严格核验（replay 1.79e-7 / 2.68e-7 / 3.58e-7）；回归 22/22 + 144/144 + 16/16 + 20/20 + 27/27 + 14/14。
++* **C6 辅助化学监督**：aux_dualhead_concat λ=0/0.1/0.3/1.0 与 aux_dualhead_chem_label λ=0/0.3 共 36 Run；12 个 (Task, Seed, trunk) 组内不同 λ 初始化完全相同；λ=0 与 C2 concat MLP / C5 chem_label_gate 预测逐元素一致。
++* **C6 结果（Validation-only）**：Family5 八组中仅 UVSPEC15 concat λ0.1−λ0 的 95% CI 位于 0 以上（约 +0.0010）；辅助监督使 chem 双头 Gate 坍缩下降（Shared14 45.71%→36.93%、UVSPEC15 66.01%→58.06%），但未形成稳定主任务增益，也不能证明化学证据分工改善。
++* **C6 独立验收**：36/36 ID、参数与产物哈希；252/252 指标复算；522/522 阈值；8/8 Family5 CI 复算通过。
++* **C7-PRE 前置准备**：四份主文档按职责整理（CHANGELOG 恢复自然日维护）；补齐 C6 逐标签与探索性 Bootstrap 资产；源码与 Shuffle 溯源登记；严格条件加载器接入生产路径；遮蔽数值边界与历史验收防覆盖；`qm9s_structure_library.csv` 依赖调查；C7 执行、选模与冻结方案准备。
++### 当前进度
++C1–C6 完成并通过独立验收；正式训练完成 132/144；C7-PRE 完成；C7 正式实验与 C8 未启动。
++### 下一步计划
++* 人工审核 C7-PRE，确认结构库恢复方案与选模/冻结政策后启动 C7（容量匹配与投影对照、12 训练 Run、12 推断干预、机制分析与模型冻结）。

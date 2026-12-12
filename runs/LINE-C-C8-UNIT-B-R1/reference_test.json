@@ -1,0 +1,553 @@
+{
+  "real_conditions": 180,
+  "real_draws": 20,
+  "synthetic_conditions": 180,
+  "synthetic_draws": 2000,
+  "contrast_count": 60,
+  "core_count": 42,
+  "point_metrics_max_abs_diff": 8.881784197001252e-16,
+  "sklearn_selected_max_abs_diff": 1.1102230246251565e-15,
+  "validation_macro_ap_engineering_results": {
+    "Shared14|F1|linear3-best": {
+      "point_estimate": 0.019122608348392228,
+      "bootstrap_mean": 0.021681382565780588,
+      "ci_low": 0.009864910013368,
+      "ci_high": 0.04858382199089549,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F1|mlp3-best": {
+      "point_estimate": 0.022486054782191418,
+      "bootstrap_mean": 0.025956856520256946,
+      "ci_low": 0.012694083410357495,
+      "ci_high": 0.06450109835586867,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F1|sample-best": {
+      "point_estimate": 0.009143796164298168,
+      "bootstrap_mean": 0.013464420940696826,
+      "ci_low": -6.078167343970449e-05,
+      "ci_high": 0.054443900680876574,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F1|label-best": {
+      "point_estimate": 0.018794700642260558,
+      "bootstrap_mean": 0.02043773692106365,
+      "ci_low": 0.008300881805722712,
+      "ci_high": 0.04576569028180345,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F1|chem-best": {
+      "point_estimate": 0.019847701969081255,
+      "bootstrap_mean": 0.023075092750382106,
+      "ci_low": 0.009331470752666101,
+      "ci_high": 0.06113973756019193,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F1|avg3-best": {
+      "point_estimate": 0.009059265386902863,
+      "bootstrap_mean": 0.010045164080512847,
+      "ci_low": 0.0029460891212433928,
+      "ci_high": 0.022893692991120054,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F1|sample-static": {
+      "point_estimate": -0.009790212711998572,
+      "bootstrap_mean": -0.010001333530321564,
+      "ci_low": -0.012594685732270017,
+      "ci_high": -0.0076800920353793335,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F1|label-sample": {
+      "point_estimate": 0.009650904477962388,
+      "bootstrap_mean": 0.006973315980366825,
+      "ci_low": -0.008678210399073117,
+      "ci_high": 0.011801417739111027,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F2|mlp3-mlp2": {
+      "point_estimate": 0.0031438224385383906,
+      "bootstrap_mean": 0.0024586236424738433,
+      "ci_low": 0.001021451616059871,
+      "ci_high": 0.004222239960098174,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F2|linear3-linear2": {
+      "point_estimate": 0.0036648355287340895,
+      "bootstrap_mean": 0.004497172871121815,
+      "ci_low": 0.001380791083847832,
+      "ci_high": 0.015304767281805704,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F2|avg3-avg2": {
+      "point_estimate": -0.0026180457767989904,
+      "bootstrap_mean": -0.0030395996654664936,
+      "ci_low": -0.004986925310531876,
+      "ci_high": -0.001303017448349186,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F3|chem-matched": {
+      "point_estimate": 0.0007429859787759044,
+      "bootstrap_mean": 0.0006132242710971535,
+      "ci_low": -0.0003676933362159592,
+      "ci_high": 0.0016554570936766527,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F3|chem-perm_infer": {
+      "point_estimate": 0.0016667579079775823,
+      "bootstrap_mean": 0.0013449416885800809,
+      "ci_low": 0.000286342486702638,
+      "ci_high": 0.002355821593693021,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F3|chem-perm_train": {
+      "point_estimate": 0.0015482797095056993,
+      "bootstrap_mean": 0.0015151733290764535,
+      "ci_low": -5.4388299765277076e-05,
+      "ci_high": 0.002813993797961243,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F5|aux01-aux0": {
+      "point_estimate": -5.139641283406308e-05,
+      "bootstrap_mean": 0.00025540952079742256,
+      "ci_low": -0.00041987128020625023,
+      "ci_high": 0.000866280749859194,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F5|aux03-aux0": {
+      "point_estimate": 0.0002067346688150451,
+      "bootstrap_mean": -0.0013815159111996117,
+      "ci_low": -0.015102998975282812,
+      "ci_high": 0.0012779914941389008,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F5|aux10-aux0": {
+      "point_estimate": 0.00025418965363036933,
+      "bootstrap_mean": -0.0003531112748618891,
+      "ci_low": -0.007524588526057812,
+      "ci_high": 0.0021087765875956736,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F5|auxchem03-auxchem0": {
+      "point_estimate": 0.0009570791504555828,
+      "bootstrap_mean": -0.00047445408219274124,
+      "ci_low": -0.010299742819799224,
+      "ci_high": 0.002436879955765576,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|HC3|sample-capacity": {
+      "point_estimate": -0.0115993874048127,
+      "bootstrap_mean": -0.010207662392007101,
+      "ci_low": -0.014452749550839606,
+      "ci_high": 0.000595137651930585,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|EXPLORATORY|capacity-mlp3": {
+      "point_estimate": -0.0017428712130805508,
+      "bootstrap_mean": -0.002284773187553021,
+      "ci_low": -0.010652335326922694,
+      "ci_high": 6.224514400234862e-05,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|EXPLORATORY|capacity-best": {
+      "point_estimate": 0.020743183569110868,
+      "bootstrap_mean": 0.023672083332703923,
+      "ci_low": 0.012707735216069249,
+      "ci_high": 0.053848763028945985,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|EXPLORATORY|proj-mlp3": {
+      "point_estimate": -0.0008379566905559003,
+      "bootstrap_mean": -0.0007454490859270728,
+      "ci_low": -0.0019680964717235794,
+      "ci_high": -0.000249288752832183,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|EXPLORATORY|proj-linear3": {
+      "point_estimate": 0.002525489743243292,
+      "bootstrap_mean": 0.0035300248685492808,
+      "ci_low": -0.000211033589476158,
+      "ci_high": 0.015620443278813744,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|EXPLORATORY|proj-static": {
+      "point_estimate": 0.0027140892153387774,
+      "bootstrap_mean": 0.001745652963311487,
+      "ci_low": -0.00032479361189272456,
+      "ci_high": 0.004134327394240543,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|EXPLORATORY|proj-sample": {
+      "point_estimate": 0.01250430192733735,
+      "bootstrap_mean": 0.01174698649363305,
+      "ci_low": 0.008882497510166502,
+      "ci_high": 0.014417133991041001,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|EXPLORATORY|proj-best": {
+      "point_estimate": 0.02164809809163552,
+      "bootstrap_mean": 0.025211407434329876,
+      "ci_low": 0.011965658226522178,
+      "ci_high": 0.06420426526970924,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|EXPLORATORY|attention-best": {
+      "point_estimate": 0.0150095078181256,
+      "bootstrap_mean": 0.017361691567792364,
+      "ci_low": 0.00867167540804803,
+      "ci_high": 0.039576289644312035,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|EXPLORATORY|chem_sample-best": {
+      "point_estimate": 0.01415662420952372,
+      "bootstrap_mean": 0.019359196499473846,
+      "ci_low": 0.00684708947382414,
+      "ci_high": 0.06207817103059797,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F4|delta_chem": {
+      "point_estimate": 0.006391555840109493,
+      "bootstrap_mean": 0.004754177654462778,
+      "ci_low": 0.0011894735440762952,
+      "ci_high": 0.008586502257227496,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "Shared14|F4|delta_mitigation": {
+      "point_estimate": 0.0032477334015711032,
+      "bootstrap_mean": 0.002295554011988934,
+      "ci_low": -0.0002938391335769841,
+      "ci_high": 0.004554807394697567,
+      "n_valid": 19,
+      "valid_ratio": 0.95,
+      "unstable": false
+    },
+    "UVSPEC15|F1|linear3-best": {
+      "point_estimate": 0.018127211889955325,
+      "bootstrap_mean": 0.017150519830403617,
+      "ci_low": 0.011532725867847721,
+      "ci_high": 0.0239125445018055,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F1|mlp3-best": {
+      "point_estimate": 0.024995719588401782,
+      "bootstrap_mean": 0.023557681717903334,
+      "ci_low": 0.017438698371092798,
+      "ci_high": 0.030060674269165654,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F1|sample-best": {
+      "point_estimate": 0.012625322437522716,
+      "bootstrap_mean": 0.011306960362674357,
+      "ci_low": 0.00738544824801729,
+      "ci_high": 0.015625642512909276,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F1|label-best": {
+      "point_estimate": 0.010063689577404814,
+      "bootstrap_mean": 0.009153781103484549,
+      "ci_low": 0.002916965411033902,
+      "ci_high": 0.014799800939156013,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F1|chem-best": {
+      "point_estimate": 0.006566097085409635,
+      "bootstrap_mean": 0.005716843051393776,
+      "ci_low": 0.0004515076245451425,
+      "ci_high": 0.010190222947055436,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F1|avg3-best": {
+      "point_estimate": 0.010646467964733342,
+      "bootstrap_mean": 0.010095951610345353,
+      "ci_low": 0.006734366877166355,
+      "ci_high": 0.014215802025252671,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F1|sample-static": {
+      "point_estimate": -0.00812879370983747,
+      "bootstrap_mean": -0.008191907215808931,
+      "ci_low": -0.011160035261610914,
+      "ci_high": -0.004422821520797205,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F1|label-sample": {
+      "point_estimate": -0.0025616328601179017,
+      "bootstrap_mean": -0.0021531792591898084,
+      "ci_low": -0.005345834124120028,
+      "ci_high": 0.0002072225951338296,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F2|mlp3-mlp2": {
+      "point_estimate": 0.003723968137972674,
+      "bootstrap_mean": 0.004009273887252496,
+      "ci_low": 0.002379955819486521,
+      "ci_high": 0.00637573949722279,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F2|linear3-linear2": {
+      "point_estimate": 0.004545353869907139,
+      "bootstrap_mean": 0.004622005605493607,
+      "ci_low": 0.002673270486166581,
+      "ci_high": 0.006426729793367866,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F2|avg3-avg2": {
+      "point_estimate": -0.006739262426402437,
+      "bootstrap_mean": -0.00602404432832924,
+      "ci_low": -0.009467918361214996,
+      "ci_high": -0.003826421162672901,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F3|chem-matched": {
+      "point_estimate": -0.001384958120725921,
+      "bootstrap_mean": -0.0012816916736232385,
+      "ci_low": -0.0037692755984038355,
+      "ci_high": 0.0010190509312928142,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F3|chem-perm_infer": {
+      "point_estimate": 0.0016401818768602139,
+      "bootstrap_mean": 0.0017679467876541156,
+      "ci_low": 0.0006529189812452985,
+      "ci_high": 0.002831625041886092,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F3|chem-perm_train": {
+      "point_estimate": -0.0006544549886493926,
+      "bootstrap_mean": -0.00037270289573132503,
+      "ci_low": -0.0022990151998677757,
+      "ci_high": 0.0018142449037998104,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F5|aux01-aux0": {
+      "point_estimate": 0.0009584757770358943,
+      "bootstrap_mean": 0.0008256787171515457,
+      "ci_low": 0.0003156049153890922,
+      "ci_high": 0.0016505800616807816,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F5|aux03-aux0": {
+      "point_estimate": 0.000857318448347096,
+      "bootstrap_mean": 0.0006327886305683224,
+      "ci_low": -9.3116892239888e-06,
+      "ci_high": 0.0018439883466985969,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F5|aux10-aux0": {
+      "point_estimate": 0.0005199123508396649,
+      "bootstrap_mean": 0.00036279972474930383,
+      "ci_low": -0.0006908298544630598,
+      "ci_high": 0.0018741655864192304,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F5|auxchem03-auxchem0": {
+      "point_estimate": -0.0016571145902725866,
+      "bootstrap_mean": -0.002205918209645043,
+      "ci_low": -0.005078220012505473,
+      "ci_high": 0.0012266975387211013,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|HC3|sample-capacity": {
+      "point_estimate": -0.011652552902630639,
+      "bootstrap_mean": -0.011640291379926072,
+      "ci_low": -0.015433019211914142,
+      "ci_high": -0.006938125201723068,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|EXPLORATORY|capacity-mlp3": {
+      "point_estimate": -0.0007178442482484263,
+      "bootstrap_mean": -0.0006104299753029044,
+      "ci_low": -0.0015155420007528203,
+      "ci_high": 0.00013499718135821654,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|EXPLORATORY|capacity-best": {
+      "point_estimate": 0.024277875340153354,
+      "bootstrap_mean": 0.02294725174260043,
+      "ci_low": 0.017182406631682984,
+      "ci_high": 0.02949487740229433,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|EXPLORATORY|proj-mlp3": {
+      "point_estimate": -0.002048062856989256,
+      "bootstrap_mean": -0.0018523244616852068,
+      "ci_low": -0.00262453643173804,
+      "ci_high": -0.0007960461397829314,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|EXPLORATORY|proj-linear3": {
+      "point_estimate": 0.004820444841457198,
+      "bootstrap_mean": 0.004554837425814512,
+      "ci_low": 0.0023790097096883242,
+      "ci_high": 0.0068410890169770195,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|EXPLORATORY|proj-static": {
+      "point_estimate": 0.002193540584052337,
+      "bootstrap_mean": 0.0022064896777348386,
+      "ci_low": 0.0014309104361670932,
+      "ci_high": 0.0028781666914511413,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|EXPLORATORY|proj-sample": {
+      "point_estimate": 0.010322334293889809,
+      "bootstrap_mean": 0.010398396893543773,
+      "ci_low": 0.00586501139756575,
+      "ci_high": 0.013816449115741146,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|EXPLORATORY|proj-best": {
+      "point_estimate": 0.022947656731412525,
+      "bootstrap_mean": 0.02170535725621813,
+      "ci_low": 0.016181172516770006,
+      "ci_high": 0.027974751369727248,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|EXPLORATORY|attention-best": {
+      "point_estimate": 0.015705892727013282,
+      "bootstrap_mean": 0.014835410838681565,
+      "ci_low": 0.01073062723392792,
+      "ci_high": 0.02055843108814659,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|EXPLORATORY|chem_sample-best": {
+      "point_estimate": 0.012080491073072555,
+      "bootstrap_mean": 0.011030599636882446,
+      "ci_low": 0.007604889838315402,
+      "ci_high": 0.015184212569211321,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F4|delta_chem": {
+      "point_estimate": 0.0010660301457832515,
+      "bootstrap_mean": 0.0007253503654632769,
+      "ci_low": -0.003082345646025127,
+      "ci_high": 0.002606342086386727,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    },
+    "UVSPEC15|F4|delta_mitigation": {
+      "point_estimate": -0.002657937992189422,
+      "bootstrap_mean": -0.0032839235217892184,
+      "ci_low": -0.007624153635253962,
+      "ci_high": -7.998692529330738e-05,
+      "n_valid": 20,
+      "valid_ratio": 1.0,
+      "unstable": false
+    }
+  },
+  "status": "PASS"
+}

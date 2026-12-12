@@ -1,0 +1,27 @@
+{
+  "schema": "line-c/c8/unit-c4-r3/acceptance/v1",
+  "checks": {
+    "duplicate_normalized_paths_zero": true,
+    "required_missing_zero": true,
+    "derived_configs_six": true,
+    "code_sha_matches": true,
+    "threshold_map_complete": true,
+    "fusion_models_144": true,
+    "candidate_manifest_sha_matches": true
+  },
+  "counts": {
+    "total": 562,
+    "verified": 538,
+    "trusted": 21,
+    "blocked": 3,
+    "missing": 0
+  },
+  "historical_limitations": 6,
+  "candidate_status": "CANDIDATE_PENDING_INDEPENDENT_REVIEW",
+  "blockers": [
+    "3 个含 Test 行原始光谱矩阵无可信 SHA（未读取，需人工授权）",
+    "正式 FROZEN 与人工批准未生成",
+    "正式 Test 预测未执行"
+  ],
+  "status": "PASS_WITH_BLOCKERS"
+}

@@ -1,0 +1,15 @@
+{
+  "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+  "kind": "label",
+  "shape": [
+    12981,
+    14,
+    3
+  ],
+  "dtype": "float32",
+  "row_index_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4",
+  "gate_sha256": "968465e08eb0f1cc274bce38eb926561f768e53c8e3b54f7d3ce71bd5e2e06bc",
+  "aligned_to": "validation_row_index.npy",
+  "n_rows": 12981,
+  "static_check_max_row_diff": null
+}

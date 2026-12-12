@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-UVSPEC15-S2026",
+  "task": "UVSPEC15",
+  "seed": 2026,
+  "config": "chem_label_gate_matched",
+  "device": "cuda",
+  "probs_sha256": "5dc2107ac9a7b5338cdca66749b5bb971b06aaf46f30a16fd61fc479298a4d8b",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "4109a6f91392b086ed0260ec21e0f5415e8d4369d9b216027a7eec838702f383"
+}

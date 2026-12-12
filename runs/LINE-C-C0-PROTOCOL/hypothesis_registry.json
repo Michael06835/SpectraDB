@@ -1,0 +1,134 @@
+{
+  "schema": "line-c/hypothesis-registry/v1",
+  "protocol_version": "line-c-v1.0-draft.1",
+  "status": "CANDIDATE_NOT_FROZEN",
+  "created_at": "2026-12-07",
+  "conventions": {
+    "primary_endpoint": "macro_average_precision (macro-AP), threshold-free",
+    "secondary_endpoints": ["micro_f1@0.5", "macro_f1@0.5", "macro_f1@val_f1", "macro_auroc", "per_label_ap", "per_label_f1"],
+    "aggregation": "3 seeds (42/123/2026); report per-seed and mean +/- sample SD (n=3)",
+    "uncertainty": "2000x scaffold-clustered paired bootstrap, RNG 20261207, shared draw matrix",
+    "evaluation_split_development": "validation only",
+    "evaluation_split_final": "test, once, after C7 freeze; exploratory/post-hoc",
+    "best_single": {
+      "Shared14": "IR",
+      "UVSPEC15": "Raman",
+      "selection_rule": "highest mean validation macro-AP across 3 seeds, frozen before any fusion run",
+      "evidence": {
+        "Shared14": {"IR": 0.9613, "Raman": 0.9476, "UVVIS": 0.5131},
+        "UVSPEC15": {"IR": 0.9502, "Raman": 0.9557, "UVVIS": 0.5014}
+      }
+    }
+  },
+  "hypotheses": [
+    {
+      "id": "HC1",
+      "title": "融合相对 best_single 有增益",
+      "statement": "至少一种融合配置在 Validation 上的 Macro-AP 高于冻结的 best_single，且该差异在 scaffold 重采样下方向稳定。",
+      "operationalization": "对每个融合模型计算 Δ_macroAP = model - best_single，同一样本、同一 seed 配对；再对 3 个 seed 取均值。",
+      "primary_contrasts": [
+        "concat_linear_3m vs best_single",
+        "concat_mlp_3m vs best_single",
+        "sample_gate vs best_single",
+        "label_wise_gate vs best_single",
+        "chem_gate vs best_single"
+      ],
+      "decision_rule": "若三 seed 均值 Δ>0 且 C8 bootstrap 95% CI 下界 >0，记为「有增益证据」；若均值 Δ>0 但 CI 跨 0，记为「未定」；若均值 Δ<=0，记为「未观察到增益」。三种结果都必须完整报告。",
+      "falsification": "所有预登记融合配置的三 seed 均值 Δ<=0，或 CI 上界 <0。",
+      "supports": ["C2", "C3", "C4", "C5", "C6"],
+      "notes": "无增益是合法结果；不得因此删减报告或更换主指标。"
+    },
+    {
+      "id": "HC2",
+      "title": "引入 UV-Vis 的增量价值或负迁移",
+      "statement": "在相同架构与相同训练预算下，加入 UV 分支会改变 Validation Macro-AP；方向可能是正（增量）或负（负迁移），必须由实验判定而非先验假定。",
+      "operationalization": "配对比较 3 模态 vs 2 模态（IR+Raman）：concat_linear_3m vs concat_linear_2m、concat_mlp_3m vs concat_mlp_2m、probavg_3m vs probavg_2m。",
+      "primary_contrasts": [
+        "concat_mlp_3m vs concat_mlp_2m",
+        "concat_linear_3m vs concat_linear_2m",
+        "probavg_3m vs probavg_2m"
+      ],
+      "decision_rule": "Δ 的 95% CI 全 >0 = 该配置下有增量证据；全 <0 = 该配置下有负迁移证据；跨 0 = 未定。三个配置的结论分别报告，不合并成单一结论。",
+      "falsification": "三个配置的 Δ 均跨 0。",
+      "supports": ["C2", "C7"],
+      "notes": "Line B 中 UV 的相对劣势只说明单模态较弱，不构成负迁移证据；不得把 Line B 的 post-hoc Test 结果当作 HC2 的前置结论。"
+    },
+    {
+      "id": "HC3",
+      "title": "动态门控优于固定融合与 concat",
+      "statement": "样本依赖或标签依赖的动态权重优于可学习静态权重与朴素 concat。",
+      "operationalization": "sample_gate vs static_weight；label_wise_gate vs sample_gate；sample_gate vs concat_mlp_3m（并附 capacity_matched_mlp 对照）。",
+      "primary_contrasts": [
+        "sample_gate vs static_weight",
+        "label_wise_gate vs sample_gate",
+        "sample_gate vs capacity_matched_mlp"
+      ],
+      "decision_rule": "若 Δ 的 95% CI 下界 >0 才记为「优于」；否则记为「未观察到优势」。参数量差异必须同时报告。",
+      "falsification": "所有动态门控相对静态权重与容量匹配对照均无正增益。",
+      "supports": ["C3", "C4", "C7"],
+      "notes": "Linear 基线不要求与复杂模型做 ±10% 容量匹配；容量对照由 capacity_matched_mlp 单独承担（目标 ±5%）。"
+    },
+    {
+      "id": "HC4",
+      "title": "化学语义表示的独立贡献",
+      "statement": "在相同模态输入与相同可训练参数量的条件下，以 UV 专属化学语义预测作为路由条件，优于无语义的条件与随机置换条件。",
+      "operationalization": "chem_gate vs chem_gate_matched（同维同容量、无语义）；chem_gate vs CHEMGATE_PERMUTED（同分布、无信息）；共性下界为 sample_gate。",
+      "primary_contrasts": [
+        "chem_gate vs chem_gate_matched",
+        "chem_gate vs CHEMGATE_PERMUTED"
+      ],
+      "decision_rule": "两个对照都必须被显著超过（95% CI 下界 >0），才可称「化学语义的独立贡献」；只超过其中一个记为「部分证据」。",
+      "falsification": "chem_gate 不优于 matched，或不优于 permuted。",
+      "supports": ["C5"],
+      "notes": [
+        "UVSPEC15 任务中 s 由同一 UV Encoder 确定性计算，新增的是显式语义表示与归纳偏置，不是新的独立光谱信息。",
+        "Shared14 任务中 s 来自另一个 Task 的 UV Encoder，属登记的跨 Task 辅助分支，必须记录额外 Encoder 数量与参数量。",
+        "置换只在同一 split 内进行，禁止跨 split 交换样本信息。"
+      ]
+    },
+    {
+      "id": "HC5",
+      "title": "任务依赖型权重形成可解释的证据分工",
+      "statement": "学到的模态权重与结构的化学语义之间存在与化学预期一致、且跨 seed 稳定的相关性。",
+      "operationalization": "在 Validation 上计算 gate 权重与真实标签（非预测）的相关系数（逐标签 Spearman/Pearson），并按化学语义分组汇总；同时报告模态遮蔽后的性能变化。",
+      "decision_rule": "描述性评估：报告方向、幅度、逐 seed 一致性。**不作为通过/失败门槛**；不得据此声称因果贡献。",
+      "falsification": "不适用（描述性假设）。若方向与化学预期相反，必须如实报告并讨论。",
+      "supports": ["C5", "C7"],
+      "notes": "Gate 权重不等于因果贡献，也不等于 XAI 结论；机制解释必须辅以模态遮蔽/移除等干预。"
+    },
+    {
+      "id": "HC6",
+      "title": "Chemistry-aware 方法缓解弱模态负迁移",
+      "statement": "若 HC2 观察到加入 UV 后的负迁移，则 chemistry-aware routing 的负迁移幅度小于 concat 基线。",
+      "operationalization": "条件性分析：仅在 HC2 出现负迁移证据时执行；比较 chem_gate 与 concat_mlp_3m 的 Δ_UV（3m 与 2m 的配对差）。",
+      "primary_contrasts": [
+        "negative_transfer(chem_gate) vs negative_transfer(concat_mlp_3m)"
+      ],
+      "decision_rule": "若 chem_gate 的负迁移幅度更小且 95% CI 支持，记为「有缓解证据」；否则如实报告。若 HC2 未观察到负迁移，本假设标记为 NOT_APPLICABLE。",
+      "falsification": "HC2 出现负迁移，但 chem_gate 的负迁移幅度不更小。",
+      "supports": ["C5", "C7"],
+      "notes": "条件性假设；不得为了「让假设可检验」而人为制造负迁移场景。"
+    }
+  ],
+  "status_definitions": {
+    "SUPPORTED": "预登记判定规则满足",
+    "PARTIAL": "部分对照满足、部分不满足",
+    "NOT_SUPPORTED": "预登记判定规则不满足",
+    "NOT_APPLICABLE": "条件未触发（如 HC6 依赖 HC2）",
+    "NOT_EVALUATED": "尚未执行"
+  },
+  "reporting_rules": [
+    "所有假设在 C7 结束时给出上述五种状态之一，不得留空",
+    "性能未提升不构成工程失败",
+    "不得在看到 Test 结果后修改判定规则",
+    "所有 CI 标注为探索性"
+  ],
+  "current_status": {
+    "HC1": "NOT_EVALUATED",
+    "HC2": "NOT_EVALUATED",
+    "HC3": "NOT_EVALUATED",
+    "HC4": "NOT_EVALUATED",
+    "HC5": "NOT_EVALUATED",
+    "HC6": "NOT_APPLICABLE_PENDING_HC2"
+  }
+}

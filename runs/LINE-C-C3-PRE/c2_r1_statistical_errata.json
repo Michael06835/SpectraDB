@@ -1,0 +1,665 @@
+{
+  "schema": "line-c/c2-r1/statistical-errata/v1",
+  "created_at": "2026-12-08T18:51:05.391951+08:00",
+  "reason": "C2-R1 的 per_label_ci.point 使用了 np.nanmean(col)，即 Bootstrap 均值，而非原始 Validation 上的配对效应量。",
+  "replacements": [
+    {
+      "old": "runs/LINE-C-C2-VERIFY-R1/c2_r1_bootstrap_report.json#per_label_ci[task|contrast][label].point",
+      "new": "runs/LINE-C-C3-PRE/c2_r1_statistical_errata.json#per_label_ci[task|contrast][label].point_estimate",
+      "status": "SUPERSEDED"
+    },
+    {
+      "old": "runs/LINE-C-C2-VERIFY-R1/c2_r1_bootstrap_report.json#per_label_ci[task|contrast][label] (missing bootstrap_mean)",
+      "new": "runs/LINE-C-C3-PRE/c2_r1_statistical_errata.json#per_label_ci[task|contrast][label].bootstrap_mean",
+      "status": "AUGMENTED"
+    }
+  ],
+  "per_label_ci": {
+    "Shared14|fusion_vs_best_single": {
+      "0": {
+        "point_estimate": 0.0010861414522935393,
+        "bootstrap_mean": 0.0012808104511350393,
+        "ci_low": 0.00018982037727255374,
+        "ci_high": 0.003318646689876914,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1447,
+        "old_reported_point": 0.0012808104511350393,
+        "delta_point_vs_bootstrap": -0.00019466899884150002
+      },
+      "1": {
+        "point_estimate": 0.0033838249631770547,
+        "bootstrap_mean": 0.003709203563630581,
+        "ci_low": 0.0013108099810779095,
+        "ci_high": 0.008141376078128815,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 2914,
+        "old_reported_point": 0.003709203563630581,
+        "delta_point_vs_bootstrap": -0.0003253786004535262
+      },
+      "2": {
+        "point_estimate": 0.00282314020504304,
+        "bootstrap_mean": 0.003089179052039981,
+        "ci_low": 0.0009535802528262138,
+        "ci_high": 0.007215613499283791,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1708,
+        "old_reported_point": 0.003089179052039981,
+        "delta_point_vs_bootstrap": -0.000266038846996941
+      },
+      "3": {
+        "point_estimate": 0.014701863677019866,
+        "bootstrap_mean": 0.014840797521173954,
+        "ci_low": 0.004612133838236332,
+        "ci_high": 0.029647869989275932,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1297,
+        "old_reported_point": 0.014840797521173954,
+        "delta_point_vs_bootstrap": -0.00013893384415408772
+      },
+      "4": {
+        "point_estimate": 0.024189967938255303,
+        "bootstrap_mean": 0.022901169955730438,
+        "ci_low": 0.014301735907793045,
+        "ci_high": 0.03295920044183731,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 3728,
+        "old_reported_point": 0.022901169955730438,
+        "delta_point_vs_bootstrap": 0.0012887979825248648
+      },
+      "5": {
+        "point_estimate": 0.05208416698346807,
+        "bootstrap_mean": 0.05438905954360962,
+        "ci_low": 0.017759110778570175,
+        "ci_high": 0.11441191285848618,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 230,
+        "old_reported_point": 0.05438905954360962,
+        "delta_point_vs_bootstrap": -0.002304892560141547
+      },
+      "6": {
+        "point_estimate": 0.0013376849884731978,
+        "bootstrap_mean": 0.0013995630433782935,
+        "ci_low": 8.046725997701287e-05,
+        "ci_high": 0.0032324919011443853,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 4238,
+        "old_reported_point": 0.0013995630433782935,
+        "delta_point_vs_bootstrap": -6.187805490509568e-05
+      },
+      "7": {
+        "point_estimate": 0.03586055086631886,
+        "bootstrap_mean": 0.03668394312262535,
+        "ci_low": 0.007149756420403719,
+        "ci_high": 0.09020502865314484,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 633,
+        "old_reported_point": 0.03668394312262535,
+        "delta_point_vs_bootstrap": -0.0008233922563064891
+      },
+      "8": {
+        "point_estimate": 0.0033696071126911864,
+        "bootstrap_mean": 0.0044146194122731686,
+        "ci_low": 0.0008815030450932682,
+        "ci_high": 0.011109239421784878,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 5794,
+        "old_reported_point": 0.0044146194122731686,
+        "delta_point_vs_bootstrap": -0.0010450122995819822
+      },
+      "9": {
+        "point_estimate": 5.753358570366925e-05,
+        "bootstrap_mean": 6.511167157441378e-05,
+        "ci_low": 9.961573596228845e-06,
+        "ci_high": 0.00016421407053712755,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 3949,
+        "old_reported_point": 6.511167157441378e-05,
+        "delta_point_vs_bootstrap": -7.5780858707445234e-06
+      },
+      "10": {
+        "point_estimate": 0.020978172431234676,
+        "bootstrap_mean": 0.021206192672252655,
+        "ci_low": 0.01245663221925497,
+        "ci_high": 0.03341525420546532,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1191,
+        "old_reported_point": 0.021206192672252655,
+        "delta_point_vs_bootstrap": -0.0002280202410179788
+      },
+      "11": {
+        "point_estimate": 0.02349799290270878,
+        "bootstrap_mean": 0.024240508675575256,
+        "ci_low": 0.015812136232852936,
+        "ci_high": 0.03616056218743324,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1223,
+        "old_reported_point": 0.024240508675575256,
+        "delta_point_vs_bootstrap": -0.0007425157728664748
+      },
+      "12": {
+        "point_estimate": 0.003747690694774245,
+        "bootstrap_mean": 0.004116957541555166,
+        "ci_low": 0.0012231554137542844,
+        "ci_high": 0.00970985647290945,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1697,
+        "old_reported_point": 0.004116957541555166,
+        "delta_point_vs_bootstrap": -0.00036926684678092103
+      },
+      "13": {
+        "point_estimate": 0.1276864291495172,
+        "bootstrap_mean": 0.14790953695774078,
+        "ci_low": 0.0,
+        "ci_high": 0.757777750492096,
+        "n_valid": 1963,
+        "unstable": false,
+        "support": 11,
+        "old_reported_point": 0.14790953695774078,
+        "delta_point_vs_bootstrap": -0.02022310780822359
+      }
+    },
+    "Shared14|three_vs_two": {
+      "0": {
+        "point_estimate": 2.926782519726186e-05,
+        "bootstrap_mean": 5.06578799104318e-05,
+        "ci_low": -0.0007628817111253738,
+        "ci_high": 0.0009656865731813014,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1447,
+        "old_reported_point": 5.06578799104318e-05,
+        "delta_point_vs_bootstrap": -2.1390054713169942e-05
+      },
+      "1": {
+        "point_estimate": 1.6634200623440638e-05,
+        "bootstrap_mean": 1.731580232444685e-05,
+        "ci_low": -0.00033667878597043455,
+        "ci_high": 0.0003729190502781421,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 2914,
+        "old_reported_point": 1.731580232444685e-05,
+        "delta_point_vs_bootstrap": -6.816017010062118e-07
+      },
+      "2": {
+        "point_estimate": 5.4464959167055405e-05,
+        "bootstrap_mean": 4.8665191570762545e-05,
+        "ci_low": -1.7036434201145312e-06,
+        "ci_high": 0.00013913540169596672,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1708,
+        "old_reported_point": 4.8665191570762545e-05,
+        "delta_point_vs_bootstrap": 5.79976759629286e-06
+      },
+      "3": {
+        "point_estimate": 0.0043718088077410915,
+        "bootstrap_mean": 0.004454321693629026,
+        "ci_low": 0.001032101921737194,
+        "ci_high": 0.010399915277957916,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1297,
+        "old_reported_point": 0.004454321693629026,
+        "delta_point_vs_bootstrap": -8.251288588793492e-05
+      },
+      "4": {
+        "point_estimate": 0.008596688720039972,
+        "bootstrap_mean": 0.007658771704882383,
+        "ci_low": 0.003010835498571396,
+        "ci_high": 0.012821394950151443,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 3728,
+        "old_reported_point": 0.007658771704882383,
+        "delta_point_vs_bootstrap": 0.0009379170151575886
+      },
+      "5": {
+        "point_estimate": -0.002205196578226339,
+        "bootstrap_mean": -0.002546296687796712,
+        "ci_low": -0.010676268488168716,
+        "ci_high": 0.004311637952923775,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 230,
+        "old_reported_point": -0.002546296687796712,
+        "delta_point_vs_bootstrap": 0.00034110010957037274
+      },
+      "6": {
+        "point_estimate": 0.0005167508606116847,
+        "bootstrap_mean": 0.000528263917658478,
+        "ci_low": 2.9196462492109276e-05,
+        "ci_high": 0.0013523163506761193,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 4238,
+        "old_reported_point": 0.000528263917658478,
+        "delta_point_vs_bootstrap": -1.1513057046793284e-05
+      },
+      "7": {
+        "point_estimate": 0.006534105156804933,
+        "bootstrap_mean": 0.0067399535328149796,
+        "ci_low": 0.0028423655312508345,
+        "ci_high": 0.013024060055613518,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 633,
+        "old_reported_point": 0.0067399535328149796,
+        "delta_point_vs_bootstrap": -0.00020584837601004668
+      },
+      "8": {
+        "point_estimate": 9.728864877452578e-06,
+        "bootstrap_mean": -2.5944611479644664e-05,
+        "ci_low": -0.0020376236643642187,
+        "ci_high": 0.0012804651632905006,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 5794,
+        "old_reported_point": -2.5944611479644664e-05,
+        "delta_point_vs_bootstrap": 3.567347635709724e-05
+      },
+      "9": {
+        "point_estimate": -1.984722558930526e-06,
+        "bootstrap_mean": -2.042019787040772e-06,
+        "ci_low": -2.1808680685353465e-05,
+        "ci_high": 1.44198447742383e-05,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 3949,
+        "old_reported_point": -2.042019787040772e-06,
+        "delta_point_vs_bootstrap": 5.7297228110245964e-08
+      },
+      "10": {
+        "point_estimate": 0.0002159586982489007,
+        "bootstrap_mean": 0.00018613379506859928,
+        "ci_low": -0.00039856217335909605,
+        "ci_high": 0.0007160892710089684,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1191,
+        "old_reported_point": 0.00018613379506859928,
+        "delta_point_vs_bootstrap": 2.9824903180301427e-05
+      },
+      "11": {
+        "point_estimate": 0.006110954699802644,
+        "bootstrap_mean": 0.006459272466599941,
+        "ci_low": 0.0031882349867373705,
+        "ci_high": 0.011236678808927536,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1223,
+        "old_reported_point": 0.006459272466599941,
+        "delta_point_vs_bootstrap": -0.00034831776679729743
+      },
+      "12": {
+        "point_estimate": -1.2933954192588063e-05,
+        "bootstrap_mean": -1.0399535312899388e-05,
+        "ci_low": -0.00022949661070015281,
+        "ci_high": 0.00020129047334194183,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1697,
+        "old_reported_point": -1.0399535312899388e-05,
+        "delta_point_vs_bootstrap": -2.5344188796886744e-06
+      },
+      "13": {
+        "point_estimate": 0.019777266601400483,
+        "bootstrap_mean": 0.017503250390291214,
+        "ci_low": 0.0,
+        "ci_high": 0.050941988825798035,
+        "n_valid": 1963,
+        "unstable": false,
+        "support": 11,
+        "old_reported_point": 0.017503250390291214,
+        "delta_point_vs_bootstrap": 0.002274016211109269
+      }
+    },
+    "UVSPEC15|fusion_vs_best_single": {
+      "0": {
+        "point_estimate": 0.0019232792789551922,
+        "bootstrap_mean": 0.0019787782803177834,
+        "ci_low": 0.0006102125626057386,
+        "ci_high": 0.00442421343177557,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 3147,
+        "old_reported_point": 0.0019787782803177834,
+        "delta_point_vs_bootstrap": -5.5499001362591116e-05
+      },
+      "1": {
+        "point_estimate": 0.01858701435608756,
+        "bootstrap_mean": 0.017996996641159058,
+        "ci_low": 0.007313065696507692,
+        "ci_high": 0.031053345650434494,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1137,
+        "old_reported_point": 0.017996996641159058,
+        "delta_point_vs_bootstrap": 0.0005900177149285035
+      },
+      "2": {
+        "point_estimate": 0.018544758284282703,
+        "bootstrap_mean": 0.02044113166630268,
+        "ci_low": 0.006216726265847683,
+        "ci_high": 0.046703942120075226,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 382,
+        "old_reported_point": 0.02044113166630268,
+        "delta_point_vs_bootstrap": -0.001896373382019978
+      },
+      "3": {
+        "point_estimate": 0.003770518361744283,
+        "bootstrap_mean": 0.0037579028867185116,
+        "ci_low": 0.0010954441968351603,
+        "ci_high": 0.0069508543238043785,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 2765,
+        "old_reported_point": 0.0037579028867185116,
+        "delta_point_vs_bootstrap": 1.2615475025771431e-05
+      },
+      "4": {
+        "point_estimate": 0.0020627113544181195,
+        "bootstrap_mean": 0.002033805940300226,
+        "ci_low": 0.0001750974915921688,
+        "ci_high": 0.0048858062364161015,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 2037,
+        "old_reported_point": 0.002033805940300226,
+        "delta_point_vs_bootstrap": 2.8905414117893265e-05
+      },
+      "5": {
+        "point_estimate": 0.00211412755300322,
+        "bootstrap_mean": 0.002054418670013547,
+        "ci_low": 0.0001260135613847524,
+        "ci_high": 0.0049305260181427,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 2035,
+        "old_reported_point": 0.002054418670013547,
+        "delta_point_vs_bootstrap": 5.970888298967303e-05
+      },
+      "6": {
+        "point_estimate": 0.024475109025835495,
+        "bootstrap_mean": 0.024923834949731827,
+        "ci_low": 0.00680670328438282,
+        "ci_high": 0.04844648391008377,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 636,
+        "old_reported_point": 0.024923834949731827,
+        "delta_point_vs_bootstrap": -0.0004487259238963315
+      },
+      "7": {
+        "point_estimate": 0.025025553389286137,
+        "bootstrap_mean": 0.02497357688844204,
+        "ci_low": 0.014027909375727177,
+        "ci_high": 0.03888877108693123,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1174,
+        "old_reported_point": 0.02497357688844204,
+        "delta_point_vs_bootstrap": 5.197650084409755e-05
+      },
+      "8": {
+        "point_estimate": 0.041334889976454625,
+        "bootstrap_mean": 0.035732414573431015,
+        "ci_low": 0.010636772960424423,
+        "ci_high": 0.0626830905675888,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 392,
+        "old_reported_point": 0.035732414573431015,
+        "delta_point_vs_bootstrap": 0.00560247540302361
+      },
+      "9": {
+        "point_estimate": 0.06019473833434922,
+        "bootstrap_mean": 0.05741303414106369,
+        "ci_low": 0.013889401219785213,
+        "ci_high": 0.11188849061727524,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 155,
+        "old_reported_point": 0.05741303414106369,
+        "delta_point_vs_bootstrap": 0.0027817041932855294
+      },
+      "10": {
+        "point_estimate": 0.05791715897464633,
+        "bootstrap_mean": 0.05763142555952072,
+        "ci_low": 0.031823426485061646,
+        "ci_high": 0.08750328421592712,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 214,
+        "old_reported_point": 0.05763142555952072,
+        "delta_point_vs_bootstrap": 0.0002857334151256108
+      },
+      "11": {
+        "point_estimate": 0.002684509273118252,
+        "bootstrap_mean": 0.002679044147953391,
+        "ci_low": 0.00016520671488251537,
+        "ci_high": 0.0061968108639121056,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 281,
+        "old_reported_point": 0.002679044147953391,
+        "delta_point_vs_bootstrap": 5.465125164860751e-06
+      },
+      "12": {
+        "point_estimate": 0.035711869564951315,
+        "bootstrap_mean": 0.03643447160720825,
+        "ci_low": 0.022140229120850563,
+        "ci_high": 0.055174414068460464,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1945,
+        "old_reported_point": 0.03643447160720825,
+        "delta_point_vs_bootstrap": -0.0007226020422569368
+      },
+      "13": {
+        "point_estimate": 0.01789091211900969,
+        "bootstrap_mean": 0.0176978949457407,
+        "ci_low": 0.009491764940321445,
+        "ci_high": 0.02828100137412548,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1380,
+        "old_reported_point": 0.0176978949457407,
+        "delta_point_vs_bootstrap": 0.00019301717326898962
+      },
+      "14": {
+        "point_estimate": 0.06269864397988822,
+        "bootstrap_mean": 0.06484448164701462,
+        "ci_low": 0.0347633995115757,
+        "ci_high": 0.10114475339651108,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 318,
+        "old_reported_point": 0.06484448164701462,
+        "delta_point_vs_bootstrap": -0.0021458376671263935
+      }
+    },
+    "UVSPEC15|three_vs_two": {
+      "0": {
+        "point_estimate": 0.0006227892898460855,
+        "bootstrap_mean": 0.0006414985982701182,
+        "ci_low": 0.00019228817836847156,
+        "ci_high": 0.0013545554829761386,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 3147,
+        "old_reported_point": 0.0006414985982701182,
+        "delta_point_vs_bootstrap": -1.8709308424032733e-05
+      },
+      "1": {
+        "point_estimate": 0.005877314084548391,
+        "bootstrap_mean": 0.005808419082313776,
+        "ci_low": 0.002710940083488822,
+        "ci_high": 0.009509324096143246,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1137,
+        "old_reported_point": 0.005808419082313776,
+        "delta_point_vs_bootstrap": 6.889500223461464e-05
+      },
+      "2": {
+        "point_estimate": -0.0008199770274050314,
+        "bootstrap_mean": -0.000660153164062649,
+        "ci_low": -0.005341008305549622,
+        "ci_high": 0.0025878092274069786,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 382,
+        "old_reported_point": -0.000660153164062649,
+        "delta_point_vs_bootstrap": -0.0001598238633423824
+      },
+      "3": {
+        "point_estimate": 0.0006785367303620374,
+        "bootstrap_mean": 0.0006974576972424984,
+        "ci_low": 0.00020615373796317726,
+        "ci_high": 0.0014836248010396957,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 2765,
+        "old_reported_point": 0.0006974576972424984,
+        "delta_point_vs_bootstrap": -1.8920966880460965e-05
+      },
+      "4": {
+        "point_estimate": 0.000262269662744008,
+        "bootstrap_mean": 0.00025140648358501494,
+        "ci_low": 3.099061723332852e-05,
+        "ci_high": 0.0005818542558699846,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 2037,
+        "old_reported_point": 0.00025140648358501494,
+        "delta_point_vs_bootstrap": 1.0863179158993042e-05
+      },
+      "5": {
+        "point_estimate": 0.00022527025076383525,
+        "bootstrap_mean": 0.00021266397379804403,
+        "ci_low": 2.1747828213847242e-05,
+        "ci_high": 0.0004948492860421538,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 2035,
+        "old_reported_point": 0.00021266397379804403,
+        "delta_point_vs_bootstrap": 1.2606276965791225e-05
+      },
+      "6": {
+        "point_estimate": 0.00517260691981906,
+        "bootstrap_mean": 0.005567853804677725,
+        "ci_low": 0.0015998759772628546,
+        "ci_high": 0.012279964052140713,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 636,
+        "old_reported_point": 0.005567853804677725,
+        "delta_point_vs_bootstrap": -0.0003952468848586648
+      },
+      "7": {
+        "point_estimate": 0.009499546832257733,
+        "bootstrap_mean": 0.00960178766399622,
+        "ci_low": 0.00448353448882699,
+        "ci_high": 0.016303351148962975,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1174,
+        "old_reported_point": 0.00960178766399622,
+        "delta_point_vs_bootstrap": -0.00010224083173848708
+      },
+      "8": {
+        "point_estimate": 0.005962516323331483,
+        "bootstrap_mean": 0.005272583104670048,
+        "ci_low": 2.4891458451747894e-05,
+        "ci_high": 0.0103689543902874,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 392,
+        "old_reported_point": 0.005272583104670048,
+        "delta_point_vs_bootstrap": 0.0006899332186614355
+      },
+      "9": {
+        "point_estimate": 0.0036096058128434936,
+        "bootstrap_mean": 0.002479792572557926,
+        "ci_low": -0.0060740564949810505,
+        "ci_high": 0.007589100394397974,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 155,
+        "old_reported_point": 0.002479792572557926,
+        "delta_point_vs_bootstrap": 0.0011298132402855674
+      },
+      "10": {
+        "point_estimate": 0.006295055267034296,
+        "bootstrap_mean": 0.006203046999871731,
+        "ci_low": 0.0005684794159606099,
+        "ci_high": 0.012232593260705471,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 214,
+        "old_reported_point": 0.006203046999871731,
+        "delta_point_vs_bootstrap": 9.200826716256483e-05
+      },
+      "11": {
+        "point_estimate": -0.001141262941408779,
+        "bootstrap_mean": -0.0012487926287576556,
+        "ci_low": -0.003674265230074525,
+        "ci_high": 0.0002771636354736984,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 281,
+        "old_reported_point": -0.0012487926287576556,
+        "delta_point_vs_bootstrap": 0.00010752968734887669
+      },
+      "12": {
+        "point_estimate": 0.0007202014638837037,
+        "bootstrap_mean": 0.0007289755158126354,
+        "ci_low": -0.0005457401857711375,
+        "ci_high": 0.0018144806381314993,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1945,
+        "old_reported_point": 0.0007289755158126354,
+        "delta_point_vs_bootstrap": -8.77405192893177e-06
+      },
+      "13": {
+        "point_estimate": 0.0069776738972336565,
+        "bootstrap_mean": 0.007102280389517546,
+        "ci_low": 0.003090690588578582,
+        "ci_high": 0.012375060468912125,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 1380,
+        "old_reported_point": 0.007102280389517546,
+        "delta_point_vs_bootstrap": -0.0001246064922838892
+      },
+      "14": {
+        "point_estimate": 0.011917375503739539,
+        "bootstrap_mean": 0.012372482568025589,
+        "ci_low": 0.00431362958624959,
+        "ci_high": 0.02349887788295746,
+        "n_valid": 2000,
+        "unstable": false,
+        "support": 318,
+        "old_reported_point": 0.012372482568025589,
+        "delta_point_vs_bootstrap": -0.0004551070642860502
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "line-c/c2/run-manifest/v1",
+  "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+  "created_at": "2026-12-08T01:04:23.435411+08:00",
+  "task": "UVSPEC15",
+  "modalities": "IR+Raman+UVVIS",
+  "seed": 2026,
+  "trainable_params": 401423,
+  "matrix_trainable_params": 401423,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "assets": [
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-SEED2026",
+      "row_index_train_sha256": "0a58bf3ea2228857901e35e36727837db7d789c0615949be06d4d54eff1f2f66",
+      "row_index_val_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4"
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED2026",
+      "row_index_train_sha256": "0a58bf3ea2228857901e35e36727837db7d789c0615949be06d4d54eff1f2f66",
+      "row_index_val_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4"
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED2026",
+      "row_index_train_sha256": "0a58bf3ea2228857901e35e36727837db7d789c0615949be06d4d54eff1f2f66",
+      "row_index_val_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4"
+    }
+  ],
+  "outputs": {
+    "best_model.pt": "4706e5fb20ef8da19944896ebe6aaaaa6834bbdb514a87ccc9a7427acd630a05",
+    "validation_probabilities.npy": "e9d8e0664c15cfe2b00441c66f2b2d7f3209fbb70e8a552cd8ab454916d3a8d6",
+    "validation_labels.npy": "7de303c5bdc37f5aa7747d209a144884400c5b877c52bf9ee7c8d2adca78cb35",
+    "thresholds.json": "697aef547bce76376b392b8c27060ed0c726b96564579edd94209a5e7516855f",
+    "training_log.csv": "d3e163190b3db0b95c61d9abcc1bdfdef16752f8a70f362437f50314c5fb6499"
+  },
+  "seconds": 14.2
+}

@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+  "task": "Shared14",
+  "seed": 2026,
+  "config": "chem_label_gate",
+  "device": "cuda",
+  "probs_sha256": "589ec11bce3c1223ce02eaa7719d8f825fcb2ff0bb3340391bcd393311f8b7ef",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "f9f166b9bf225a149b2c359a92fdf02bc80db167697664dff74e3756298b1169"
+}

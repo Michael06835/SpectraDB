@@ -1,0 +1,30 @@
+{
+  "schema": "line-c/c7-pre/overwrite-protection/v1",
+  "entries": {
+    "training/line_c/evaluate_fusion.py": {
+      "has_guard": true,
+      "mentions_unlink": false
+    },
+    "training/line_c/finalize_c2.py": {
+      "has_guard": true,
+      "mentions_unlink": true
+    },
+    "training/line_c/c3c4_finalize.py": {
+      "has_guard": true,
+      "mentions_unlink": true
+    },
+    "training/line_c/c5_acceptance.py": {
+      "has_guard": true,
+      "mentions_unlink": true
+    },
+    "training/line_c/c6_acceptance.py": {
+      "has_guard": true,
+      "mentions_unlink": true
+    }
+  },
+  "runtime_check": {
+    "c6_acceptance_sha_before": "22114d737dd4af893826bfab769b2f11e87fcacce75f09dab539574689915a82",
+    "c6_acceptance_sha_after": "22114d737dd4af893826bfab769b2f11e87fcacce75f09dab539574689915a82",
+    "unchanged": true
+  }
+}

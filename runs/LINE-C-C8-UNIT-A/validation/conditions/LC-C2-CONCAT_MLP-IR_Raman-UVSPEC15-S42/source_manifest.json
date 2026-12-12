@@ -1,0 +1,15 @@
+{
+  "schema": "line-c/c8/condition/v1",
+  "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S42",
+  "split": "val",
+  "task": "UVSPEC15",
+  "seed": 42,
+  "config": "concat_mlp",
+  "modalities": "IR+Raman",
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "b136b781c1728c9c936d9b12bcc4cd9bc9b1fa8be495622c20ab8399b94695f0",
+  "probs_sha256": "17d47e7b0ef0112038a769b4387776787145439d8d3ba7399c4d40806e1691d8",
+  "threshold_source": "runs/LINE-C-C2-VERIFY-R1/corrected_thresholds/LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S42.json",
+  "device": "cpu",
+  "created_at": "2026-12-10T16:02:03.826905+08:00"
+}

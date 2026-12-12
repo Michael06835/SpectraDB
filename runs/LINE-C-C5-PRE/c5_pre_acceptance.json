@@ -1,0 +1,28 @@
+{
+  "schema": "line-c/c5-pre/acceptance/v1",
+  "checked_at": "2026-12-08T21:19:33.662425+08:00",
+  "checks": {
+    "mask_regression_20": true,
+    "mask_extreme_fallback": true,
+    "semantic_replay": true,
+    "semantic_3_seeds": true,
+    "semantic_shapes": true,
+    "permutation_bijective": true,
+    "projection_sha": true,
+    "diagnostic_index_sha": true,
+    "c1r1_22": true,
+    "c2pre_pass": true,
+    "algo_16": true,
+    "stats_20": true,
+    "freeze_unchanged": true,
+    "no_test_access": true
+  },
+  "regression_returncodes": {
+    "c1r1": 0,
+    "c2pre": 0,
+    "algo": 0,
+    "stats": 0
+  },
+  "n_thresholds_c3c4": 348,
+  "status": "PASS"
+}

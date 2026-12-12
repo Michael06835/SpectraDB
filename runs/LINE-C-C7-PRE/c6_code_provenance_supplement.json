@@ -1,0 +1,12 @@
+{
+  "schema": "line-c/c7-pre/code-provenance-supplement/v1",
+  "historical_training_entrypoint_status": "unknown",
+  "note": "C6 训练前快照（runs/LINE-C-C6/code_snapshot）未包含 train_c6.py，真实历史执行字节不可恢复；当前源码另行登记，不冒充历史版本。",
+  "current_hashes": {
+    "training/line_c/train_c6.py": "7e6d059d2cd7eb6bf95b942c49401a37f5f985e684be7dc5c2cb9c429c5793bd",
+    "training/line_c/condition_loader.py": "be8ea0532f15e60483e7500b9fccb53a774de344ca490d7c8e7b82aa58633c18",
+    "training/line_c/dualhead_gradient.py": "2c382d9ef8e51937b7fc8e5811694d9230064c902c07dcbcbe75f1b73f46d19a",
+    "training/line_c/models/fusion.py": "20401c0cd8fe8631e42bccfed6e77245e594f74ee4421bded12cdefcffa0178e",
+    "training/line_c/c6_analysis.py": "4c818b1f205e6b4a70142ffdef8598cae4299e9194351f2a37788bd1b779f47b"
+  }
+}

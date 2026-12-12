@@ -1,0 +1,34 @@
+{
+  "schema": "line-c/c5/run-manifest/v1",
+  "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+  "created_at": "2026-12-08T20:09:40.587821+08:00",
+  "task": "Shared14",
+  "seed": 42,
+  "config": "chem_label_gate",
+  "semantic_kind": "semantic",
+  "init_state_sha256": "4b850f8b22a0183bd3d142593d8ca0706611757ecc98bd4e78cb9124700169e0",
+  "trainable_params": 213688,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "gate": {
+    "shape": [
+      12981,
+      14,
+      3
+    ],
+    "finite": true,
+    "row_sum_ok": false,
+    "sha256": "5dd0047acc149eb608e227940a6f32a253f4da74c7dd322f170926d84f86e6d0",
+    "row_index_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4",
+    "aligned_to": "validation_row_index.npy"
+  },
+  "outputs": {
+    "best_model.pt": "830f44545d0a7396c9195e57ffa470aaac220216d651d4ad90ec9d5a0d905fa8",
+    "validation_probabilities.npy": "554fb6cd788be849b45481538e437f39e97f841d8fbe42fb6a47d77bc0b0e69c",
+    "validation_labels.npy": "707635e9607797069596590e5d0ce06f187d074b1b0b544214032a9b1c51d0c1",
+    "thresholds.json": "5b5cd77b851604fd9952275398f72240a09ae66692942f985f85079390c34b9d",
+    "training_log.csv": "53aabd1df7883612050df98c540e160b399ca6ab64b03d88acf505b9531e1750"
+  },
+  "seconds": 89.7
+}

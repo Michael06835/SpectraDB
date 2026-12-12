@@ -1,0 +1,12 @@
+{
+  "schema": "line-c/c7/preflight-acceptance/v1",
+  "checked_at": "2026-12-09T01:39:03.183541+08:00",
+  "checks": {
+    "structure_library_restored": true,
+    "structure_identity": true,
+    "condition_reconstruction": true,
+    "freeze_unchanged": true,
+    "no_c7_pre_overwrite": true
+  },
+  "status": "PASS"
+}

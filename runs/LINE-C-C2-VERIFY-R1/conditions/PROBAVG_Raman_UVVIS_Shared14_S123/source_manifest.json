@@ -1,0 +1,12 @@
+{
+  "condition": "PROBAVG|Raman+UVVIS|Shared14|S123",
+  "task": "Shared14",
+  "seed": 123,
+  "kind": "prob_average",
+  "average": "probabilities (not logits), equal weights",
+  "sources": [
+    "c17d420218ccd7422596e10ea83830f0bdfe186a8b2b7a1295cbac54b7346b1d",
+    "12f9f860a386dc59528ef75f8f0fcf0b03511b03a07b3c229344dcc90ca68ca0"
+  ],
+  "created_at": "2026-12-08T10:43:52.992346+08:00"
+}

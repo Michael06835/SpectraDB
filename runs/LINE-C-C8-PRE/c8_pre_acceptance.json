@@ -1,0 +1,28 @@
+{
+  "schema": "line-c/c8-pre/acceptance/v1",
+  "checked_at": "2026-12-09T12:28:21.735110+08:00",
+  "checks": {
+    "c8_inventory_180": true,
+    "c8_thresholds_180": true,
+    "validation_only_12": true,
+    "test_guard_candidate_rejected": true,
+    "test_guard_approval_required": true,
+    "train_loader_still_rejects_test": true,
+    "no_test_read": true
+  },
+  "test_guard": {
+    "denied": [
+      {
+        "case": "candidate_status",
+        "reason": "freeze status 'CANDIDATE_PENDING_INDEPENDENT_REVIEW' does not unlock Test"
+      },
+      {
+        "case": "no_approval_token",
+        "reason": "human approval token missing"
+      }
+    ],
+    "train_guard": "enforced: LineCError"
+  },
+  "note": "本轮未读取任何 Test 数据；Test 访问需正式 FROZEN + 人工批准凭证",
+  "status": "PASS"
+}

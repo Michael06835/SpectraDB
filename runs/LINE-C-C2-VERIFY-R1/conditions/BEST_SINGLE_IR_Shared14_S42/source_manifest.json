@@ -1,0 +1,11 @@
+{
+  "condition": "BEST_SINGLE|IR|Shared14|S42",
+  "task": "Shared14",
+  "seed": 42,
+  "kind": "best_single",
+  "average": "probabilities (not logits), equal weights",
+  "sources": [
+    "a51ba2e1a615c7782eb43f68719eb79de282eb1913166be80587292ced00005e"
+  ],
+  "created_at": "2026-12-08T10:43:52.894707+08:00"
+}

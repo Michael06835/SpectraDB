@@ -1,0 +1,61 @@
+{
+  "schema": "line-c/c0-b/derived-configs/v1",
+  "n_derived": 6,
+  "policy": "派生配置仅用于补齐 C1 加载所需的元数据；不得作为历史原件引用，不得写入 runs/EXP-*/；历史 config.json 的冻结哈希仍未验证。",
+  "entries": [
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-FULL",
+      "derived_path": "runs/LINE-C-C0-AUDIT-R1/derived_configs/EXP-IR-003-UVSPEC15-FULL/config.json",
+      "derived_sha256": "ac171cd4ba75775a60a483169176d1fed677828e55c3ab1708aa6e74e1524270",
+      "source_checkpoint_path": "runs/EXP-IR-003-UVSPEC15-FULL/best_model.pt",
+      "source_checkpoint_sha256": "68c976d92b1b5f82c5d493b3ebab44b9e9953f1738d62f0ba760b3e6e79992fe",
+      "historical_config_sha256": null,
+      "historical_config_status": "MISSING_UNRECOVERABLE"
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-SEED123",
+      "derived_path": "runs/LINE-C-C0-AUDIT-R1/derived_configs/EXP-IR-003-UVSPEC15-SEED123/config.json",
+      "derived_sha256": "ce388b4d755c02440087d3c38f9d53374e2400681d9fd1ae1aa93a634eb55c49",
+      "source_checkpoint_path": "runs/EXP-IR-003-UVSPEC15-SEED123/best_model.pt",
+      "source_checkpoint_sha256": "7a977c63a8d52315e88c7497fd8c44b47f997985f1f2f8ab1392f38cc14eee63",
+      "historical_config_sha256": null,
+      "historical_config_status": "MISSING_UNRECOVERABLE"
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-SEED2026",
+      "derived_path": "runs/LINE-C-C0-AUDIT-R1/derived_configs/EXP-IR-003-UVSPEC15-SEED2026/config.json",
+      "derived_sha256": "c7db330c9adbb7ff82355498170f16c19bc81148abf0d4c811edd11a63206d44",
+      "source_checkpoint_path": "runs/EXP-IR-003-UVSPEC15-SEED2026/best_model.pt",
+      "source_checkpoint_sha256": "410c41d1413f2d1c8f697aa19504e765836a171aea61f258e3d4b88c282c19db",
+      "historical_config_sha256": null,
+      "historical_config_status": "MISSING_UNRECOVERABLE"
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-FULL",
+      "derived_path": "runs/LINE-C-C0-AUDIT-R1/derived_configs/EXP-RAMAN-003-UVSPEC15-FULL/config.json",
+      "derived_sha256": "5265d46c9ac087f51077eb38a568baa7e358bae32d03ac2793338989579f698e",
+      "source_checkpoint_path": "runs/EXP-RAMAN-003-UVSPEC15-FULL/best_model.pt",
+      "source_checkpoint_sha256": "20e0264f5411dbef57ba23559c0db68aadcc39d324e5b21ee84f3e7e9b88f761",
+      "historical_config_sha256": null,
+      "historical_config_status": "MISSING_UNRECOVERABLE"
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED123",
+      "derived_path": "runs/LINE-C-C0-AUDIT-R1/derived_configs/EXP-RAMAN-003-UVSPEC15-SEED123/config.json",
+      "derived_sha256": "9db076a229b2ebd32ecb8be9cbbb18b147f1524ab59428362742a1e35c63cc58",
+      "source_checkpoint_path": "runs/EXP-RAMAN-003-UVSPEC15-SEED123/best_model.pt",
+      "source_checkpoint_sha256": "0c693d360c55345f92549dac0781c496a7301f5ee6e37a55316cd6382d6233c1",
+      "historical_config_sha256": null,
+      "historical_config_status": "MISSING_UNRECOVERABLE"
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED2026",
+      "derived_path": "runs/LINE-C-C0-AUDIT-R1/derived_configs/EXP-RAMAN-003-UVSPEC15-SEED2026/config.json",
+      "derived_sha256": "1ac239caf98191793f3116d83a88c082e7eee925a25ccc14b6a4d6ad7d485456",
+      "source_checkpoint_path": "runs/EXP-RAMAN-003-UVSPEC15-SEED2026/best_model.pt",
+      "source_checkpoint_sha256": "781b47422630899f1f234695dea49af71f4c6401594380da868e7bd17d8e022a",
+      "historical_config_sha256": null,
+      "historical_config_status": "MISSING_UNRECOVERABLE"
+    }
+  ]
+}

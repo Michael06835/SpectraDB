@@ -1,0 +1,11 @@
+{
+  "condition": "BEST_SINGLE|Raman|UVSPEC15|S2026",
+  "task": "UVSPEC15",
+  "seed": 2026,
+  "kind": "best_single",
+  "average": "probabilities (not logits), equal weights",
+  "sources": [
+    "d90c0c9e18da9cc5da4b04207d475c5062c65436b1bc74ed0ba9f0925bc6570d"
+  ],
+  "created_at": "2026-12-08T10:43:52.913477+08:00"
+}

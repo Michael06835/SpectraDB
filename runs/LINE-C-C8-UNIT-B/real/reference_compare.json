@@ -1,0 +1,427 @@
+{
+  "n": 60,
+  "max_point_diff": 0.0,
+  "max_ci_low_diff": 0.0,
+  "rows": [
+    {
+      "key": "Shared14|F1|linear3-best",
+      "ref": 0.019122608348392228,
+      "got": 0.019122608348392228,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F1|mlp3-best",
+      "ref": 0.022486054782191418,
+      "got": 0.022486054782191418,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F1|sample-best",
+      "ref": 0.009143796164298168,
+      "got": 0.009143796164298168,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F1|label-best",
+      "ref": 0.018794700642260558,
+      "got": 0.018794700642260558,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F1|chem-best",
+      "ref": 0.019847701969081255,
+      "got": 0.019847701969081255,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F1|avg3-best",
+      "ref": 0.009059265386902863,
+      "got": 0.009059265386902863,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F1|sample-static",
+      "ref": -0.009790212711998572,
+      "got": -0.009790212711998572,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F1|label-sample",
+      "ref": 0.009650904477962388,
+      "got": 0.009650904477962388,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F2|mlp3-mlp2",
+      "ref": 0.0031438224385383906,
+      "got": 0.0031438224385383906,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F2|linear3-linear2",
+      "ref": 0.0036648355287340895,
+      "got": 0.0036648355287340895,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F2|avg3-avg2",
+      "ref": -0.0026180457767989904,
+      "got": -0.0026180457767989904,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F3|chem-matched",
+      "ref": 0.0007429859787759044,
+      "got": 0.0007429859787759044,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F3|chem-perm_infer",
+      "ref": 0.0016667579079775823,
+      "got": 0.0016667579079775823,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F3|chem-perm_train",
+      "ref": 0.0015482797095056993,
+      "got": 0.0015482797095056993,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F5|aux01-aux0",
+      "ref": -5.139641283406308e-05,
+      "got": -5.139641283406308e-05,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F5|aux03-aux0",
+      "ref": 0.0002067346688150451,
+      "got": 0.0002067346688150451,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F5|aux10-aux0",
+      "ref": 0.00025418965363036933,
+      "got": 0.00025418965363036933,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F5|auxchem03-auxchem0",
+      "ref": 0.0009570791504555828,
+      "got": 0.0009570791504555828,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|HC3|sample-capacity",
+      "ref": -0.0115993874048127,
+      "got": -0.0115993874048127,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|EXPLORATORY|capacity-mlp3",
+      "ref": -0.0017428712130805508,
+      "got": -0.0017428712130805508,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|EXPLORATORY|capacity-best",
+      "ref": 0.020743183569110868,
+      "got": 0.020743183569110868,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|EXPLORATORY|proj-mlp3",
+      "ref": -0.0008379566905559003,
+      "got": -0.0008379566905559003,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|EXPLORATORY|proj-linear3",
+      "ref": 0.002525489743243292,
+      "got": 0.002525489743243292,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|EXPLORATORY|proj-static",
+      "ref": 0.0027140892153387774,
+      "got": 0.0027140892153387774,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|EXPLORATORY|proj-sample",
+      "ref": 0.01250430192733735,
+      "got": 0.01250430192733735,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|EXPLORATORY|proj-best",
+      "ref": 0.02164809809163552,
+      "got": 0.02164809809163552,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|EXPLORATORY|attention-best",
+      "ref": 0.0150095078181256,
+      "got": 0.0150095078181256,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|EXPLORATORY|chem_sample-best",
+      "ref": 0.01415662420952372,
+      "got": 0.01415662420952372,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F4|delta_chem",
+      "ref": 0.006391555840109493,
+      "got": 0.006391555840109493,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "Shared14|F4|delta_mitigation",
+      "ref": 0.0032477334015711032,
+      "got": 0.0032477334015711032,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F1|linear3-best",
+      "ref": 0.018127211889955325,
+      "got": 0.018127211889955325,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F1|mlp3-best",
+      "ref": 0.024995719588401782,
+      "got": 0.024995719588401782,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F1|sample-best",
+      "ref": 0.012625322437522716,
+      "got": 0.012625322437522716,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F1|label-best",
+      "ref": 0.010063689577404814,
+      "got": 0.010063689577404814,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F1|chem-best",
+      "ref": 0.006566097085409635,
+      "got": 0.006566097085409635,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F1|avg3-best",
+      "ref": 0.010646467964733342,
+      "got": 0.010646467964733342,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F1|sample-static",
+      "ref": -0.00812879370983747,
+      "got": -0.00812879370983747,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F1|label-sample",
+      "ref": -0.0025616328601179017,
+      "got": -0.0025616328601179017,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F2|mlp3-mlp2",
+      "ref": 0.003723968137972674,
+      "got": 0.003723968137972674,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F2|linear3-linear2",
+      "ref": 0.004545353869907139,
+      "got": 0.004545353869907139,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F2|avg3-avg2",
+      "ref": -0.006739262426402437,
+      "got": -0.006739262426402437,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F3|chem-matched",
+      "ref": -0.001384958120725921,
+      "got": -0.001384958120725921,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F3|chem-perm_infer",
+      "ref": 0.0016401818768602139,
+      "got": 0.0016401818768602139,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F3|chem-perm_train",
+      "ref": -0.0006544549886493926,
+      "got": -0.0006544549886493926,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F5|aux01-aux0",
+      "ref": 0.0009584757770358943,
+      "got": 0.0009584757770358943,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F5|aux03-aux0",
+      "ref": 0.000857318448347096,
+      "got": 0.000857318448347096,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F5|aux10-aux0",
+      "ref": 0.0005199123508396649,
+      "got": 0.0005199123508396649,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F5|auxchem03-auxchem0",
+      "ref": -0.0016571145902725866,
+      "got": -0.0016571145902725866,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|HC3|sample-capacity",
+      "ref": -0.011652552902630639,
+      "got": -0.011652552902630639,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|EXPLORATORY|capacity-mlp3",
+      "ref": -0.0007178442482484263,
+      "got": -0.0007178442482484263,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|EXPLORATORY|capacity-best",
+      "ref": 0.024277875340153354,
+      "got": 0.024277875340153354,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|EXPLORATORY|proj-mlp3",
+      "ref": -0.002048062856989256,
+      "got": -0.002048062856989256,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|EXPLORATORY|proj-linear3",
+      "ref": 0.004820444841457198,
+      "got": 0.004820444841457198,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|EXPLORATORY|proj-static",
+      "ref": 0.002193540584052337,
+      "got": 0.002193540584052337,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|EXPLORATORY|proj-sample",
+      "ref": 0.010322334293889809,
+      "got": 0.010322334293889809,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|EXPLORATORY|proj-best",
+      "ref": 0.022947656731412525,
+      "got": 0.022947656731412525,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|EXPLORATORY|attention-best",
+      "ref": 0.015705892727013282,
+      "got": 0.015705892727013282,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|EXPLORATORY|chem_sample-best",
+      "ref": 0.012080491073072555,
+      "got": 0.012080491073072555,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F4|delta_chem",
+      "ref": 0.0010660301457832515,
+      "got": 0.0010660301457832515,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    },
+    {
+      "key": "UVSPEC15|F4|delta_mitigation",
+      "ref": -0.002657937992189422,
+      "got": -0.002657937992189422,
+      "diff": 0.0,
+      "ci_low_diff": 0.0
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "condition": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S42",
+  "kind": "permuted_infer",
+  "task": "UVSPEC15",
+  "seed": 42,
+  "source_checkpoint": "runs\\LINE-C-C5\\runs\\LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42\\best_model.pt",
+  "checkpoint_sha256": "9d9c82f22e293546de4e6a43a4fa38c3d424916a54d6ecd4df11c89155c8e510",
+  "semantic_permutation_sha256": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+  "note": "同一 checkpoint、同一特征/标签/顺序，仅置换 Validation 语义行"
+}

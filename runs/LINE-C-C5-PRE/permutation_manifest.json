@@ -1,0 +1,28 @@
+{
+  "schema": "line-c/c5/permutation-manifest/v1",
+  "rng": 20261207,
+  "note": "只置换 semantic 条件行；不改变光谱/标签/Embedding 顺序",
+  "seeds": {
+    "42": {
+      "perm_train_sha256": "1f24489ee6092f600d7eca3f558cc861c6a431d31424cb3da5ce7bba984df316",
+      "perm_val_sha256": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+      "n_train": 103853,
+      "n_val": 12981,
+      "bijective": true
+    },
+    "123": {
+      "perm_train_sha256": "1f24489ee6092f600d7eca3f558cc861c6a431d31424cb3da5ce7bba984df316",
+      "perm_val_sha256": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+      "n_train": 103853,
+      "n_val": 12981,
+      "bijective": true
+    },
+    "2026": {
+      "perm_train_sha256": "1f24489ee6092f600d7eca3f558cc861c6a431d31424cb3da5ce7bba984df316",
+      "perm_val_sha256": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+      "n_train": 103853,
+      "n_val": 12981,
+      "bijective": true
+    }
+  }
+}

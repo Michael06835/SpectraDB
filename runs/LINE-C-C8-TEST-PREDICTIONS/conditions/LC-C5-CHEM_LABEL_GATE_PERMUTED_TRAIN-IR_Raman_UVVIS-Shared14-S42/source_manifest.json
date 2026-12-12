@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-Shared14-S42",
+  "task": "Shared14",
+  "seed": 42,
+  "config": "chem_label_gate_permuted_train",
+  "device": "cuda",
+  "probs_sha256": "ee3d589eb84c90a0233af44faff2d1c6d1c46f9fa60139b5877644e031e9ce3a",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "1fea399dd881b734b337fe0ed691f5daefb76db362d522feb9996941e8984f6e"
+}

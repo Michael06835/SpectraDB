@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S42",
+  "task": "UVSPEC15",
+  "seed": 42,
+  "config": "generic_attention",
+  "device": "cuda",
+  "probs_sha256": "e81f0704d9a3a67e7d0dae70bc2880a4847093ba4dac0e1acb3e15e9246b6628",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "667649ef7559844710200f749b971fc33728500cb2853ea6921058abb3c988b1"
+}

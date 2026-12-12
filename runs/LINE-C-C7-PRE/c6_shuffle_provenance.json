@@ -1,0 +1,21 @@
+{
+  "schema": "line-c/c7-pre/shuffle-provenance/v1",
+  "historical_actual_record": null,
+  "status": "unknown_for_history",
+  "reconstruction": {
+    "note": "按当前源码 + 指定 seed 重建的 shuffle 顺序，标记 reconstructed，非历史执行记录",
+    "method": "np.random.default_rng(seed).shuffle(arange(103853)) 逐 epoch 调用",
+    "reconstructed_seed42_first_epoch_head": [
+      23927,
+      34883,
+      80454,
+      30878,
+      28470,
+      61130,
+      46309,
+      13256
+    ],
+    "reconstructed_seed42_first_epoch_sha256": "5f138aeebade453fc20e187ff854d6c8efab5dc78dddb621c9b1655e11084012"
+  },
+  "integrity": "不伪造历史 shuffle 哈希"
+}

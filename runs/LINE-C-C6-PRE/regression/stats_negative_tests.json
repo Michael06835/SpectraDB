@@ -1,0 +1,151 @@
+{
+  "schema": "line-c/c3-pre/stats-negative-tests/v1",
+  "n_tests": 20,
+  "n_pass": 20,
+  "results": [
+    {
+      "test": "canonical_map_size_72",
+      "pass": true,
+      "detail": {
+        "n": 72
+      }
+    },
+    {
+      "test": "canonical_display_unique",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "canonical_unknown_id_rejected",
+      "pass": true,
+      "detail": {
+        "msg": "ValueError: LC-NOT-EXIST not in matrix",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "draw_sha_mismatch_rejected",
+      "pass": true,
+      "detail": {
+        "msg": "ValueError: draw matrix sha256 mismatch: e52fe75827abab6c6fe6d2c21b92e6532678d40ffb725e759031d3cfbdca8feb",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "draw_shape",
+      "pass": true,
+      "detail": {
+        "shape": [
+          2000,
+          2852
+        ]
+      }
+    },
+    {
+      "test": "draw_scaffold_count_mismatch",
+      "pass": true,
+      "detail": {
+        "msg": "ValueError: n_scaffolds 2851 != 2852",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "missing_scaffold_rejected",
+      "pass": true,
+      "detail": {
+        "msg": "ValueError: 5 validation rows lack scaffold id",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "empty_scaffold_id_rejected",
+      "pass": true,
+      "detail": {
+        "msg": "ValueError: empty scaffold id at row 72",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "nan_scores_rejected",
+      "pass": true,
+      "detail": {
+        "msg": "ValueError: non-finite scores",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "negative_weight_rejected",
+      "pass": true,
+      "detail": {
+        "msg": "ValueError: negative weights",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "all_positive_undefined",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "zero_weight_undefined",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "macro_ap_undefined_label_returns_none",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "json_overwrite_refused",
+      "pass": true,
+      "detail": {
+        "msg": "FileExistsError: refusing to overwrite: C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\c3pre_n5_d4z06\\asset.json",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "threshold_overwrite_refused",
+      "pass": true,
+      "detail": {
+        "msg": "FileExistsError: refusing to overwrite: C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\c3pre_n5_d4z06\\asset.json",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "threshold_hash_matches",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "point_and_bootstrap_are_distinct",
+      "pass": true,
+      "detail": {
+        "summary": {
+          "point_estimate": 0.5,
+          "bootstrap_mean": 2.0,
+          "ci_low": 1.05,
+          "ci_high": 2.95,
+          "n_valid": 3,
+          "valid_ratio": 0.75,
+          "unstable": true
+        }
+      }
+    },
+    {
+      "test": "valid_ratio_correct",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "support_weighted_excludes_nothing",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "support_weighted_undefined_propagates",
+      "pass": true,
+      "detail": {}
+    }
+  ]
+}

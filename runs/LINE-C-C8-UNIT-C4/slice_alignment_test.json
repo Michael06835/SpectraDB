@@ -1,0 +1,34 @@
+{
+  "rows": [
+    4,
+    7
+  ],
+  "spectra_first_col": {
+    "ir": [
+      4.0,
+      7.0
+    ],
+    "raman": [
+      4.0,
+      7.0
+    ],
+    "uvvis": [
+      4.0,
+      7.0
+    ]
+  },
+  "labels_first_col": {
+    "Shared14": [
+      4.0,
+      7.0
+    ],
+    "UVSPEC15": [
+      4.0,
+      7.0
+    ]
+  },
+  "spectra_aligned": true,
+  "labels_aligned": true,
+  "row_index_aligned": true,
+  "pass": true
+}

@@ -1,0 +1,607 @@
+{
+  "schema": "line-c/c0-b-r2/dependency-registry/v1",
+  "protocol_version": "line-c-v1.0-draft.2",
+  "created_at": "2026-12-08T00:00:12.123828+08:00",
+  "repo_head": "7697f5d3d7007cf17e9217ac68cbcc5e1f36df69",
+  "categories": {
+    "protocol_artifacts": [
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/line_c_protocol_v1.0_DRAFT.md",
+        "sha256": "e3835c06882ab8f2b2b35ad0f58fc90918a36310d44037b62e519d30320c5a0d",
+        "bytes": 17200
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/experiment_matrix.csv",
+        "sha256": "c6388b9ee46b5cfaa7eb79104be3e448e521c3f3c3a16a516fa072bd29b05b96",
+        "bytes": 77176
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/hypothesis_registry.json",
+        "sha256": "b50e2ffa494a813492a45a7cfa0d682ad532c86659c8135b22320d213cd28939",
+        "bytes": 9491
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/statistical_analysis_plan.md",
+        "sha256": "c5d18ad3d7f18983255da9fb25a287d53b7ca0245f0b3e75a0c3204ba207fc06",
+        "bytes": 8816
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/c1_acceptance_checklist.md",
+        "sha256": "ad7ebf05d78e771f2ca7dfeaf8ab421cfc55549c20b786c241465ed0bf246bf6",
+        "bytes": 7041
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/asset_resolution_report.md",
+        "sha256": "789dad25cf300014f11d0d5a0965b4e9653fa3e391b353c542a03556cd4d2c78",
+        "bytes": 4718
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/c0_a_correction_report.md",
+        "sha256": "fd5fd7f27cb16be1758258432c1b4397310c757b28e193f9fa917afa689b44a9",
+        "bytes": 3521
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/architecture_specification.md",
+        "sha256": "7b5a94aa5be921ffe6c5f300441c96133f5c2feff1234ad837c8cbc3e77b30f7",
+        "bytes": 13823
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/test_boundary_statement_v2.json",
+        "sha256": "f83f3ff83ccbd113f0dda02352d5b6fd5c9cf1a519833e3812ae473ca16942c0",
+        "bytes": 3183
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/draft1_to_draft2_diff.md",
+        "sha256": "780546e0354f45151ae54171c2102842fe2f83de2584d3487f85ffe3f8e071ec",
+        "bytes": 5996
+      }
+    ],
+    "tools": [
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/tools/build_experiment_matrix.py",
+        "sha256": "de7639d9ffbffdd6f78b8b04c919bf4c363305ae1ad63ffcac0bf4b447d029f5",
+        "bytes": 19447
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/tools/protocol_preflight.py",
+        "sha256": "2c0f892a3c51a70c1c7237d62d799167dcbb3b5c973cdd24d6fb03f7b53760fd",
+        "bytes": 34249
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL-R2/tools/negative_tests.py",
+        "sha256": "69d3c2fd46efd4051ba51b0e616919e806f719d6f3068f77c72abaf23a900a25",
+        "bytes": 7523
+      }
+    ],
+    "c0a_audit": [
+      {
+        "path": "runs/LINE-C-C0-AUDIT-R1/asset_audit_r1.json",
+        "exists": true,
+        "sha256": "452554e9b68969a009806805226783235a2dcf33c3dcee6bdefed1102a04558f",
+        "bytes": 34789
+      },
+      {
+        "path": "runs/LINE-C-C0-AUDIT-R1/checkpoint_registry_r1.csv",
+        "exists": true,
+        "sha256": "d7dff4a0e714291190dfb3952e8ea6f1e2a9fae0d1c04453376c344f440de9f8",
+        "bytes": 6069
+      },
+      {
+        "path": "runs/LINE-C-C0-AUDIT-R1/data_alignment_audit_r1.json",
+        "exists": true,
+        "sha256": "db051ecd7d397a1f1e19b0d75fd510326b1b2588410f37c7d82adc2ec29dcffb",
+        "bytes": 49751
+      },
+      {
+        "path": "runs/LINE-C-C0-AUDIT-R1/self_test_report.json",
+        "exists": true,
+        "sha256": "098c362dfeecd54cb879878f4ec1d6102b7a3bc13126f05806f064e2f2b442e5",
+        "bytes": 2611
+      },
+      {
+        "path": "runs/LINE-C-C0-AUDIT-R1/test_boundary_statement.json",
+        "exists": true,
+        "sha256": "cf0ccd6994735e7c61f3f58db7b1bd87a1b2b6644e4e7cbee7eae86a199ede4a",
+        "bytes": 36545
+      },
+      {
+        "path": "runs/LINE-C-C0-AUDIT-R1/archive_extraction.json",
+        "exists": true,
+        "sha256": "166e6f2ad488bccc61a6ff0142dc74ce4235347d5ee69a4476e4250277e14089",
+        "bytes": 4345
+      },
+      {
+        "path": "runs/LINE-C-C0-AUDIT-R1/archive_text_hash_convention.json",
+        "exists": true,
+        "sha256": "ce4ee25a95c9ca35dd05dd5b1d8336b8b5208ae34c1f6ff8766afb7bbc9ef70e",
+        "bytes": 26547
+      },
+      {
+        "path": "runs/LINE-C-C0-AUDIT-R1/derived_configs_manifest.json",
+        "exists": true,
+        "sha256": "7501300a332bf46ebb02c29a31a0e6693e39836769d5260159e4aa0778bc09bf",
+        "bytes": 3619
+      },
+      {
+        "path": "runs/LINE-C-C0-AUDIT-R1/tools/audit_line_c_c0_r1.py",
+        "exists": true,
+        "sha256": "d3ba59ee8fc799cdcabbf6eddbe9efea1072944183ab664f6b6b332955de8f44",
+        "bytes": 61448
+      },
+      {
+        "path": "runs/LINE-C-C0-AUDIT-R1/tools/check_archive_text_hash_convention.py",
+        "exists": true,
+        "sha256": "a5153f71f30019bb36ca92b5ee32ae999ca9819d73c8cbcfebf5ce4a1f94c327",
+        "bytes": 3874
+      }
+    ],
+    "line_b_freeze": {
+      "commit": "ab1e85dd0274e803bae074fc19acce47f6feb142",
+      "freeze_path": "runs/LINE-B-MANIFESTS/FREEZE.json",
+      "freeze_sha256": "65a84959356a9a1f7a6e1d6434449f607c75a4c224a17450f3345ba25bb92a0c",
+      "protocol_sha256": "713fa92f5fd1f2134c1512bd2e49f689433a2158d120e41c9460ff5c287dd46a",
+      "protocol_hash_eol": "crlf"
+    },
+    "checkpoints": [
+      {
+        "experiment_id": "EXP-IR-001-FULL",
+        "task": "Shared14",
+        "modality": "IR",
+        "seed": 42,
+        "n_labels": 14,
+        "checkpoint_path": "runs/EXP-IR-001-FULL/best_model.pt",
+        "checkpoint_sha256": "d60cc7b159891728d46597d15826f29028d00a84801475ab07120f3255613239",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-IR-001-SEED123",
+        "task": "Shared14",
+        "modality": "IR",
+        "seed": 123,
+        "n_labels": 14,
+        "checkpoint_path": "runs/EXP-IR-001-SEED123/best_model.pt",
+        "checkpoint_sha256": "d3856f25c0d1cbb9ddbd3e2b031e5bcdc1c43825b1e60fa26ae9bb4e048e82a2",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-IR-001-SEED2026",
+        "task": "Shared14",
+        "modality": "IR",
+        "seed": 2026,
+        "n_labels": 14,
+        "checkpoint_path": "runs/EXP-IR-001-SEED2026/best_model.pt",
+        "checkpoint_sha256": "d7945c78d432fa907bbc0c8b39e3f4e7ae78088a1185931e625a8eb06cc4a274",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-RAMAN-001-FULL",
+        "task": "Shared14",
+        "modality": "Raman",
+        "seed": 42,
+        "n_labels": 14,
+        "checkpoint_path": "runs/EXP-RAMAN-001-FULL/best_model.pt",
+        "checkpoint_sha256": "573ae7e2a3351252c5f1ad7e0ec060c77435468d3c7bddb37a641e1206cdfcd3",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-RAMAN-001-SEED123",
+        "task": "Shared14",
+        "modality": "Raman",
+        "seed": 123,
+        "n_labels": 14,
+        "checkpoint_path": "runs/EXP-RAMAN-001-SEED123/best_model.pt",
+        "checkpoint_sha256": "84334c5e013490de75bc23f0f844880062150759947835cb29e18e80c9158298",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-RAMAN-001-SEED2026",
+        "task": "Shared14",
+        "modality": "Raman",
+        "seed": 2026,
+        "n_labels": 14,
+        "checkpoint_path": "runs/EXP-RAMAN-001-SEED2026/best_model.pt",
+        "checkpoint_sha256": "eac01833a7f618e18021856e94eeec21ef09802af428deae5a6c33e8f9e590ef",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-UVVIS-001-FULL",
+        "task": "Shared14",
+        "modality": "UVVIS",
+        "seed": 42,
+        "n_labels": 14,
+        "checkpoint_path": "runs/EXP-UVVIS-001-FULL/best_model.pt",
+        "checkpoint_sha256": "e8056dc4bbc5c4321514dcdd95d84b492a7d2c65a5772c2a953a79627cad2387",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-UVVIS-001-SEED123",
+        "task": "Shared14",
+        "modality": "UVVIS",
+        "seed": 123,
+        "n_labels": 14,
+        "checkpoint_path": "runs/EXP-UVVIS-001-SEED123/best_model.pt",
+        "checkpoint_sha256": "3c4af7df5b2440ba179b57e419dc8f3f10c26be78f4f542a337ab5ba58ac4acf",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-UVVIS-001-SEED2026",
+        "task": "Shared14",
+        "modality": "UVVIS",
+        "seed": 2026,
+        "n_labels": 14,
+        "checkpoint_path": "runs/EXP-UVVIS-001-SEED2026/best_model.pt",
+        "checkpoint_sha256": "9e2b0dd81cb5319e5c4f1aa6f2bb550bf23f6b6a3045e478ac1aa2f97f88e01d",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-IR-003-UVSPEC15-FULL",
+        "task": "UVSPEC15",
+        "modality": "IR",
+        "seed": 42,
+        "n_labels": 15,
+        "checkpoint_path": "runs/EXP-IR-003-UVSPEC15-FULL/best_model.pt",
+        "checkpoint_sha256": "68c976d92b1b5f82c5d493b3ebab44b9e9953f1738d62f0ba760b3e6e79992fe",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-IR-003-UVSPEC15-SEED123",
+        "task": "UVSPEC15",
+        "modality": "IR",
+        "seed": 123,
+        "n_labels": 15,
+        "checkpoint_path": "runs/EXP-IR-003-UVSPEC15-SEED123/best_model.pt",
+        "checkpoint_sha256": "7a977c63a8d52315e88c7497fd8c44b47f997985f1f2f8ab1392f38cc14eee63",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-IR-003-UVSPEC15-SEED2026",
+        "task": "UVSPEC15",
+        "modality": "IR",
+        "seed": 2026,
+        "n_labels": 15,
+        "checkpoint_path": "runs/EXP-IR-003-UVSPEC15-SEED2026/best_model.pt",
+        "checkpoint_sha256": "410c41d1413f2d1c8f697aa19504e765836a171aea61f258e3d4b88c282c19db",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-RAMAN-003-UVSPEC15-FULL",
+        "task": "UVSPEC15",
+        "modality": "Raman",
+        "seed": 42,
+        "n_labels": 15,
+        "checkpoint_path": "runs/EXP-RAMAN-003-UVSPEC15-FULL/best_model.pt",
+        "checkpoint_sha256": "20e0264f5411dbef57ba23559c0db68aadcc39d324e5b21ee84f3e7e9b88f761",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED123",
+        "task": "UVSPEC15",
+        "modality": "Raman",
+        "seed": 123,
+        "n_labels": 15,
+        "checkpoint_path": "runs/EXP-RAMAN-003-UVSPEC15-SEED123/best_model.pt",
+        "checkpoint_sha256": "0c693d360c55345f92549dac0781c496a7301f5ee6e37a55316cd6382d6233c1",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED2026",
+        "task": "UVSPEC15",
+        "modality": "Raman",
+        "seed": 2026,
+        "n_labels": 15,
+        "checkpoint_path": "runs/EXP-RAMAN-003-UVSPEC15-SEED2026/best_model.pt",
+        "checkpoint_sha256": "781b47422630899f1f234695dea49af71f4c6401594380da868e7bd17d8e022a",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-UVVIS-003-UVSPEC15-FULL",
+        "task": "UVSPEC15",
+        "modality": "UVVIS",
+        "seed": 42,
+        "n_labels": 15,
+        "checkpoint_path": "runs/EXP-UVVIS-003-UVSPEC15-FULL/best_model.pt",
+        "checkpoint_sha256": "11f2a467e863ac4f943f0ce2509342ae058b297da742daaf19a3a6cf41280ace",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED123",
+        "task": "UVSPEC15",
+        "modality": "UVVIS",
+        "seed": 123,
+        "n_labels": 15,
+        "checkpoint_path": "runs/EXP-UVVIS-003-UVSPEC15-SEED123/best_model.pt",
+        "checkpoint_sha256": "ded92d1d29ac26db56b3967f322fdbcca1143a527deb26abbafc0e9c3a54bdc8",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      },
+      {
+        "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED2026",
+        "task": "UVSPEC15",
+        "modality": "UVVIS",
+        "seed": 2026,
+        "n_labels": 15,
+        "checkpoint_path": "runs/EXP-UVVIS-003-UVSPEC15-SEED2026/best_model.pt",
+        "checkpoint_sha256": "01792132650aa54a307ede0c0e26e0734baa4aa7f5148ef2db02fc033a126909",
+        "stage1_exists": "True",
+        "stage2_hash_match": "True",
+        "stage3_static_compatible": "True",
+        "stage4_to_6": "DEFERRED_TO_C1"
+      }
+    ],
+    "manifests": [
+      {
+        "path": "processed/qm9s/prepared/qm9s_manifest_with_modality_validity.csv",
+        "exists": true,
+        "sha256": "40d5f0293c3b3259017783cf618867e8d909a0e77f7ef58dade822020e944cf2",
+        "bytes": 16683915
+      }
+    ],
+    "derived_configs": [
+      {
+        "experiment_id": "EXP-IR-003-UVSPEC15-FULL",
+        "derived_path": "runs/LINE-C-C0-AUDIT-R1/derived_configs/EXP-IR-003-UVSPEC15-FULL/config.json",
+        "derived_sha256": "ac171cd4ba75775a60a483169176d1fed677828e55c3ab1708aa6e74e1524270",
+        "source_checkpoint_path": "runs/EXP-IR-003-UVSPEC15-FULL/best_model.pt",
+        "source_checkpoint_sha256": "68c976d92b1b5f82c5d493b3ebab44b9e9953f1738d62f0ba760b3e6e79992fe",
+        "historical_config_sha256": null,
+        "historical_config_status": "MISSING_UNRECOVERABLE",
+        "DERIVED": true,
+        "NOT_HISTORICAL": true
+      },
+      {
+        "experiment_id": "EXP-IR-003-UVSPEC15-SEED123",
+        "derived_path": "runs/LINE-C-C0-AUDIT-R1/derived_configs/EXP-IR-003-UVSPEC15-SEED123/config.json",
+        "derived_sha256": "ce388b4d755c02440087d3c38f9d53374e2400681d9fd1ae1aa93a634eb55c49",
+        "source_checkpoint_path": "runs/EXP-IR-003-UVSPEC15-SEED123/best_model.pt",
+        "source_checkpoint_sha256": "7a977c63a8d52315e88c7497fd8c44b47f997985f1f2f8ab1392f38cc14eee63",
+        "historical_config_sha256": null,
+        "historical_config_status": "MISSING_UNRECOVERABLE",
+        "DERIVED": true,
+        "NOT_HISTORICAL": true
+      },
+      {
+        "experiment_id": "EXP-IR-003-UVSPEC15-SEED2026",
+        "derived_path": "runs/LINE-C-C0-AUDIT-R1/derived_configs/EXP-IR-003-UVSPEC15-SEED2026/config.json",
+        "derived_sha256": "c7db330c9adbb7ff82355498170f16c19bc81148abf0d4c811edd11a63206d44",
+        "source_checkpoint_path": "runs/EXP-IR-003-UVSPEC15-SEED2026/best_model.pt",
+        "source_checkpoint_sha256": "410c41d1413f2d1c8f697aa19504e765836a171aea61f258e3d4b88c282c19db",
+        "historical_config_sha256": null,
+        "historical_config_status": "MISSING_UNRECOVERABLE",
+        "DERIVED": true,
+        "NOT_HISTORICAL": true
+      },
+      {
+        "experiment_id": "EXP-RAMAN-003-UVSPEC15-FULL",
+        "derived_path": "runs/LINE-C-C0-AUDIT-R1/derived_configs/EXP-RAMAN-003-UVSPEC15-FULL/config.json",
+        "derived_sha256": "5265d46c9ac087f51077eb38a568baa7e358bae32d03ac2793338989579f698e",
+        "source_checkpoint_path": "runs/EXP-RAMAN-003-UVSPEC15-FULL/best_model.pt",
+        "source_checkpoint_sha256": "20e0264f5411dbef57ba23559c0db68aadcc39d324e5b21ee84f3e7e9b88f761",
+        "historical_config_sha256": null,
+        "historical_config_status": "MISSING_UNRECOVERABLE",
+        "DERIVED": true,
+        "NOT_HISTORICAL": true
+      },
+      {
+        "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED123",
+        "derived_path": "runs/LINE-C-C0-AUDIT-R1/derived_configs/EXP-RAMAN-003-UVSPEC15-SEED123/config.json",
+        "derived_sha256": "9db076a229b2ebd32ecb8be9cbbb18b147f1524ab59428362742a1e35c63cc58",
+        "source_checkpoint_path": "runs/EXP-RAMAN-003-UVSPEC15-SEED123/best_model.pt",
+        "source_checkpoint_sha256": "0c693d360c55345f92549dac0781c496a7301f5ee6e37a55316cd6382d6233c1",
+        "historical_config_sha256": null,
+        "historical_config_status": "MISSING_UNRECOVERABLE",
+        "DERIVED": true,
+        "NOT_HISTORICAL": true
+      },
+      {
+        "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED2026",
+        "derived_path": "runs/LINE-C-C0-AUDIT-R1/derived_configs/EXP-RAMAN-003-UVSPEC15-SEED2026/config.json",
+        "derived_sha256": "1ac239caf98191793f3116d83a88c082e7eee925a25ccc14b6a4d6ad7d485456",
+        "source_checkpoint_path": "runs/EXP-RAMAN-003-UVSPEC15-SEED2026/best_model.pt",
+        "source_checkpoint_sha256": "781b47422630899f1f234695dea49af71f4c6401594380da868e7bd17d8e022a",
+        "historical_config_sha256": null,
+        "historical_config_status": "MISSING_UNRECOVERABLE",
+        "DERIVED": true,
+        "NOT_HISTORICAL": true
+      }
+    ],
+    "labels": [
+      {
+        "path": "processed/qm9s/prepared/functional_group_labels.npy",
+        "exists": true,
+        "sha256": "a44323a3e8f4f3ef5bf75cf555f1b3996004844fc5ba22a8078e0fd1f73419a4",
+        "bytes": 1817566
+      },
+      {
+        "path": "processed/qm9s/prepared/functional_group_label_names.json",
+        "exists": true,
+        "sha256": "31377e3d6a68d626e9e6939bc5b11d6934dfd9ebe79c75ff0bcc33fab89ad942",
+        "bytes": 188
+      },
+      {
+        "path": "processed/qm9s/prepared/uvspec15_labels.npy",
+        "exists": true,
+        "sha256": "f08170df62972828076b4cfdb1136b2890b86a4eec36f280466180f5c64f1705",
+        "bytes": 7789148
+      },
+      {
+        "path": "processed/qm9s/prepared/uvspec15_label_names.json",
+        "exists": true,
+        "sha256": "c759f3d8e21ad841daf0e9ccb63e743acb36f39226b6b7f738a8d0e723cd9afc",
+        "bytes": 478
+      },
+      {
+        "path": "processed/qm9s/prepared/uvspec15_label_manifest.json",
+        "exists": true,
+        "sha256": "747bc02492096541a7dfb07fd924d62debcb87d3a409d4527648ab1419d2648c",
+        "bytes": 1425
+      }
+    ],
+    "spectra_split_mask": [
+      {
+        "path": "processed/qm9s/prepared/ir_float32.npy",
+        "exists": true,
+        "sha256": "af32cb729bc999f163cf908d9e7c0928c4a4754fd819ee93ed14637c488f7a53",
+        "bytes": 1817957396
+      },
+      {
+        "path": "processed/qm9s/prepared/raman_float32.npy",
+        "exists": true,
+        "sha256": "ac62a7ed423101497ea8d770c4c3916fd2b7e6b3affe15b8d505fa1804e3e5a8",
+        "bytes": 1817957396
+      },
+      {
+        "path": "processed/qm9s/prepared/uvvis_float32.npy",
+        "exists": true,
+        "sha256": "12cc4041a5cf10b9a8650088960210be5807865172e13578c93fb92232f9772a",
+        "bytes": 364006996
+      },
+      {
+        "path": "processed/qm9s/prepared/multimodal_complete_scaffold_split.npz",
+        "exists": true,
+        "sha256": "4d37d902a5dc8ab904bf21aa1947f11931772ebea63128becb72a81f3bddc7bb",
+        "bytes": 199041
+      },
+      {
+        "path": "processed/qm9s/prepared/modality_valid_masks.npz",
+        "exists": true,
+        "sha256": "967dae03d8816083a6f83960ee7ca6a86f87b0aa70f636eaa317c781c610b10b",
+        "bytes": 1460
+      }
+    ],
+    "eol_hash_rules": {
+      "binary_assets": "byte-level SHA256 only; CRLF normalization forbidden",
+      "model_text_sidecars": {
+        "paths": "prediction_manifest / optimal_thresholds / calibration_manifest",
+        "count": 54,
+        "hash_basis": "lf_git_blob",
+        "verification": "git show bytes; raw SHA256 must equal FREEZE"
+      },
+      "line_b_protocol": {
+        "path": "docs/experiments/line_b_protocol_draft.md",
+        "hash_basis": "crlf_working_tree",
+        "verification": "lf->crlf normalized SHA256 equals FREEZE protocol_sha256"
+      },
+      "evidence": "runs/LINE-C-C0-AUDIT-R1/archive_text_hash_convention.json"
+    },
+    "draft1_immutable": [
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL/_matrix_summary.json",
+        "sha256": "3a94d1fcb97e798f6044cbd928e610b50bd7cfd16a7f912b50aa95533df96321",
+        "bytes": 389
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL/asset_resolution_report.md",
+        "sha256": "c82cddda3fd454257abccd633124fbb7b5bbd3265d9b2e8b9609bcff5394c517",
+        "bytes": 8133
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL/c0_a_correction_report.md",
+        "sha256": "d14549d9c02c43002979e8412c23465bdb983d5d05cf2fcf36adb9d3e33a6a5d",
+        "bytes": 8103
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL/c1_acceptance_checklist.md",
+        "sha256": "258ded8b9afe624715fabf79b5e93e3bc7543adc804b34a8d3ce3f7325ef9791",
+        "bytes": 6903
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL/experiment_matrix.csv",
+        "sha256": "cba0c8ce456ab486289b3412155eb9a80f6a6cc7915ae852f5d57a96cbfd8216",
+        "bytes": 46228
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL/FREEZE_CANDIDATE.json",
+        "sha256": "67a3347998561587be0200cd69cb400557b4610859abae13976a12022abc68d0",
+        "bytes": 3686
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL/hypothesis_registry.json",
+        "sha256": "ca69f926e6bcc3c232f1ab4e8d37459c5851c994f079f7bdf734e4ce4d035ef2",
+        "bytes": 8196
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL/line_c_protocol_v1.0_DRAFT.md",
+        "sha256": "fd9e7acf86b93f4bfdde1448eb0d793435893097d6669d0f358c381c75de777a",
+        "bytes": 21937
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL/protocol_preflight.json",
+        "sha256": "2f21e54778e2c75cfae9d3cf84e6e1ad775d86b065b66028e8a25caa361cb63d",
+        "bytes": 7107
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL/statistical_analysis_plan.md",
+        "sha256": "d0bec5c31972df1c4cdf74a3e5832ac4f751fe680ea385afc81c7f7c1bb94221",
+        "bytes": 8346
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL/tools/build_experiment_matrix.py",
+        "sha256": "fdd3fd0c4cb5b4f50b5bcc672a2e32ab746083ba0511459f2617dea794060833",
+        "bytes": 13135
+      },
+      {
+        "path": "runs/LINE-C-C0-PROTOCOL/tools/protocol_preflight.py",
+        "sha256": "361926591cd446ec9f1e78396499f11a607f53b4ce5d281309b8799a6489f47d",
+        "bytes": 15895
+      }
+    ]
+  },
+  "counts": {
+    "n_protocol_artifacts": 10,
+    "n_tools": 3,
+    "n_c0a_files": 10,
+    "n_checkpoints": 18,
+    "n_derived_configs": 6,
+    "n_draft1_files": 12
+  }
+}

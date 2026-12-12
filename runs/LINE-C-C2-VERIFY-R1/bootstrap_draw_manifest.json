@@ -1,0 +1,15 @@
+{
+  "schema": "line-c/c2-r1/draw-manifest/v1",
+  "B": 2000,
+  "rng_seed": 20261207,
+  "n_scaffolds": 2852,
+  "n_val_rows": 12981,
+  "matrix_shape": [
+    2000,
+    2852
+  ],
+  "matrix_sha256": "e52fe75827abab6c6fe6d2c21b92e6532678d40ffb725e759031d3cfbdca8feb",
+  "shared_across": "all tasks, seeds, conditions and contrasts",
+  "scaffold_source": "processed/qm9s/prepared/qm9s_manifest_with_modality_validity.csv",
+  "missing_scaffold_rows": 0
+}

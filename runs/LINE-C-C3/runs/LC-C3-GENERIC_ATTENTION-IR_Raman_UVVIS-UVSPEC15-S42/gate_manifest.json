@@ -1,0 +1,15 @@
+{
+  "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S42",
+  "kind": "attention",
+  "shape": [
+    12981,
+    3,
+    3
+  ],
+  "dtype": "float32",
+  "row_index_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4",
+  "gate_sha256": "c70479c0fc85c726b7e1cca6f9ed8d06ce12e23691ddfb945e875791fb65380d",
+  "aligned_to": "validation_row_index.npy",
+  "n_rows": 12981,
+  "static_check_max_row_diff": null
+}

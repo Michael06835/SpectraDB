@@ -1,0 +1,37 @@
+{
+  "schema": "line-c/c8-pre-r1/guard-test/v1",
+  "n": 6,
+  "n_pass": 6,
+  "results": [
+    {
+      "case": "candidate_rejected",
+      "pass": true,
+      "msg": "TestAccessDenied: freeze status 'CANDIDATE_PENDING_INDEPENDENT_REVIEW' does not unlock Test"
+    },
+    {
+      "case": "fake_freeze_rejected",
+      "pass": true,
+      "msg": "TestAccessDenied: freeze missing keys: ['c8_evaluation_inventory', 'code', 'data_dependencies', 'models', 'protocol', "
+    },
+    {
+      "case": "blank_approval_rejected",
+      "pass": true,
+      "msg": "TestAccessDenied: approval token malformed"
+    },
+    {
+      "case": "complete_synthetic_freeze_accepted",
+      "pass": true
+    },
+    {
+      "case": "wrong_binding_rejected",
+      "pass": true,
+      "msg": "TestAccessDenied: approval not bound to this freeze"
+    },
+    {
+      "case": "output_conflict_rejected",
+      "pass": true,
+      "msg": "FileExistsError: refusing to overwrite: runs\\LINE-C-C8-PRE-R1\\conflict.txt"
+    }
+  ],
+  "note": "仅合成授权对象；未读取 Test"
+}

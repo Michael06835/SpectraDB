@@ -1,0 +1,8 @@
+condition,config,trainable_params_shared14,capacity_ratio_vs_sample_gate
+concat_proj,concat_proj,104078,0.6931
+capacity_mlp,capacity_matched_mlp,150350,1.0013
+sample_gate,sample_gate,150161,1.0
+concat_mlp_3m,concat_mlp,269838,1.797
+concat_linear_3m,concat_linear,7182,0.0478
+static_weight,static_weight,100497,0.6693
+chem_label_gate,chem_label_gate,213688,1.4231

@@ -1,0 +1,35 @@
+{
+  "schema": "line-c/c8/condition/v2",
+  "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S42",
+  "split": "val",
+  "task": "Shared14",
+  "seed": 42,
+  "config": "concat_proj",
+  "modalities": "IR+Raman+UVVIS",
+  "weights": {
+    "kind": "trained_checkpoint",
+    "checkpoint_path": "runs\\LINE-C-C7\\runs\\LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S42\\best_model.pt",
+    "checkpoint_sha256": "d6a4b9d05b6c030c62c2029b872d870ccf20c885f598a4cf8f954787d1617430",
+    "config_sha256": "f6500c1c90ba5e8088639fe46ab0bc2e471f58639c41d0223c961a95c1c19d32"
+  },
+  "encoder_sources": {
+    "ir": "EXP-IR-001-FULL",
+    "raman": "EXP-RAMAN-001-FULL",
+    "uvvis": "EXP-UVVIS-001-FULL"
+  },
+  "condition_source": {
+    "seed": 42
+  },
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "cecf19fa0bfc760ce0bb568a7b22c9c299bef0cd4a03c58219bb848ed865e509",
+  "probs_sha256": "94b368cd1ddcf5fa59840f36a6671e5a0613a33215cc0dfed979f9954e07009e",
+  "aux_sha256": null,
+  "gate_sha256": null,
+  "threshold_source": "runs\\LINE-C-C7\\runs\\LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S42\\thresholds.json",
+  "thresholds_sha256": "3f8f0dbc3312dc512061542deac3b6c574e2c3bc4ce3b41a12abbdfa3c92d666",
+  "device": "cuda",
+  "batch_size": 4096,
+  "dtype": "float32",
+  "amp": false,
+  "created_at": "2026-12-10T16:23:41.041916+08:00"
+}

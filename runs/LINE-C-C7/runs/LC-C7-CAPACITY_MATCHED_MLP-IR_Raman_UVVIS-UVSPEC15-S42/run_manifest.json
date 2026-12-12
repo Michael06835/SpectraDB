@@ -1,0 +1,41 @@
+{
+  "schema": "line-c/c7/run-manifest/v1",
+  "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S42",
+  "created_at": "2026-12-09T01:07:53.584985+08:00",
+  "task": "UVSPEC15",
+  "config": "capacity_matched_mlp",
+  "seed": 42,
+  "init_state_sha256": "4733200e6f65a75e02aa1be88ac37b2c84a69104eec1610f7db13d8c3829a329",
+  "shuffle_hashes_sha256": "7a324add5d6941613d3d52f11a084691ff478e89e0e7d3119dc5e5c1dc760d8b",
+  "shuffle_hashes": [
+    "5f138aeebade453fc20e187ff854d6c8efab5dc78dddb621c9b1655e11084012",
+    "449546ae66e1a4a902b3946193c29b355a4388378f4591933af9ee0e1f408117",
+    "25fb2adbb497b467819340d7b6dd970bbae02939969564c4da5847a425c70d04",
+    "9405037f4139cbd7165f1ba00747f6f52619324f67a279469a53eb505d24a6c3",
+    "278434139b96a2a8d5107dca8d27af00710871d54f46c78ad4f6efd5e28a31f7",
+    "d89153ea73e0633af70a0aa5510503050c0798a8fe05e1ff24a07f38dad0a814",
+    "3a03f99a4f8d3b64eafc5540737d974e67cf992fd31e14ed73196775c34221a0",
+    "eec6eadd08e0306e1a6ac0f9c95db69f6e41c68eb08f1c7cff33d642f979b7bd",
+    "63d2027187bbbf5a9ef6050f99cbf87e84fd9aa5ec92568afc3da9c4b3d25746",
+    "7ab276b1e93a0817e87824028c042d1d0d0243732b765bfc89111748e3d942ab",
+    "a1d794ad02b69a691f99910a6ad5ffa49dedb9a752a21bfe31aea629b85059df",
+    "d1792bb9811f5b49df9c0a91936884d3bf36c2f201dcad7e86afd43f043f8b52",
+    "2969c3a2f5a8d7f348a05341630d6e4d3df58157905c4f42da46e9d8b4669f1d",
+    "772c807980ce662ebd6bb6752cec020f19e4044f91eb8f847136945ddf607e1c",
+    "e5a72b4d4be5e0b9e2a4264e37e0ada0a23ac255f8309502b5b9e1b32402e9db",
+    "3fd56e4d4cb629c730041c408fe261cde3f6916898714bbfc1e910747072c57b",
+    "96499ca35964977638316b3fc4852401e6ce6662aa6d697eb84f83339de674fd"
+  ],
+  "trainable_params": 150543,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "outputs": {
+    "best_model.pt": "d9f31a635f68f0a561a9a9c31003940a649621c59b6f94607a0d7dbfa3f80dde",
+    "validation_probabilities.npy": "460be7113b52ec41af9f7f3fce2aa89c8901f4bac7eb9dfcc106e5716d3583e2",
+    "validation_labels.npy": "7de303c5bdc37f5aa7747d209a144884400c5b877c52bf9ee7c8d2adca78cb35",
+    "thresholds.json": "0a7f27de55da4db30efa55ceab2ddca1caa60803fce649644aa2ddead533a33d",
+    "training_log.csv": "8b84f126106116e53596d0bedefe61c3bd4f6f25f60d943459bd2e972ad8d3e2"
+  },
+  "seconds": 14.3
+}

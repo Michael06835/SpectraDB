@@ -1,0 +1,32 @@
+{
+  "schema": "line-c/c8/condition/v2",
+  "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S42",
+  "split": "val",
+  "task": "Shared14",
+  "seed": 42,
+  "config": "best_single",
+  "modalities": "IR",
+  "weights": {
+    "kind": "frozen_encoder",
+    "encoder": "EXP-IR-001-FULL",
+    "encoder_modality": "ir"
+  },
+  "encoder_sources": {
+    "ir": "EXP-IR-001-FULL"
+  },
+  "condition_source": {
+    "seed": 42
+  },
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "cecf19fa0bfc760ce0bb568a7b22c9c299bef0cd4a03c58219bb848ed865e509",
+  "probs_sha256": "ed392163ddd0dfcd61c31f0f1b5ff66afa4196ee454f50ef82601035c10d9868",
+  "aux_sha256": null,
+  "gate_sha256": null,
+  "threshold_source": "runs/LINE-B-THRESHOLDS/Shared14/EXP-IR-001-FULL/optimal_thresholds.json",
+  "thresholds_sha256": "efd12f043832007e48b176ddac847100fbc77e3a648735ffd3cf5a642ebc50c4",
+  "device": "cuda",
+  "batch_size": 4096,
+  "dtype": "float32",
+  "amp": false,
+  "created_at": "2026-12-10T16:23:43.633541+08:00"
+}

@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S123",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "config": "chem_label_gate_permuted_infer",
+  "device": "frozen_probs",
+  "probs_sha256": "b22d7462a1d4eedb78c159b0453a7c01b4f0a3e93c7042805cad0c5deff68d0b",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "4109a6f91392b086ed0260ec21e0f5415e8d4369d9b216027a7eec838702f383"
+}

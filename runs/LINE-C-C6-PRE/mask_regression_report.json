@@ -1,0 +1,223 @@
+{
+  "schema": "line-c/c6-pre/mask-regression/v2",
+  "n_tests": 27,
+  "n_pass": 27,
+  "failed": [],
+  "status": "PASS",
+  "results": [
+    {
+      "test": "mask_weights_[1e-30, 1e-30, 1.0]",
+      "pass": true,
+      "detail": {
+        "got": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "test": "mask_weights_[1e-30, 3e-30, 1.0]",
+      "pass": true,
+      "detail": {
+        "got": [
+          0.25,
+          0.75,
+          0.0
+        ],
+        "expected": [
+          0.25,
+          0.75,
+          0.0
+        ]
+      }
+    },
+    {
+      "test": "mask_weights_[1e-06, 3e-06, 1.0]",
+      "pass": true,
+      "detail": {
+        "got": [
+          0.25,
+          0.75,
+          0.0
+        ],
+        "expected": [
+          0.25,
+          0.75,
+          0.0
+        ]
+      }
+    },
+    {
+      "test": "mask_weights_[0.0, 0.0, 1.0]",
+      "pass": true,
+      "detail": {
+        "got": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "expected": [
+          0.5,
+          0.5,
+          0.0
+        ]
+      }
+    },
+    {
+      "test": "mask_weights_[1.0, 0.0, 0.0]",
+      "pass": true,
+      "detail": {
+        "got": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "expected": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "test": "mask_none_uniform_weights",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "C4_checkpoint_Shared14_S42",
+      "pass": true,
+      "detail": {
+        "no_mask_prob_diff": 8.940696716308594e-07
+      }
+    },
+    {
+      "test": "C4_checkpoint_Shared14_S123",
+      "pass": true,
+      "detail": {
+        "no_mask_prob_diff": 8.046627044677734e-07
+      }
+    },
+    {
+      "test": "C4_checkpoint_Shared14_S2026",
+      "pass": true,
+      "detail": {
+        "no_mask_prob_diff": 8.046627044677734e-07
+      }
+    },
+    {
+      "test": "C4_checkpoint_UVSPEC15_S42",
+      "pass": true,
+      "detail": {
+        "no_mask_prob_diff": 1.0728836059570312e-06
+      }
+    },
+    {
+      "test": "C4_checkpoint_UVSPEC15_S123",
+      "pass": true,
+      "detail": {
+        "no_mask_prob_diff": 7.450580596923828e-07
+      }
+    },
+    {
+      "test": "C4_checkpoint_UVSPEC15_S2026",
+      "pass": true,
+      "detail": {
+        "no_mask_prob_diff": 9.08970832824707e-07
+      }
+    },
+    {
+      "test": "C5_checkpoint_Shared14_S42",
+      "pass": true,
+      "detail": {
+        "no_mask_prob_diff": 8.344650268554688e-07
+      }
+    },
+    {
+      "test": "C5_checkpoint_Shared14_S123",
+      "pass": true,
+      "detail": {
+        "no_mask_prob_diff": 5.364418029785156e-07
+      }
+    },
+    {
+      "test": "C5_checkpoint_Shared14_S2026",
+      "pass": true,
+      "detail": {
+        "no_mask_prob_diff": 3.5762786865234375e-07
+      }
+    },
+    {
+      "test": "C5_checkpoint_UVSPEC15_S42",
+      "pass": true,
+      "detail": {
+        "no_mask_prob_diff": 1.0132789611816406e-06
+      }
+    },
+    {
+      "test": "C5_checkpoint_UVSPEC15_S123",
+      "pass": true,
+      "detail": {
+        "no_mask_prob_diff": 7.152557373046875e-07
+      }
+    },
+    {
+      "test": "C5_checkpoint_UVSPEC15_S2026",
+      "pass": true,
+      "detail": {
+        "no_mask_prob_diff": 2.384185791015625e-07
+      }
+    },
+    {
+      "test": "dualhead_mask_invariance_18",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "dualhead_mask_invariance_19",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "dualhead_mask_invariance_20",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "dualhead_mask_invariance_21",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "dualhead_uv_col_zero",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "dualhead_row_sum",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "attention_mask_invariance",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "attention_masked_key_zero",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "attention_row_sum",
+      "pass": true,
+      "detail": {}
+    }
+  ]
+}

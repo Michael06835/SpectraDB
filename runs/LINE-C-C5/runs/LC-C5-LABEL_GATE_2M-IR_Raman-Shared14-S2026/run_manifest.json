@@ -1,0 +1,34 @@
+{
+  "schema": "line-c/c5/run-manifest/v1",
+  "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-Shared14-S2026",
+  "created_at": "2026-12-08T20:43:18.974433+08:00",
+  "task": "Shared14",
+  "seed": 2026,
+  "config": "label_gate_2m",
+  "semantic_kind": null,
+  "init_state_sha256": "6f84ca7f22b13c3c63ec0dc24dbd79eb50afa84ac35f144ad6c001d9f0daa26e",
+  "trainable_params": 140586,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "gate": {
+    "shape": [
+      12981,
+      14,
+      2
+    ],
+    "finite": true,
+    "row_sum_ok": false,
+    "sha256": "bb1e035d883b0717bcd5ffacee3ab8467eb95787a9c9f7744da0a6aaf848aa57",
+    "row_index_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4",
+    "aligned_to": "validation_row_index.npy"
+  },
+  "outputs": {
+    "best_model.pt": "b2d4bd7116b8bf4dd30d4cf18b21f98d3eca0429d9f0c5709de0e85a920a49d5",
+    "validation_probabilities.npy": "2f12ce6771e6174480cc1ec749f98ec7ed6414abe81ec144a7aa089f7f97418a",
+    "validation_labels.npy": "707635e9607797069596590e5d0ce06f187d074b1b0b544214032a9b1c51d0c1",
+    "thresholds.json": "ff49567d2108979e56d78a4b58cb8c7a2a6d19660451edbdb69a3b1626633683",
+    "training_log.csv": "b3b102ff86785a70aab1d58278f77ff70c2324c0577f18b2a0b39b77265fd20f"
+  },
+  "seconds": 25.0
+}

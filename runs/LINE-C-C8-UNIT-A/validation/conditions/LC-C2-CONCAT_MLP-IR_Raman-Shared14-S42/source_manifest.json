@@ -1,0 +1,15 @@
+{
+  "schema": "line-c/c8/condition/v1",
+  "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-Shared14-S42",
+  "split": "val",
+  "task": "Shared14",
+  "seed": 42,
+  "config": "concat_mlp",
+  "modalities": "IR+Raman",
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "cecf19fa0bfc760ce0bb568a7b22c9c299bef0cd4a03c58219bb848ed865e509",
+  "probs_sha256": "40e11cb24c442b6bad80fa87b7d2c6a5a1558f6c0adb4ebe4e05d9ccdc0ce2ab",
+  "threshold_source": "runs/LINE-C-C2-VERIFY-R1/corrected_thresholds/LC-C2-CONCAT_MLP-IR_Raman-Shared14-S42.json",
+  "device": "cpu",
+  "created_at": "2026-12-10T16:02:02.915503+08:00"
+}

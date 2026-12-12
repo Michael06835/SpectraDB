@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S2026",
+  "task": "UVSPEC15",
+  "seed": 2026,
+  "config": "static_weight",
+  "device": "cuda",
+  "probs_sha256": "5089c38ceca4168a0e9609a5a80ca65b17a556ca444113af12f05daa29154d0d",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "4109a6f91392b086ed0260ec21e0f5415e8d4369d9b216027a7eec838702f383"
+}

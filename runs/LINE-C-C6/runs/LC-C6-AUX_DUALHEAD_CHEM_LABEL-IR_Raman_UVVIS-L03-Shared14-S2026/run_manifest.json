@@ -1,0 +1,24 @@
+{
+  "schema": "line-c/c6/run-manifest/v1",
+  "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S2026",
+  "created_at": "2026-12-08T23:28:06.053283+08:00",
+  "task": "Shared14",
+  "aux_task": "uvspec15",
+  "lambda": 0.3,
+  "config": "aux_dualhead_chem_label",
+  "init_state_sha256": "ccdcef951da6cd28ff028879c4cd128d37fba0a84060fc4a7f06d8a1ef3a12d9",
+  "trainable_params": 219463,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "outputs": {
+    "best_model.pt": "54ab5a103cd5c865b5d8257d25f00fcc16f06dab8e6b970638520c14fc2e1502",
+    "validation_probabilities.npy": "bbd498667b492aa31abed1015c38feeaaa4cc4166c4871d72e142ddbf1440fe9",
+    "validation_labels.npy": "707635e9607797069596590e5d0ce06f187d074b1b0b544214032a9b1c51d0c1",
+    "aux_validation_probabilities.npy": "3bee14e0a5d64dd1d1a2a3d828f54e1ba87954cde49c0d675ff9fac5872826e3",
+    "aux_validation_labels.npy": "7de303c5bdc37f5aa7747d209a144884400c5b877c52bf9ee7c8d2adca78cb35",
+    "thresholds.json": "390d9552f313a8453e50fa6ebc61e234ae2d9b9816feefe76d149541e6d6d561",
+    "training_log.csv": "85c0d6c764cfbf0b42b5cfea22948b4759261d0b0b2acea13e21ac1f08140d55"
+  },
+  "seconds": 97.3
+}

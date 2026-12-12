@@ -1,0 +1,40 @@
+{
+  "schema": "line-c/c7/run-manifest/v1",
+  "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+  "created_at": "2026-12-09T01:08:29.952450+08:00",
+  "task": "UVSPEC15",
+  "config": "capacity_matched_mlp",
+  "seed": 2026,
+  "init_state_sha256": "bf820901e7ff0ba17afd993ab3f80cd459dccdc6ad833cfd36880aefc6de23a4",
+  "shuffle_hashes_sha256": "b1247d260e07c554d0a3580deb7c1384826a4f6ffef33482bc9d0f26a28874a5",
+  "shuffle_hashes": [
+    "8588940246b4d5c9c08522cdad8960c7f42cad2352a792323c7945fa36cf4b4c",
+    "fdaca15718c7551667ea55ba8c4c56a00363940ad7f1f8990730abb8d4176e95",
+    "5571c57311c407e859915cd5af35d4f80c6a2c0b2a23a387bcbc5dd33d4e1f9c",
+    "3d0f4de1119e8bebd40259200b212d6ac24ae5b1d3ccad7b04d81dd8f5e32962",
+    "ca7599c39983e6ac6ca48417860ced145a158bc5e0763cc5ac5399ed308f1a8c",
+    "0cbacb28d918b0d76ce32bee0cac7ab6fd29b1294686b6415084c7b35f888ac4",
+    "523477bb7f063e4d0c7deb7784060591d8fed1fe0abcafe661b2a91e345bf7c2",
+    "bfa4aee85b55a897a5cfa719cfb6d53e899596010511b1f443c5e08d945b2bae",
+    "3ed1d0fec0c8f607a9767d5c3d7a04747249e0bb6028d228616945d0d2928f09",
+    "b16c315645feed35db22b73315020dc64bf7b9bdc4a122f53258ece87ed85a00",
+    "cbe576c26c3ad043b971290d8afaa0299d5edcfc2a4652d4bd30edeb22d0f834",
+    "6c61a88db4c09f612bd83eab129b670758f2a4dcdb27183cdcaa4a3aacd9aaef",
+    "a1a4e02dffefb89450a2b2e8959ac3ea36b388cf2a61348622ebe954196735c8",
+    "64fb6c0884e10a14e5f2bb334ead916e11bfd563c9377ce86a7867545736fb62",
+    "315031af19167672f9519cc4747452cde43eedb5f923f277af9966038bc17290",
+    "1b8648f9c2e50bc7844a89039e42c57e2f6cb96d3fec4ae604516d3ac608cb94"
+  ],
+  "trainable_params": 150543,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "outputs": {
+    "best_model.pt": "c39e46b062a07d55ad1243f4b8cb0502a7ac4e8e949413b9ac2b21023e9bc42c",
+    "validation_probabilities.npy": "686d41bba790b3bc67a057db76dc7473db6e61ea56695e278a4347055051d388",
+    "validation_labels.npy": "7de303c5bdc37f5aa7747d209a144884400c5b877c52bf9ee7c8d2adca78cb35",
+    "thresholds.json": "4828e9dea01d9ca6d4d22c3dcc8a2144acb6f272e4a57f3f5955848f9e555101",
+    "training_log.csv": "ba3dbb86a1fbe6c34007c1b0f8e1200ae58864c52941cce440b24a8829adfcfa"
+  },
+  "seconds": 13.4
+}

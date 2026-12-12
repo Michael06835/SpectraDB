@@ -1,0 +1,35 @@
+{
+  "schema": "line-c/c8/condition/v2",
+  "experiment_id": "LC-C2-PROBAVG-IR_Raman-Shared14-S2026",
+  "split": "val",
+  "task": "Shared14",
+  "seed": 2026,
+  "config": "none_prob_average",
+  "modalities": "IR+Raman",
+  "weights": {
+    "kind": "probavg",
+    "encoders": [
+      "EXP-IR-001-SEED2026",
+      "EXP-RAMAN-001-SEED2026"
+    ]
+  },
+  "encoder_sources": {
+    "ir": "EXP-IR-001-SEED2026",
+    "raman": "EXP-RAMAN-001-SEED2026"
+  },
+  "condition_source": {
+    "seed": 2026
+  },
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "cecf19fa0bfc760ce0bb568a7b22c9c299bef0cd4a03c58219bb848ed865e509",
+  "probs_sha256": "7c975533ad2e200c140e9776d7ea250df5a66feb83c4cdcbee84d63547ccdb30",
+  "aux_sha256": null,
+  "gate_sha256": null,
+  "threshold_source": "runs/LINE-C-C2-VERIFY-R1/corrected_thresholds/PROBAVG_IR_Raman_Shared14_S2026.json",
+  "thresholds_sha256": "5e6b1cad69e1a04d540607c063c622271a4aff031bd0e85f00f7b3fc397c962a",
+  "device": "cuda",
+  "batch_size": 4096,
+  "dtype": "float32",
+  "amp": false,
+  "created_at": "2026-12-10T16:23:45.049944+08:00"
+}

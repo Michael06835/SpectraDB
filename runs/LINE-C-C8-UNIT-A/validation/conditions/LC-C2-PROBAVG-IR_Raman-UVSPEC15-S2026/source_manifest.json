@@ -1,0 +1,15 @@
+{
+  "schema": "line-c/c8/condition/v1",
+  "experiment_id": "LC-C2-PROBAVG-IR_Raman-UVSPEC15-S2026",
+  "split": "val",
+  "task": "UVSPEC15",
+  "seed": 2026,
+  "config": "none_prob_average",
+  "modalities": "IR+Raman",
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "b136b781c1728c9c936d9b12bcc4cd9bc9b1fa8be495622c20ab8399b94695f0",
+  "probs_sha256": "2a22c3a6767bb3cfd3b06144bd07bc8e7055514fb64b0002eccc84fd07d5c84b",
+  "threshold_source": "runs/LINE-C-C2-VERIFY-R1/corrected_thresholds/PROBAVG_IR_Raman_UVSPEC15_S2026.json",
+  "device": "cpu",
+  "created_at": "2026-12-10T16:02:36.719269+08:00"
+}

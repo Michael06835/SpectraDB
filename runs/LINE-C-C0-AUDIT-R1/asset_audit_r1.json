@@ -1,0 +1,1143 @@
+{
+  "audit": {
+    "audit_id": "LINE-C-C0-A-R1",
+    "phase": "C0-B (correction of C0-A)",
+    "mode": "read-only except runs/LINE-C-C0-AUDIT-R1/",
+    "repository": "E:\\Projects\\曦源计划\\数据\\SpectraDB",
+    "generated_at": "2026-12-07T23:36:38.432293+08:00",
+    "python": "3.12.13",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "line_b_freeze": {
+      "commit": "ab1e85dd0274e803bae074fc19acce47f6feb142",
+      "freeze_status": "FROZEN",
+      "protocol_version": "B0 v0.2",
+      "protocol_sha256": "713fa92f5fd1f2134c1512bd2e49f689433a2158d120e41c9460ff5c287dd46a"
+    },
+    "hashing_policy": {
+      "binary": "byte-level SHA256 only; CRLF normalization forbidden",
+      "text_sidecar": "raw SHA256 first; CRLF->LF normalized SHA256 only for registered JSON/CSV side-cars; archive blob SHA256 also recorded",
+      "streaming": true
+    },
+    "verdict_policy": "every check computed from observed data; exceptions => FAIL; unexecuted load/forward/replay => NOT VERIFIED"
+  },
+  "summary": {
+    "PASS": 35,
+    "WARN": 3,
+    "FAIL": 0,
+    "NOT VERIFIED": 3
+  },
+  "git": {
+    "branch": "main",
+    "head": "7697f5d3d7007cf17e9217ac68cbcc5e1f36df69",
+    "untracked": [
+      "runs/LINE-C-C0-AUDIT-R1/tools/audit_line_c_c0_r1.py",
+      "runs/LINE-C-C0-AUDIT/asset_audit.json",
+      "runs/LINE-C-C0-AUDIT/checkpoint_registry.csv",
+      "runs/LINE-C-C0-AUDIT/data_alignment_audit.json",
+      "runs/LINE-C-C0-AUDIT/embedding_feasibility.md",
+      "runs/LINE-C-C0-AUDIT/line_c_c0_audit_report.md",
+      "runs/LINE-C-C0-AUDIT/tools/audit_line_c_c0.py"
+    ],
+    "expected_untracked": [
+      "runs/LINE-C-C0-AUDIT-R1/tools/audit_line_c_c0_r1.py",
+      "runs/LINE-C-C0-AUDIT/asset_audit.json",
+      "runs/LINE-C-C0-AUDIT/checkpoint_registry.csv",
+      "runs/LINE-C-C0-AUDIT/data_alignment_audit.json",
+      "runs/LINE-C-C0-AUDIT/embedding_feasibility.md",
+      "runs/LINE-C-C0-AUDIT/line_c_c0_audit_report.md",
+      "runs/LINE-C-C0-AUDIT/tools/audit_line_c_c0.py"
+    ],
+    "unexpected_untracked": []
+  },
+  "archive": {
+    "runs/LINE-B-MANIFESTS/FREEZE.json": {
+      "sha256": "65a84959356a9a1f7a6e1d6434449f607c75a4c224a17450f3345ba25bb92a0c",
+      "git_blob_sha": "6b2313e8bec0cbd0c479369ac5896dd879670491"
+    },
+    "runs/LINE-B-MANIFESTS/test_access_log.json": {
+      "sha256": "e7b0bd49dccf816504afcca1438755e2cc82522f4dda688d6b20c5afc740580a",
+      "git_blob_sha": "808556545c01aae8a21eb75883dac35b969f5cb1"
+    },
+    "runs/LINE-B-MANIFESTS/B3/code_provenance.json": {
+      "sha256": "b1c5d2eb65b16f719dae971819c6f3623bcc1a355dc5eb89e687a25145e20e90",
+      "git_blob_sha": "858749db61b243549ebb25433aee7441bef2f3a3"
+    },
+    "runs/LINE-B-MANIFESTS/B3/b3_export_audit.json": {
+      "sha256": "07db923f34e67cd25f515b86e832b5d097382c9e4a4d8d88bc320a64f0bd575f",
+      "git_blob_sha": "9f0c9c8a3cd1b55679ed2e3b964c6bda2ce23d3e"
+    },
+    "runs/LINE-B-MANIFESTS/B3/b3_5b_manifest_verification.json": {
+      "sha256": "747bb90fa7876b1dbb02e7bd366273e2e76ed192ffd7eabca6e79cd80541d114",
+      "git_blob_sha": "263e7acab6c33c04882f703987c1e23cf8ec6324"
+    },
+    "docs/experiments/line_b_protocol_draft.md": {
+      "sha256": "e7f3d97d69620eb7fc255f2cf977334dbfcffbec9f4797834cd3caa74755d740",
+      "git_blob_sha": "4180079a6f01af8d2d913afb710db8337d8151e6"
+    },
+    "docs/experiments/line_b_b0_asset_audit.md": {
+      "sha256": "461fe93a353115684070bfb34227c440193dc8eedccd434603212b05b411accd",
+      "git_blob_sha": "def9f037b3be9ab386661c8c0d5245a6bc4929b1"
+    },
+    "runs/LINE-B-FINAL/line_b_final_report.md": {
+      "sha256": "286b169bb2a75d593fad9c1a86b42b0350824716ffddb7cf3a91bfefc4ac6afa",
+      "git_blob_sha": "8f3bf3d584c6caf837906a04e4b49346de2fb048"
+    },
+    "training/line_b/common.py": {
+      "sha256": "5738a057d916ad374e010153b7008e48032f0339add7865a27f5f2a3ba1665e8",
+      "git_blob_sha": "f3cdde2f66229cce29d9b0f02bcc042b07988d55"
+    },
+    "training/line_b/metrics.py": {
+      "sha256": "e773f52da281d5ea69cf89c4e61b40ebbbdfca9ee00d5abb901401b42a105ac9",
+      "git_blob_sha": "04b0f0015881db25bfcc4ba5b8f753cedcc3157c"
+    },
+    "training/line_b/export_line_b_predictions.py": {
+      "sha256": "a5a7d15f69aaa4adbae612288fdce86e3aff1822e23999c7d45e7ab24ec8fc26",
+      "git_blob_sha": "a3dce84340390cc89eef671742c43f811e8769a3"
+    },
+    "training/line_b/evaluate_line_b_multilabel.py": {
+      "sha256": "c0589397e39f123e476b1d11c59c06877c66c69b7517aa88cd556ee595e59cfd",
+      "git_blob_sha": "ca354815d3469fcd79de4aea5232f882889d339a"
+    }
+  },
+  "checks": [
+    {
+      "id": "GIT-01",
+      "category": "git",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "已跟踪文件必须无修改（diff 与 cached diff 均为空）",
+      "observed": {
+        "branch": "main",
+        "head_before": "7697f5d3d7007cf17e9217ac68cbcc5e1f36df69",
+        "head_after": "7697f5d3d7007cf17e9217ac68cbcc5e1f36df69",
+        "tracked_modified": [],
+        "staged_modified": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "GIT-02",
+      "category": "git",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "未跟踪文件必须全部落在预期审计/协议目录内",
+      "observed": {
+        "allowed_prefixes": [
+          "runs/LINE-C-C0-AUDIT/",
+          "runs/LINE-C-C0-AUDIT-R1/",
+          "runs/LINE-C-C0-PROTOCOL/"
+        ],
+        "expected_untracked": [
+          "runs/LINE-C-C0-AUDIT-R1/tools/audit_line_c_c0_r1.py",
+          "runs/LINE-C-C0-AUDIT/asset_audit.json",
+          "runs/LINE-C-C0-AUDIT/checkpoint_registry.csv",
+          "runs/LINE-C-C0-AUDIT/data_alignment_audit.json",
+          "runs/LINE-C-C0-AUDIT/embedding_feasibility.md",
+          "runs/LINE-C-C0-AUDIT/line_c_c0_audit_report.md",
+          "runs/LINE-C-C0-AUDIT/tools/audit_line_c_c0.py"
+        ],
+        "unexpected_untracked": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "GIT-03",
+      "category": "git",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "本轮不得产生 commit（HEAD 前后一致）",
+      "observed": {
+        "head_before": "7697f5d3d7007cf17e9217ac68cbcc5e1f36df69",
+        "head_after": "7697f5d3d7007cf17e9217ac68cbcc5e1f36df69"
+      },
+      "reason": ""
+    },
+    {
+      "id": "GIT-04",
+      "category": "git",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "Line B 冻结 commit 必须存在、为归档分支 tip、且已推送",
+      "observed": {
+        "freeze_commit": "ab1e85dd0274e803bae074fc19acce47f6feb142",
+        "object_type": "commit",
+        "archive_tip": "ab1e85dd0274e803bae074fc19acce47f6feb142",
+        "remote_tip": "ab1e85dd0274e803bae074fc19acce47f6feb142"
+      },
+      "reason": ""
+    },
+    {
+      "id": "ARCH-01",
+      "category": "archive",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "归档 FREEZE.json 的原始字节 SHA256 必须等于 test_access_log 记录的冻结哈希",
+      "observed": {
+        "observed": "65a84959356a9a1f7a6e1d6434449f607c75a4c224a17450f3345ba25bb92a0c",
+        "expected": "65a84959356a9a1f7a6e1d6434449f607c75a4c224a17450f3345ba25bb92a0c",
+        "git_blob_sha": "6b2313e8bec0cbd0c479369ac5896dd879670491"
+      },
+      "reason": ""
+    },
+    {
+      "id": "ARCH-02",
+      "category": "archive",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "git show 取得的字节必须与 git blob 哈希自洽",
+      "observed": {
+        "n_sources": 12,
+        "all_blob_consistent": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-01",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "光谱矩阵形状与 dtype 必须与 FREEZE 一致",
+      "observed": {
+        "ir": {
+          "observed": {
+            "shape": [
+              129817,
+              3501
+            ],
+            "dtype": "float32",
+            "size_bytes": 1817957396
+          },
+          "expected_shape": [
+            129817,
+            3501
+          ],
+          "expected_dtype": "float32",
+          "ok": true
+        },
+        "raman": {
+          "observed": {
+            "shape": [
+              129817,
+              3501
+            ],
+            "dtype": "float32",
+            "size_bytes": 1817957396
+          },
+          "expected_shape": [
+            129817,
+            3501
+          ],
+          "expected_dtype": "float32",
+          "ok": true
+        },
+        "uvvis": {
+          "observed": {
+            "shape": [
+              129817,
+              701
+            ],
+            "dtype": "float32",
+            "size_bytes": 364006996
+          },
+          "expected_shape": [
+            129817,
+            701
+          ],
+          "expected_dtype": "float32",
+          "ok": true
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-02",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "三模态光谱矩阵字节级 SHA256 必须与 FREEZE 一致（流式读取）",
+      "observed": {
+        "ir": {
+          "sha256": "af32cb729bc999f163cf908d9e7c0928c4a4754fd819ee93ed14637c488f7a53",
+          "match": true,
+          "match_kind": "byte"
+        },
+        "raman": {
+          "sha256": "ac62a7ed423101497ea8d770c4c3916fd2b7e6b3affe15b8d505fa1804e3e5a8",
+          "match": true,
+          "match_kind": "byte"
+        },
+        "uvvis": {
+          "sha256": "12cc4041a5cf10b9a8650088960210be5807865172e13578c93fb92232f9772a",
+          "match": true,
+          "match_kind": "byte"
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-03",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "谱轴必须单调递增且等间距",
+      "observed": {
+        "ir": {
+          "n": 3501,
+          "min": 500.0,
+          "max": 4000.0,
+          "monotonic": true,
+          "uniform": true
+        },
+        "raman": {
+          "n": 3501,
+          "min": 500.0,
+          "max": 4000.0,
+          "monotonic": true,
+          "uniform": true
+        },
+        "uvvis": {
+          "n": 701,
+          "min": 1.0,
+          "max": 15.0,
+          "monotonic": true,
+          "uniform": true
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-04",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "多模态 split 必须为 train=103853 / val=12981，且 UV split 与之相同",
+      "observed": {
+        "canonical": {
+          "train": 103855,
+          "val": 12981
+        },
+        "uvvis": {
+          "train": 103853,
+          "val": 12981
+        },
+        "multimodal": {
+          "train": 103853,
+          "val": 12981
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-05",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "Validation 行索引必须逐元素同序（canonical / uvvis / multimodal）",
+      "observed": {
+        "canonical_vs_multimodal": {
+          "n_a": 12981,
+          "n_b": 12981,
+          "equal": true,
+          "sorted_equal": true
+        },
+        "uvvis_vs_multimodal": {
+          "n_a": 12981,
+          "n_b": 12981,
+          "equal": true,
+          "sorted_equal": true
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-06",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "canonical train 与多模态 train 的差异必须恰为 row_index 13998/14000",
+      "observed": {
+        "only_in_canonical_train": [
+          13998,
+          14000
+        ],
+        "only_in_multimodal_train": [],
+        "n_canonical": 103855,
+        "n_multimodal": 103853
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-07",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "模态有效性 mask 计数必须与冻结值一致",
+      "observed": {
+        "observed": {
+          "valid_ir": 129817,
+          "valid_raman": 129817,
+          "valid_uvvis": 129815,
+          "valid_multimodal_complete": 129815
+        },
+        "expected": {
+          "valid_ir": 129817,
+          "valid_raman": 129817,
+          "valid_uvvis": 129815,
+          "valid_multimodal_complete": 129815
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-08",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "多模态 split 的 train/val 必须三模态 100% 完整",
+      "observed": {
+        "train": {
+          "n": 103853,
+          "ir": 103853,
+          "raman": 103853,
+          "uvvis": 103853,
+          "all_three": 103853
+        },
+        "val": {
+          "n": 12981,
+          "ir": 12981,
+          "raman": 12981,
+          "uvvis": 12981,
+          "all_three": 12981
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-09",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "两套标签矩阵形状/dtype/取值必须符合冻结定义（仅 train+val 行）",
+      "observed": {
+        "scope": "train+val rows only (n=116834)",
+        "shared14": {
+          "shape": [
+            129817,
+            14
+          ],
+          "dtype": "uint8",
+          "values": [
+            0,
+            1
+          ]
+        },
+        "uvspec15": {
+          "shape": [
+            129817,
+            15
+          ],
+          "dtype": "float32",
+          "values": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-10",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "标签矩阵与名称文件哈希必须与 FREEZE 一致",
+      "observed": {
+        "labels14": {
+          "match": true,
+          "kind": "byte"
+        },
+        "labels15": {
+          "match": true,
+          "kind": "byte"
+        },
+        "names14": {
+          "match": true,
+          "kind": "byte"
+        },
+        "names15": {
+          "match": true,
+          "kind": "byte"
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-11",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "每个标签在 train 与 val 都必须至少有一个正例",
+      "observed": {
+        "shared14": {
+          "train": [
+            10757,
+            11802,
+            13761,
+            11200,
+            31948,
+            1706,
+            36381,
+            5763,
+            40374,
+            32958,
+            13245,
+            12211,
+            13157,
+            104
+          ],
+          "val": [
+            1447,
+            2914,
+            1708,
+            1297,
+            3728,
+            230,
+            4238,
+            633,
+            5794,
+            3949,
+            1191,
+            1223,
+            1697,
+            11
+          ]
+        },
+        "uvspec15": {
+          "train": [
+            25117,
+            7334,
+            3200,
+            21917,
+            17941,
+            17683,
+            5896,
+            8874,
+            1986,
+            1694,
+            2182,
+            1973,
+            20923,
+            10416,
+            3519
+          ],
+          "val": [
+            3147,
+            1137,
+            382,
+            2765,
+            2037,
+            2035,
+            636,
+            1174,
+            392,
+            155,
+            214,
+            281,
+            1945,
+            1380,
+            318
+          ]
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-12",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "row_index 必须 0..129816 连续唯一且 qm9_number 唯一（A 类全库身份检查）",
+      "observed": {
+        "rows": 129817,
+        "row_index_unique": true,
+        "row_index_min": 0,
+        "row_index_max": 129816,
+        "row_index_contiguous": true,
+        "qm9_number_unique": true,
+        "null_scaffold": 0
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-13",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "manifest split 列与多模态 split 仅允许 13998/14000 两行差异（train 侧）",
+      "observed": {
+        "train": {
+          "manifest": 103855,
+          "encoder": 103853,
+          "only_manifest": [
+            13998,
+            14000
+          ],
+          "only_encoder": []
+        },
+        "val": {
+          "manifest": 12981,
+          "encoder": 12981,
+          "only_manifest": [],
+          "only_encoder": []
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-14",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "重复 canonical SMILES 必须全部落在单一 split 内（train/val 范围内）",
+      "observed": {
+        "scope": "train+val only",
+        "n_dup_rows": 166,
+        "n_dup_groups": 83,
+        "patterns": {
+          "('val',)": 58,
+          "('train',)": 25
+        },
+        "cross_split_groups": 0,
+        "train_val_smiles_overlap": 0
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-15",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "train–val scaffold 交集必须为 0",
+      "observed": {
+        "train_scaffolds": 22796,
+        "val_scaffolds": 2852,
+        "overlap": 0,
+        "unique_total": 28501
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-16",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "WARN",
+      "rule": "FREEZE 记录的 prepared manifest 若缺失，替代资产必须覆盖 C1 所需字段",
+      "observed": {
+        "freeze_path": "processed/qm9s/prepared/qm9s_manifest_prepared.csv",
+        "freeze_path_exists": false,
+        "alternative": "processed/qm9s/prepared/qm9s_manifest_with_modality_validity.csv",
+        "alternative_exists": true,
+        "alternative_sha256": "40d5f0293c3b3259017783cf618867e8d909a0e77f7ef58dade822020e944cf2",
+        "required_fields": [
+          "row_index",
+          "qm9_number",
+          "canonical_smiles",
+          "murcko_scaffold",
+          "split"
+        ],
+        "missing_fields": []
+      },
+      "reason": "原始 manifest 缺失；替代文件字段满足 C1 需求，条件放行"
+    },
+    {
+      "id": "DATA-17",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "WARN",
+      "rule": "结构库主表若缺失，必须记录为已知缺口且不影响 C1/C2",
+      "observed": {
+        "freeze_path": "processed/qm9s/structures/qm9s_structure_library.csv",
+        "freeze_path_exists": false,
+        "alternatives": {
+          "qm9s_atom_annotations.jsonl.gz": true,
+          "qm9s_bond_annotations.jsonl.gz": true,
+          "qm9s_functional_groups.jsonl.gz": true,
+          "build_structure_library_report.json": true
+        }
+      },
+      "reason": "结构库主表缺失；C1/C2 不依赖该表，C7 结构子群分析前必须恢复"
+    },
+    {
+      "id": "MODEL-01",
+      "category": "model",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "18 个 checkpoint 必须全部存在",
+      "observed": {
+        "n": 18,
+        "missing": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "MODEL-02",
+      "category": "model",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "18 个 checkpoint 字节级 SHA256 必须与 FREEZE 一致",
+      "observed": {
+        "n": 18,
+        "n_match": 18,
+        "mismatch": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "MODEL-03",
+      "category": "model",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "state_dict 键集合与形状必须与当前 SpectrumStructureModel 定义一致（静态检查）",
+      "observed": {
+        "n": 18,
+        "mismatch": [],
+        "example": {
+          "state_dict_keys": 76,
+          "static_keys_match": true,
+          "static_shapes_match": true
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "MODEL-04",
+      "category": "model",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "参数量必须区分 model.parameters() / state_dict 参数 / 含 buffer 总元素数",
+      "observed": {
+        "EXP-IR-001-FULL": {
+          "model_parameters": 1016110,
+          "state_dict_parameters": 1016110,
+          "state_dict_total_incl_buffers": 1018234,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-IR-001-SEED123": {
+          "model_parameters": 1016110,
+          "state_dict_parameters": 1016110,
+          "state_dict_total_incl_buffers": 1018234,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-IR-001-SEED2026": {
+          "model_parameters": 1016110,
+          "state_dict_parameters": 1016110,
+          "state_dict_total_incl_buffers": 1018234,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-RAMAN-001-FULL": {
+          "model_parameters": 1016110,
+          "state_dict_parameters": 1016110,
+          "state_dict_total_incl_buffers": 1018234,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-RAMAN-001-SEED123": {
+          "model_parameters": 1016110,
+          "state_dict_parameters": 1016110,
+          "state_dict_total_incl_buffers": 1018234,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-RAMAN-001-SEED2026": {
+          "model_parameters": 1016110,
+          "state_dict_parameters": 1016110,
+          "state_dict_total_incl_buffers": 1018234,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-UVVIS-001-FULL": {
+          "model_parameters": 1016110,
+          "state_dict_parameters": 1016110,
+          "state_dict_total_incl_buffers": 1018234,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-UVVIS-001-SEED123": {
+          "model_parameters": 1016110,
+          "state_dict_parameters": 1016110,
+          "state_dict_total_incl_buffers": 1018234,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-UVVIS-001-SEED2026": {
+          "model_parameters": 1016110,
+          "state_dict_parameters": 1016110,
+          "state_dict_total_incl_buffers": 1018234,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-IR-003-UVSPEC15-FULL": {
+          "model_parameters": 1016367,
+          "state_dict_parameters": 1016367,
+          "state_dict_total_incl_buffers": 1018491,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-IR-003-UVSPEC15-SEED123": {
+          "model_parameters": 1016367,
+          "state_dict_parameters": 1016367,
+          "state_dict_total_incl_buffers": 1018491,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-IR-003-UVSPEC15-SEED2026": {
+          "model_parameters": 1016367,
+          "state_dict_parameters": 1016367,
+          "state_dict_total_incl_buffers": 1018491,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-RAMAN-003-UVSPEC15-FULL": {
+          "model_parameters": 1016367,
+          "state_dict_parameters": 1016367,
+          "state_dict_total_incl_buffers": 1018491,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-RAMAN-003-UVSPEC15-SEED123": {
+          "model_parameters": 1016367,
+          "state_dict_parameters": 1016367,
+          "state_dict_total_incl_buffers": 1018491,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-RAMAN-003-UVSPEC15-SEED2026": {
+          "model_parameters": 1016367,
+          "state_dict_parameters": 1016367,
+          "state_dict_total_incl_buffers": 1018491,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-UVVIS-003-UVSPEC15-FULL": {
+          "model_parameters": 1016367,
+          "state_dict_parameters": 1016367,
+          "state_dict_total_incl_buffers": 1018491,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-UVVIS-003-UVSPEC15-SEED123": {
+          "model_parameters": 1016367,
+          "state_dict_parameters": 1016367,
+          "state_dict_total_incl_buffers": 1018491,
+          "buffers": 2124,
+          "consistent": true
+        },
+        "EXP-UVVIS-003-UVSPEC15-SEED2026": {
+          "model_parameters": 1016367,
+          "state_dict_parameters": 1016367,
+          "state_dict_total_incl_buffers": 1018491,
+          "buffers": 2124,
+          "consistent": true
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "MODEL-05",
+      "category": "model",
+      "stage": "C1",
+      "status": "NOT VERIFIED",
+      "rule": "必须实际执行 strict=True 加载（未执行前不得判定 PASS）",
+      "observed": {
+        "executed": false,
+        "deferred_to": "C1"
+      },
+      "reason": "C0-B 不执行模型加载与前向，本项留待 C1 验收"
+    },
+    {
+      "id": "MODEL-06",
+      "category": "model",
+      "stage": "C1",
+      "status": "NOT VERIFIED",
+      "rule": "必须实际执行 Embedding 前向提取（未执行前不得判定 PASS）",
+      "observed": {
+        "executed": false,
+        "deferred_to": "C1"
+      },
+      "reason": "C0-B 不执行前向，本项留待 C1 验收"
+    },
+    {
+      "id": "MODEL-07",
+      "category": "model",
+      "stage": "C1",
+      "status": "NOT VERIFIED",
+      "rule": "必须以冻结 Validation 概率做 Head Replay（max|Δ| ≤ 1e-6）",
+      "observed": {
+        "executed": false,
+        "deferred_to": "C1"
+      },
+      "reason": "C0-B 不执行推理，本项留待 C1 验收"
+    },
+    {
+      "id": "MODEL-08",
+      "category": "model",
+      "stage": "C0-B",
+      "status": "WARN",
+      "rule": "历史 config.json 必须存在且哈希匹配；缺失时只允许派生并登记来源",
+      "observed": {
+        "n_present": 12,
+        "missing": [
+          "EXP-IR-003-UVSPEC15-FULL",
+          "EXP-IR-003-UVSPEC15-SEED123",
+          "EXP-IR-003-UVSPEC15-SEED2026",
+          "EXP-RAMAN-003-UVSPEC15-FULL",
+          "EXP-RAMAN-003-UVSPEC15-SEED123",
+          "EXP-RAMAN-003-UVSPEC15-SEED2026"
+        ],
+        "hash_mismatch": [],
+        "history_note": "缺失的 config.json 在归档分支亦不存在；仅 checkpoint 内嵌 config 可用"
+      },
+      "reason": "历史 config.json 缺失，改用派生配置（见 derived_configs_manifest.json）"
+    },
+    {
+      "id": "MODEL-09",
+      "category": "model",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "派生配置必须落盘、可自校验，且明确标注 NOT_HISTORICAL",
+      "observed": {
+        "n_derived": 6,
+        "verified": true,
+        "entries": [
+          "EXP-IR-003-UVSPEC15-FULL",
+          "EXP-IR-003-UVSPEC15-SEED123",
+          "EXP-IR-003-UVSPEC15-SEED2026",
+          "EXP-RAMAN-003-UVSPEC15-FULL",
+          "EXP-RAMAN-003-UVSPEC15-SEED123",
+          "EXP-RAMAN-003-UVSPEC15-SEED2026"
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "MODEL-10",
+      "category": "model",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "18 个模型的 Validation 概率/row_index/labels 必须字节级匹配 FREEZE",
+      "observed": {
+        "n": 18,
+        "bad": [],
+        "n_match": 18
+      },
+      "reason": ""
+    },
+    {
+      "id": "MODEL-11",
+      "category": "model",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "54 个登记文本 side-car 必须 raw 或 EOL 归一化后匹配，且归档 blob 亦匹配",
+      "observed": {
+        "prediction_manifest": {
+          "match_kinds": {
+            "eol_normalized": 18
+          },
+          "bad": [],
+          "archive_blob_all_match": true
+        },
+        "threshold": {
+          "match_kinds": {
+            "eol_normalized": 18
+          },
+          "bad": [],
+          "archive_blob_all_match": true
+        },
+        "calibration_manifest": {
+          "match_kinds": {
+            "eol_normalized": 18
+          },
+          "bad": [],
+          "archive_blob_all_match": true
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "MODEL-12",
+      "category": "model",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "18 个 checkpoint 内的 label_names 必须与权威 JSON 完全一致",
+      "observed": {
+        "n": 18,
+        "mismatch": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "MODEL-13",
+      "category": "model",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "同一 Task 内 9 个模型的 Validation row_index/labels 必须逐元素相同",
+      "observed": {
+        "Shared14": {
+          "n_models": 9,
+          "row_index_identical": true,
+          "labels_identical": true,
+          "n_samples": 12981
+        },
+        "UVSPEC15": {
+          "n_models": 9,
+          "row_index_identical": true,
+          "labels_identical": true,
+          "n_samples": 12981
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "MODEL-14",
+      "category": "model",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "冻结 Validation 导出的 row_index 必须与 split 的 val 行逐元素一致",
+      "observed": {
+        "Shared14": {
+          "n_a": 12981,
+          "n_b": 12981,
+          "equal": true,
+          "sorted_equal": true
+        },
+        "UVSPEC15": {
+          "n_a": 12981,
+          "n_b": 12981,
+          "equal": true,
+          "sorted_equal": true
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "TEST-01",
+      "category": "test_boundary",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "本轮不得打开任何 Test 预测/分析文件",
+      "observed": {
+        "files_touched": 173,
+        "test_files": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "TEST-02",
+      "category": "test_boundary",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "本轮不得索引 split 的 test 键",
+      "observed": {
+        "split_keys_read": [
+          {
+            "file": "scaffold_split_80_10_10.npz",
+            "keys_read": [
+              "train",
+              "val"
+            ]
+          },
+          {
+            "file": "uvvis_scaffold_split_valid.npz",
+            "keys_read": [
+              "train",
+              "val"
+            ]
+          },
+          {
+            "file": "multimodal_complete_scaffold_split.npz",
+            "keys_read": [
+              "train",
+              "val"
+            ]
+          }
+        ],
+        "test_indexed": false
+      },
+      "reason": ""
+    },
+    {
+      "id": "TEST-03",
+      "category": "test_boundary",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "必须准确登记 R0 与 R1 的实际访问范围，禁止使用'未读取任何 Test 信息'的表述",
+      "observed": {
+        "definition": {
+          "A": "全库文件完整性、哈希、格式与样本身份检查（文件级，不产生性能结论）",
+          "B": "Test 样本的模型推理、性能分析、阈值拟合与模型选择"
+        },
+        "r0_actual_scope": {
+          "A": [
+            "三模态光谱与标签矩阵的全文件 SHA256",
+            "标签 dtype/形状与全矩阵 unique 取值（覆盖 test 行）",
+            "manifest 全库行身份（row_index 连续性 / qm9_number 唯一）",
+            "全库 canonical SMILES 重复分组（分组结果仅出现在 train/val 内）",
+            "split 行数统计（含 test=12981）"
+          ],
+          "B": [],
+          "statement": "C0-A 未执行任何 Test 推理、Test 性能计算、Test 阈值拟合或基于 Test 的模型/seed 选择；但确实读取了覆盖 test 行的全库标签取值与全库行统计，因此不能声称'未读取任何 Test 相关信息'。"
+        },
+        "r1_actual_scope": {
+          "A": [
+            "三模态光谱/标签/名称/manifest 的文件级哈希与身份检查"
+          ],
+          "B": [],
+          "restrictions": [
+            "标签统计仅使用 train+val 行（nontest 索引）",
+            "重复 SMILES 与 scaffold 分析仅限 train/val",
+            "split 只索引 train/val 键",
+            "未打开任何 runs/LINE-B-TEST-* 文件"
+          ]
+        },
+        "line_b_test_access": {
+          "source": "runs/LINE-B-MANIFESTS/test_access_log.json（归档）",
+          "n_entries": 18,
+          "classification": "exploratory/post-hoc",
+          "blind_claim": false
+        },
+        "rules_for_c1_c7": [
+          "不得索引 Test 光谱、标签、预测概率或性能数据用于任何实验决策",
+          "Test 只允许在 C8 按冻结协议导出一次",
+          "任何基于 Test 的模型/阈值/seed/子群选择均视为协议违规"
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "SELFTEST-01",
+      "category": "self_test",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "六类阻断场景必须全部按预期被识别",
+      "observed": {
+        "n_tests": 10,
+        "n_pass": 10,
+        "failed": []
+      },
+      "reason": ""
+    }
+  ],
+  "model_stage_legend": {
+    "stage1_file_exists": "文件存在性",
+    "stage2_hash": "字节级 SHA256 与 FREEZE 一致",
+    "stage3_static_structure": "state_dict 键与形状与当前源码一致（不加载）",
+    "stage4_strict_load": "C1 执行",
+    "stage5_embedding_forward": "C1 执行",
+    "stage6_head_replay": "C1 执行（max|AE| ≤ 1e-6）"
+  }
+}

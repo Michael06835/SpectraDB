@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S2026",
+  "task": "UVSPEC15",
+  "seed": 2026,
+  "config": "best_single",
+  "device": "frozen_probs",
+  "probs_sha256": "cb3dd1716fa72aee655f972a68d4dafcf779208443f8ecbe65b07eb0aef36a8c",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "667649ef7559844710200f749b971fc33728500cb2853ea6921058abb3c988b1"
+}

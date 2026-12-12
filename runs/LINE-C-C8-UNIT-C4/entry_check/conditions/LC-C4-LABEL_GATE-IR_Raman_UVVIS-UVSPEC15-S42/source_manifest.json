@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+  "task": "UVSPEC15",
+  "seed": 42,
+  "config": "label_gate",
+  "device": "cuda",
+  "probs_sha256": "cfae93d3a3b309081f963916b219472d63da4fb7e61b498d48ba8b85a9cef9a4",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "4109a6f91392b086ed0260ec21e0f5415e8d4369d9b216027a7eec838702f383"
+}

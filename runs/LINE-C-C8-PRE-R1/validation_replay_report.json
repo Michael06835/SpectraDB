@@ -1,0 +1,1633 @@
+{
+  "schema": "line-c/c8-pre-r1/validation-replay/v1",
+  "n": 180,
+  "worst_abs_diff": {
+    "diff": 5.036592483520508e-06,
+    "eid": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S42"
+  },
+  "seconds": 43.3,
+  "n_over_1e-6": 6,
+  "records": [
+    {
+      "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S123",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9586672512752651,
+      "macro_auroc": 0.9959800104790453,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "c472e37c6ff4e1650d1394f65ba6a96500e7a34f63174ce78f592992eb88ef36"
+    },
+    {
+      "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.956822230641298,
+      "macro_auroc": 0.9955892691076312,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "d9d3b1c6439c4060e035139e16da01b8704e2bafb50483278071c6605e82dbc0"
+    },
+    {
+      "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S42",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9685535562727823,
+      "macro_auroc": 0.9960463545422823,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "ed392163ddd0dfcd61c31f0f1b5ff66afa4196ee454f50ef82601035c10d9868"
+    },
+    {
+      "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9562224054093746,
+      "macro_auroc": 0.996339555795201,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "3978e1810fc091d641f5a9523537ace441fa604ab9569df4f79760af5ac7100c"
+    },
+    {
+      "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9558198484218833,
+      "macro_auroc": 0.9966916174370092,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "3bf3d745809f193bcdd47d03997c1e830c5f7309c72aa47c7c217ff748bcad2d"
+    },
+    {
+      "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9551561267214167,
+      "macro_auroc": 0.9959707002256555,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "be59743da3f36cf98df69c13f65b1ce86bae167f87836c32023625d8c45cfa76"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.978415788457904,
+      "macro_auroc": 0.9967103924271121,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "c1e919afd11985b48a0609acdd9833bccf4289f8ac24ae174def354d206cdc0f"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9735234585879189,
+      "macro_auroc": 0.9964924083684116,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "324bf35266cf9d1e25a9a8f0810b873f2bbd4378072317f373a7472ebc1e1332"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9784771096024972,
+      "macro_auroc": 0.9961116141989003,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "313c6e63cfeabd1da0b7e3a7c17a3ae93fc98480ed555bf8955fa3a26545bc59"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9681299411390856,
+      "macro_auroc": 0.9970494294433736,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "9722d447517b44b9d022f352a8e85ca5a12e787da5ef3b60ed30a3b92dba43b2"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9698612772426236,
+      "macro_auroc": 0.9974084659508493,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "54a7455f64861abc9b5f8b1c73110511e5fd6d474607ab97f8408992787204c3"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9699527362311104,
+      "macro_auroc": 0.9969018736679552,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "27f65cde10497d70a579f38c6fbf390f0375b2d2e98c9dfbb40df6773142a201"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9832435871817974,
+      "macro_auroc": 0.9974251274193694,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "14d568b345ff3a20cba1b9e3f0e450ff9e4e7f462b61b55e8ba3ff80e9255144"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9748802414797589,
+      "macro_auroc": 0.997288264001637,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "6407e07d663a24683e00bb6d01e3871c6e57d8a94caeab205f33809d2fd854ea"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9832870345729663,
+      "macro_auroc": 0.9968615066471328,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "06ddfc0e74d2bb2a0e9b646f325cd0b9c9566e9f19700f47bb3c1fe0744649d8"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9731119642587039,
+      "macro_auroc": 0.9974585291702689,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "fcc1535211af81691e4474dd3c59dcc78f29aeb80f06c030e927009c653b9292"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9741470779459945,
+      "macro_auroc": 0.9977938469308908,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "cc47c0cd6c65c84adf9f4a4c9e9a0e52f243ce8cee6ac3509e6c66af977ffaa9"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9743209740178422,
+      "macro_auroc": 0.997338948264695,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "bbd524885d5e90afccbbca01db696d6f3f8d4c7d650e103fd3c7334e77f75e1c"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9833030194733574,
+      "macro_auroc": 0.9976811264165342,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "77face8a67b2cf8693ac1cf0645152291a44656e390e866b669b5d6bab7b127c"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9798932446071101,
+      "macro_auroc": 0.997618537184451,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "c3603b3684f6f8d128d01b5be4696b03c4648e8bde689e097d0b6ed2d7c97182"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9788734711398368,
+      "macro_auroc": 0.996921970515939,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "3dab090744e505d82155ad5dd746e607f66d0248a6288602451e4c0d80230669"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9748329000091052,
+      "macro_auroc": 0.9978109167310287,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "6e3f0a0d84da780ea96d1f8f583cf5caeb76f32d23de0e5fbbbdd32b1fba3b2f"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9768674517953486,
+      "macro_auroc": 0.9978041601380814,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "8dce7da6129cf31cd569985ea68ecddcd296b586b35a0e787a7ab37a79d9ec5e"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9793132830995078,
+      "macro_auroc": 0.9982585620303933,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "313feeaed600f3a049b172500bde676b1ff14e640c74a64ceb0130b9b4c5ee6e"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9859441014697125,
+      "macro_auroc": 0.9981135794729077,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "4b6c213e87fb604be1c271f33f49b1dab3a24bc2c02f3d4cc8d94262cd29ec53"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9793664797573075,
+      "macro_auroc": 0.9980424825057302,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "9efe07d19c549e26d0d23220e86bf5cd78274613fc60d2155c1128b47bbeb790"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9861906213088995,
+      "macro_auroc": 0.9975376531495633,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "9d2ba3d82fcad4d5c5ee7f53b17ae3b748f82157c0bc64a153bc44de2aa90784"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9799512408739317,
+      "macro_auroc": 0.9981711300860017,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "71d0edd0d08594a05d3364c9bbf3c973cfeb6b2d0a48727b72a7a3a818736803"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9800463359119159,
+      "macro_auroc": 0.9982507611528267,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "f95c648c671fd98c98c5db6be3bbed7bd79c54ffb61c05b4d44eb716fa53057f"
+    },
+    {
+      "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9821879625320328,
+      "macro_auroc": 0.9985776884327243,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "af3ec930c896a831ce38b504b9b89555f544db8ad28dcf41acc415d28c9ac037"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_Raman-Shared14-S123",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9750196633891786,
+      "macro_auroc": 0.9961116855537685,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "4e5823c081c1999637f752ee13272ad808ef0a911bd98670afcec38f9b3c2fad"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_Raman-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9678006651865999,
+      "macro_auroc": 0.9962655514588884,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "7c975533ad2e200c140e9776d7ea250df5a66feb83c4cdcbee84d63547ccdb30"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_Raman-Shared14-S42",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9762546431046727,
+      "macro_auroc": 0.996425118991007,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "a56f89e7c6b4c8e2dd5dd8ddeb9b14d22f28e419d4fa47d907e9fa42c148f62a"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_Raman-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9714445599164816,
+      "macro_auroc": 0.9982039191668517,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "e0e28ebd65aeb92e9323bc869fea39ab549dadf6fccb6411b43acb6c5a99a08f"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_Raman-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9730403628613977,
+      "macro_auroc": 0.998289140069548,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "2a22c3a6767bb3cfd3b06144bd07bc8e7055514fb64b0002eccc84fd07d5c84b"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_Raman-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9748706489482022,
+      "macro_auroc": 0.9982048764205605,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "8cd1d95e369b4a25d12b22763f493b16097bdf2552068b93ac95e5f729f05b54"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9739497926026319,
+      "macro_auroc": 0.9950965499808702,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "c061a7dacefdc6ced00eebcfa64fabf2393aa0afc117b7368183041a1c3ac3f6"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9648421651769209,
+      "macro_auroc": 0.9956134122536213,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "e9b4babb130aadd876076e219f373050419cd7a98ef9914a05d2be62f998df28"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9724288765705016,
+      "macro_auroc": 0.9954199981628743,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "1c141bcde03928792073f3bf85e4e38a066b4eb64e068c9f124604202b2fe538"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9642959221932279,
+      "macro_auroc": 0.9955506505732574,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "45092647a821a943a94083dd9d6e94bc62ac3c95ece1619c1ffdc4d6030c91f5"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9667585542654468,
+      "macro_auroc": 0.9969251560714792,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "7a7ea5b97485da3ebd2deec7578cd5445dd54c734dbe925647cefea6ec1ca000"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9680833079882003,
+      "macro_auroc": 0.9966503623627064,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "e60fb5adecf6dfb86139e8a75b7a75efe59d1962a573dc3391b4fdda27612509"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9414523929111855,
+      "macro_auroc": 0.9909770757090539,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "218d001c3c103c81c512ae3d499ffeb8fa68f59668e66c5a0f14375d5bf6c47d"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9468197822390101,
+      "macro_auroc": 0.9920245511227836,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "59d9c94c8305a11b3a94740900f060f132c1b58c8e74198eeb67a1bdc70bda4b"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9532979598537713,
+      "macro_auroc": 0.9923739935570401,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "370e99dfff4ea6a4493d61d25cb8f322f743b44fdee5aea4b36abbf1b9b41771"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9119668154087562,
+      "macro_auroc": 0.9873865638459527,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "586d2cfa9cf6c3174dabc5f7f7568595a12262a64de9a9aec7cccad395b16cc7"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9286816352695965,
+      "macro_auroc": 0.9918910113029358,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "2924115fb4001826c5096e4707b8cf448b4286154493068560f87d523537486c"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-IR_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9262670143333902,
+      "macro_auroc": 0.9913417108805436,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "34ff9f4fbc8a037d057f42ce96a362bef89f3807e23d5cda315e38fbfa1f3d06"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9428633653994707,
+      "macro_auroc": 0.9849604201156862,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "bdf6105e7bf5f6f55c10be5ec00855e0f971b6f0f1a5f6628c9d381ffefdfb7f"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9172963187058939,
+      "macro_auroc": 0.9851098828597474,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "9c14bb654354a798a8fd18f3ad011f337dce442add9ef2a698848650d063d479"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9200038835888361,
+      "macro_auroc": 0.9832260828229412,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "258895511f98ca7c537b79931375d16ba8625e9a36defbdffc3162409cba6471"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.932138393110364,
+      "macro_auroc": 0.9899269706244257,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "219407e3eeace365237015e4b84ef4fd3b056d24ab25c867c88bd91cd0513c2e"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9387868663198724,
+      "macro_auroc": 0.9933016840161641,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "12d8f0265be31bb682f70dec2c241475d1259249b330c7fd2835158531865fa9"
+    },
+    {
+      "experiment_id": "LC-C2-PROBAVG-Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9337954679784628,
+      "macro_auroc": 0.9917915105450957,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "6bc96bda8ee477daa02e0feeb9385b70b8bb4cf04a60bea5d0ead3fbadd3e598"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-IR-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9470055404922234,
+      "macro_auroc": 0.9950594380334731,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "a8160f29acb6956955e09afad8b3fd407783faa3eb83103ddffc77f4973d5c45"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-IR-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9515659748208493,
+      "macro_auroc": 0.9944983691283221,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "454061b17e1921adf850eb67371a9e7ca90d11352530f79cbf0c0022cb83af67"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-IR-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9537791996716874,
+      "macro_auroc": 0.9953481482390166,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "5ab81839c0efbdd8330c79cc638fcc7ed7570edf8756a83afeec586471a0b3ab"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-IR-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9301064221866961,
+      "macro_auroc": 0.9936909038047015,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "235d67aba21d0af5a987e2df5da5574bfe133267aa4454f212afe68b07664ff9"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-IR-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9356710422043303,
+      "macro_auroc": 0.9940121149481037,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "1a5523af4a61fd72d519e45dad7b6945af81a52cdbdb4ef1a14af584e029be7d"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-IR-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9366519234066446,
+      "macro_auroc": 0.994674789749894,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "4b21e2be503a5b75686beaec96a01bfca2088140467b85db887ffb2a63c5ae86"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-Raman-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9457327039251101,
+      "macro_auroc": 0.988511504290439,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "c3996445909fd43a59a13cca276c4a24d136b369227a0ba25e3ec6c0ad1448a7"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-Raman-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9420876712143017,
+      "macro_auroc": 0.9897407419180141,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "cea2613f698d2c64e53c84b44ba1daaaac07ca2f9ed8a184836820ad8bd93b8b"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-Raman-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9377626379177977,
+      "macro_auroc": 0.98805709613798,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "7f79001336396b2d010b41c9a411029bd94b995d649735515fa55a91117613c5"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-Raman-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9412485953702756,
+      "macro_auroc": 0.9930815450297019,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "bea3be057a4292eaeb490a48469118abbdc683111ef906e1c68f80ecb1fb80f6"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-Raman-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9432326360326296,
+      "macro_auroc": 0.9943976614878737,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "52e56d3fdb8ebd07852583c2f6f38ae704d28e360742f19286324f5e051cd8d5"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-Raman-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9439738029849949,
+      "macro_auroc": 0.9921833592052361,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "1ab6b1cf212b103d29b80f798086f86141a2c93b4ba2c22a5139899cc3abe0d7"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.5249974677474281,
+      "macro_auroc": 0.8498281874233895,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "016b7ec9287b6cf069c147086e1b3f5e9344e4eef64919402092b5854076db97"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.5199993827593169,
+      "macro_auroc": 0.8516979502110772,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "d214c0617c81c313dd72bbe18e864e5026fcc177b95dcc5a8671a676cef158dc"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.5251131406720487,
+      "macro_auroc": 0.8536402958587258,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "b4cb7c4f9f1edc74c87352b75b70c71b1de44c178336fdc28e169c0c532b08c2"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.5304546941649723,
+      "macro_auroc": 0.9249260286901532,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "8df6249e68f99f0155cd02d6971b96da73fd7db851fc01beb5a06764c5364311"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.5594442043698022,
+      "macro_auroc": 0.9262988363008406,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "344be678176e75fe0b5511205fd74c21b3443eeeb41c4c0f83b3193bbc5b26f9"
+    },
+    {
+      "experiment_id": "LC-C2-SINGLE_HEAD-UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.5456325911967824,
+      "macro_auroc": 0.9279996386541123,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "3647371986203b88fd629de59d8f0ea905fa96fb9383cb7e03ccb2872e0fdb70"
+    },
+    {
+      "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9794489632958067,
+      "macro_auroc": 0.9976321666011113,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "cf7c12c7d41d04b960622878aadbe6a4811100082e2af5deada2a4fcccbf03f7"
+    },
+    {
+      "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9739357417242707,
+      "macro_auroc": 0.9951021617397161,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "25a1e24ffc0c08e4ca5f3c137072e6e5a3087b51a49f6eafd9bc868768e37567"
+    },
+    {
+      "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9756868566236448,
+      "macro_auroc": 0.9966711231116635,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "0705db93e96b596298fe5777584cd43bfc9f0d6a1169d1ad4ab0050213956b14"
+    },
+    {
+      "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9709120747700278,
+      "macro_auroc": 0.9979193693207647,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "d32cb46d945ecf16e1a831bc251facd386b2f7ac8f902dc65e6f6f2e594b8066"
+    },
+    {
+      "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9732269208422516,
+      "macro_auroc": 0.9976500188849325,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "3b6dbca7c798504ac011f7b0daa2f443ec7c98b106e315a6aa9ab4b5c8e6eada"
+    },
+    {
+      "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9701770631214349,
+      "macro_auroc": 0.9973660309584443,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "b0fdac9c753925e541f8d51c5bf1c94aa31c233a829d98cfee2171075a60ffc2"
+    },
+    {
+      "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.958853986612777,
+      "macro_auroc": 0.9903111762100386,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "9c72c6c9e864165e0c56625201c3e984eee2b056fb47a3efcd4d0ebe595bb327"
+    },
+    {
+      "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9746167775432442,
+      "macro_auroc": 0.9973124813652602,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "e968f1b13c4bcdc54ea8ca187a05088893785f74d9edae0130343b8656e86a98"
+    },
+    {
+      "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9780036625262184,
+      "macro_auroc": 0.9972396532235625,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "e7b27238dc2a1c12aca67a0cc1202637948fd13ca83685dcd37476eea133ee3f"
+    },
+    {
+      "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9630598705401024,
+      "macro_auroc": 0.9962567144270538,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "cd094e4dd11f883764742d01648af9495142e4282001ae5a7c30ad2cc7f1579e"
+    },
+    {
+      "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9678762746013863,
+      "macro_auroc": 0.9975233761471263,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "ad5b9f948e5be8ed5acf55c214961feee1394b890aaa540fba588a250aa0e32d"
+    },
+    {
+      "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9741382027237537,
+      "macro_auroc": 0.996902135220235,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "124fc3ead484c564a910d0dda3e433e86a4d6851c0921044d761aef099734bfb"
+    },
+    {
+      "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9831902508211555,
+      "macro_auroc": 0.9981899677620644,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "544182c123011b1fde73ae7592e93bc046c519ef590d9e023208f932a517eed9"
+    },
+    {
+      "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9787715729518908,
+      "macro_auroc": 0.9977859061095957,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "6067ae88170b9b10daa5609e254c80967c812604c620c53c412184f3fb7a8174"
+    },
+    {
+      "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9788832410451891,
+      "macro_auroc": 0.9974698714278615,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "dff2d82848d30ba68a812520cd92af52be1db1640f2d050902d6ecd09ddc4f70"
+    },
+    {
+      "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9748163957412287,
+      "macro_auroc": 0.9978493758299045,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "e8329737a4ccdac9d067e9cda22d6a6d9463e65706bb913291c91c0b72658726"
+    },
+    {
+      "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9771218175925065,
+      "macro_auroc": 0.9978644941522533,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "9986e4f556b44136708fdcb2c8431816d38d07ee6a5a8da8502cd361ed06bbb2"
+    },
+    {
+      "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9775225156610202,
+      "macro_auroc": 0.9982018636073885,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "bbab5882c40d39f3fd5a1f7b64e9a6e1bf74dc096348f48112201eefb2008a06"
+    },
+    {
+      "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9844514393466012,
+      "macro_auroc": 0.9965983603369358,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "578dca292b900ecca26d0b3458dadf8fce9dcbe5492c47c51c08e9d955cde2c2"
+    },
+    {
+      "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9735356224972087,
+      "macro_auroc": 0.9922786951855521,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "8f6ffac091d1e82b7ca450a83ae57e0973b26c1bfeedd641a861a91e96eb787f"
+    },
+    {
+      "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.982440078272318,
+      "macro_auroc": 0.9964309739356144,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "35311c351f486672f11014ef003434a8097d2445e3e8f83795c15fb31ae191eb"
+    },
+    {
+      "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9644633981400286,
+      "macro_auroc": 0.9950290383624768,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "ace94425989ce82e7dd851d615906c3a82685ba3fda7829c1aa9710fde42dd4b"
+    },
+    {
+      "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9657808702359251,
+      "macro_auroc": 0.994800583002261,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "d7c1ccde9b56c5a0fe5dd0b255590343547c35aa4927226e05e34b3748a5a0c7"
+    },
+    {
+      "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9671451809089356,
+      "macro_auroc": 0.9947591995260188,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "c80879d9dd68a0bf7894b501fd4a0909ccf66ba47c7a19c2514c428f96925537"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9861899880259328,
+      "macro_auroc": 0.9968828721174374,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "a46877787a1f0b488b6475ac4ac3c433d018169a8a4ade0203bc651837d79cd4"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9798931898260176,
+      "macro_auroc": 0.9970341803795036,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "6211a5795a4179125858d973c85a310c8882572e00878a5fad0ac19d4c5704bf"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9775029662446386,
+      "macro_auroc": 0.9960489215296728,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "a849c28cfa06d8fd29c110b99d51aafc1eddd28ecdd039817cf47a73f7ae6a93"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9647110825603719,
+      "macro_auroc": 0.9937515665719563,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "711a6020d130b52b67ff1fc423b384004f402b8c1ba780cc48fd9d70f20d130a"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9555718621609698,
+      "macro_auroc": 0.9878462624811148,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "0143d93b3455235906074c25d612d789467166ab38c1973dcc46c0dd449981b5"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9666137270875633,
+      "macro_auroc": 0.9948468529076938,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "e00556b5cbe2e8203fc08d283a31f6acfce92f90ccbb959c0d55a39045c33184"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S123",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9856992944500484,
+      "macro_auroc": 0.996770534132188,
+      "max_abs_diff_vs_history": 4.172325134277344e-06,
+      "probs_sha256": "ea8f602fac0ea2fa0dc0ed40d606cf6a5470f6506c64bb429e8b1209ee1c4138"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.97666746610049,
+      "macro_auroc": 0.9968198825664618,
+      "max_abs_diff_vs_history": 2.8014183044433594e-06,
+      "probs_sha256": "15e7630564aff4376ed2cd8b7a93a7f1aeca240ff6ccda895e9ac9b6056649cb"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S42",
+      "task": "Shared14",
+      "kind": "evaluation",
+      "macro_ap": 0.9762191055542406,
+      "macro_auroc": 0.9960460859038907,
+      "max_abs_diff_vs_history": 2.9206275939941406e-06,
+      "probs_sha256": "6451bc76d2b76376dc1f1eac782038f746ab36374c20c9502b3551ce5a8091fb"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9633357395093929,
+      "macro_auroc": 0.9931338697397233,
+      "max_abs_diff_vs_history": 3.0994415283203125e-06,
+      "probs_sha256": "643ed37336e08242cb22b653ada83f7eee433637637949b69ca8d9f0f1ea8cb3"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9546212564349538,
+      "macro_auroc": 0.9876291709458435,
+      "max_abs_diff_vs_history": 2.0563602447509766e-06,
+      "probs_sha256": "73c32fe3bfa0b0caa2edd34c9e21bb1bc7061023d5600a0169598657858e5366"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "evaluation",
+      "macro_ap": 0.9640191211063878,
+      "macro_auroc": 0.9942589538081177,
+      "max_abs_diff_vs_history": 5.036592483520508e-06,
+      "probs_sha256": "450bfd435586f28d661fd9560b1af5f98a917c992b3017954a302c062379cb4e"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9870834141358283,
+      "macro_auroc": 0.996790592803701,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "6126da5ec8f36888d65b7b9ec24b1a0c4de353bf9c2edc2e65e28ed0e329a9b7"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9766141270194453,
+      "macro_auroc": 0.9938122208177947,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "6e754c6a08f20e5f8c15d777f72dcadf61b70045c197e0c7f36229a43115a84a"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9776596450049871,
+      "macro_auroc": 0.9971420722953123,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "80ca092d0ca09035a18b5d9a86a580f4632c8a05b3fcc82b7df5dee128799a62"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9610255043096848,
+      "macro_auroc": 0.9928753494251398,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "81ee04166d427ea3a62f757b6c407fee3f0a44ac187b2b9881c982ea42fd2a4b"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9625743284716654,
+      "macro_auroc": 0.9916390958895395,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "9547d8c54ef6dcc86579e85927af8429203f662c5ba2442be93da3c06958e052"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9674517133897312,
+      "macro_auroc": 0.9951191472706742,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "c4cc39b0c300e88d8ecce754b8b6d17364ba74013a81e5a6559e4edccc0ebaff"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9874841665619112,
+      "macro_auroc": 0.9970195395154537,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "737a552e6ea2399c98315b69adc4a18f02320c7137e00e09a8a3c3eba8e0e3cf"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9719121217000816,
+      "macro_auroc": 0.9911302364907811,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "7212f3c1f950df6f6b1281099bb9dd2ad7397df345ae12d28836b945246cc501"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9795450167060783,
+      "macro_auroc": 0.9973961427925507,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "a8d3ab8cdb899b022dcf6166076a1b5e203d0c3ef9620c25846efea6209b1601"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9622990410529206,
+      "macro_auroc": 0.9943032374648165,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "86cc7118f30f50a673a83a2c0ef0978fec64a850ce9889f2045025943e8babbb"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.96277900245925,
+      "macro_auroc": 0.9920377958748635,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "306acf054cc689116d1c85283eba24633cb2296ea6e3f80907ae4e074d7b698a"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9637819932626815,
+      "macro_auroc": 0.9942808007505205,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "53e464958a2be9f0e9f863e36a952275f27ba2b4a73ccfc0aea20e7852edbb75"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9773409560084502,
+      "macro_auroc": 0.9951732297217036,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "2879b02de448ccde08621b5171e62c05b10123827076ff7681fca170d9e62374"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9756920257696162,
+      "macro_auroc": 0.9970410241184521,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "4700b3189b15fef61f5795cacd32ff9d990027ae72fa228b7dd5c4aeb86471a8"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9734799290398491,
+      "macro_auroc": 0.9971507097026062,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "b7fddaacd9b63657432f8aceea798a0126167610252579c711f999a9c7143011"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9616286170289012,
+      "macro_auroc": 0.9965852652611442,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "6b01f4308c931b0dbb3117cb8858d6926aa0b447043509bf00c76d919b987b15"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.967446279498651,
+      "macro_auroc": 0.9971004697131357,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "12be5f67060a5462fceb1c70fd195ff0fa7aa2a924d60e6b646399b8f90cbd73"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9743649572443402,
+      "macro_auroc": 0.9970154904674847,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "5ab826d4f22ce67f9925759a54ee08733d2fb3af32191d5c8503a3adc761358d"
+    },
+    {
+      "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9744204848802768,
+      "macro_auroc": 0.9947813259189928,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "3e8aece72a25395da3edb7bdfac77a7d3244ab0ecaa6e1add81557668f1fbc15"
+    },
+    {
+      "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9736948523156886,
+      "macro_auroc": 0.9946906368619314,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "a66e0ae89a379dca43b394964dd773581bbcf6394c2fd0b068ac7cdd422a9e31"
+    },
+    {
+      "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9762961393802946,
+      "macro_auroc": 0.9956961229070102,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "30e831ebe7e297d3416c79f1d4441348c8818a7d0931c3c4a8ad976590436dfe"
+    },
+    {
+      "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9577246543079496,
+      "macro_auroc": 0.9918725549765685,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "472e9fd6fe8e1b9e82973e18c093ba7b28c60b5713e3d5223869c5dd2e315f4a"
+    },
+    {
+      "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9653860623308648,
+      "macro_auroc": 0.9946605178320062,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "428860cd340f609a990fab034900c2e6a66b270db4a40a86eb534815782e601b"
+    },
+    {
+      "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9605878647327392,
+      "macro_auroc": 0.9936522022023746,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "f5e9c5011369b48f4ad4273681db4dc0ec9362ecc34663c9d0782bedaf0bf19a"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9861899880259328,
+      "macro_auroc": 0.9968828721174374,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "a46877787a1f0b488b6475ac4ac3c433d018169a8a4ade0203bc651837d79cd4"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9798931898260176,
+      "macro_auroc": 0.9970341803795036,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "6211a5795a4179125858d973c85a310c8882572e00878a5fad0ac19d4c5704bf"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9775029662446386,
+      "macro_auroc": 0.9960489215296728,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "a849c28cfa06d8fd29c110b99d51aafc1eddd28ecdd039817cf47a73f7ae6a93"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9647110825603719,
+      "macro_auroc": 0.9937515665719563,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "711a6020d130b52b67ff1fc423b384004f402b8c1ba780cc48fd9d70f20d130a"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9555718621609698,
+      "macro_auroc": 0.9878462624811148,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "0143d93b3455235906074c25d612d789467166ab38c1973dcc46c0dd449981b5"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9666137270875633,
+      "macro_auroc": 0.9948468529076938,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "e00556b5cbe2e8203fc08d283a31f6acfce92f90ccbb959c0d55a39045c33184"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9843431372589374,
+      "macro_auroc": 0.9964137872595555,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "f6d5f733a2a7c14ecad75baecae88997626c0907e1d71885196245224813d119"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9812425105439067,
+      "macro_auroc": 0.9933149401786511,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "7d3a076ba4129ae4970beb0dc9fc3a4a8c752897937997414cfe3a286c1ab99b"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9808717337451119,
+      "macro_auroc": 0.9975164137337119,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "51ba4cce0e0be022fb6451a5ad7db656a7450b93d38d3b6fee4c5fe63a386756"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9567904892259069,
+      "macro_auroc": 0.9927559430555558,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "0235bb2e10805628b834491c209e5d1ca2d93c07375ec0c9be62c91fffc55cf0"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9569558002882691,
+      "macro_auroc": 0.9900124302032427,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "2c0a6d0f89ac00e1baf6ee177f675644f42dcf1d69baceff9b38d6aee3577e0e"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9681790385239094,
+      "macro_auroc": 0.9926085075697794,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "745760ccab219d8823d2dde479775117a5888c01f49d6d6dbbe8ae6426b40d5f"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9859441014697125,
+      "macro_auroc": 0.9981135794729077,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "4b6c213e87fb604be1c271f33f49b1dab3a24bc2c02f3d4cc8d94262cd29ec53"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9793664797573075,
+      "macro_auroc": 0.9980424825057302,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "9efe07d19c549e26d0d23220e86bf5cd78274613fc60d2155c1128b47bbeb790"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9861906213088995,
+      "macro_auroc": 0.9975376531495633,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "9d2ba3d82fcad4d5c5ee7f53b17ae3b748f82157c0bc64a153bc44de2aa90784"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9799512408739317,
+      "macro_auroc": 0.9981711300860017,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "71d0edd0d08594a05d3364c9bbf3c973cfeb6b2d0a48727b72a7a3a818736803"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9800463359119159,
+      "macro_auroc": 0.9982507611528267,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "f95c648c671fd98c98c5db6be3bbed7bd79c54ffb61c05b4d44eb716fa53057f"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9821879625320328,
+      "macro_auroc": 0.9985776884327243,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "af3ec930c896a831ce38b504b9b89555f544db8ad28dcf41acc415d28c9ac037"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9853542407190395,
+      "macro_auroc": 0.9983447456251139,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "958f81ce7839b479d1c5f6729d156a86a9ff64acb06c22748ada75598ca5d28c"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9800896601633655,
+      "macro_auroc": 0.9981956727917997,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "1380a9ac60a26ba91ac3f8f0da1089ca41d29c9d7024e278beb6448afb9e0bd7"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9859031124150119,
+      "macro_auroc": 0.997860389608552,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "55abfcba812ea650ef8987cf7050356c4fadfd3ceb58ec0dfe9c43477ec9b81b"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.980959025864818,
+      "macro_auroc": 0.9985892220227139,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "f86c7e525ffbf718c9c09f23cb5e20b7fc135d3e29674f210825f359543b18a3"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9812163006524021,
+      "macro_auroc": 0.9985740037218324,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "5a87f0455b65886f7b30dfaed08100b5b87214588cd91126e8fab876e60dbc65"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9828856401317679,
+      "macro_auroc": 0.9988452078797173,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "686728928a4c1b863f56ff4b54210051913898df3c1c8d315a9481aa96e761b0"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9869220931559585,
+      "macro_auroc": 0.9984673012317985,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "c6708cafca1e0efb0c94b359d90b25d8d403e4f11db880147ec2c8b33544eacc"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9782448756854506,
+      "macro_auroc": 0.9984348619255997,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "530ac6c32e56941973b396ef15dc18f152d8db9e94cbd07f5779a06e70d250d9"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9869544377009556,
+      "macro_auroc": 0.9978881240050556,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "84a8df875f2944b8f01282b9d4735b34262196c2b4cca4f39a094d57333311a3"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9808422974143355,
+      "macro_auroc": 0.9987354946737702,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "4bb26c53432838202794957194f94ec48eaaf3d26b5d493debc72462470f212d"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9809199872544113,
+      "macro_auroc": 0.9986844923976924,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "de6c40a605b87e6a137132b968da845445fa25dc818e027c79de87d7a6f32f98"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.982995209994175,
+      "macro_auroc": 0.99887034058805,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "843e519653fa7c41e16385ab50ebea882dea3aea81937ee6f5b80ff757c7d56a"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9837314497495377,
+      "macro_auroc": 0.998339915523692,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "491db2fc30782b52417c1a50c21f2ed2be72aa4a4e5bc2455093c91b7ac3a917"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9821526234611481,
+      "macro_auroc": 0.9984177212054058,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "9eab99fc1172f14766c957e60108a921222e338441772ff368d6835d2e5c88a7"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9863796982861246,
+      "macro_auroc": 0.9978296133327668,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "c34483428e38aa1205a3983c1de3360c57496db3c359223e40ab93f5b24d0205"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9800597427594819,
+      "macro_auroc": 0.9987351199318574,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "2b60cfb872cc66a96fe6b78030921be0685f10255d32e5681f5c555ce6f07170"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9810299197548734,
+      "macro_auroc": 0.9987704062201359,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "b5465cc7fd82e75364a6f9e403293b67a359973c69a0af6c40f74ab20a28afdb"
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9826556138560428,
+      "macro_auroc": 0.9988747969446214,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "e81054e5c3bc6bf10aafefda548235f705f5a05fa03ae5923090bd4acf6c5a44"
+    },
+    {
+      "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9829003040535937,
+      "macro_auroc": 0.9982691097281995,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "a771f86655ccc0b1af23acb292cefcd24df09e99379e33e016b9ab8a4a04ef44"
+    },
+    {
+      "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9783647438650659,
+      "macro_auroc": 0.9979408938738645,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "4dc53e8aadd909ac8216c15fd9b26c826e30c8fdc220f8dd849485d3322c959a"
+    },
+    {
+      "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.985007540978018,
+      "macro_auroc": 0.9976999864749921,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "69bb367fac94e91ac1383babc90781afbdc8c18e387a290a956f9ee0d135afd4"
+    },
+    {
+      "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9793552210237615,
+      "macro_auroc": 0.998270466700168,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "08a470c4d0927621e2961cba2234b981fd62868a9d82913f1d28a8a8127f6b33"
+    },
+    {
+      "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9796725362444944,
+      "macro_auroc": 0.9984817741877333,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "6c37df8175332d182d02d0495027442a3f9647d5c3f111afab05db62114ea161"
+    },
+    {
+      "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9810042493048791,
+      "macro_auroc": 0.9984518441640146,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "8b18f79f84e4f871c8a63bd7ce7113b45297d14ffe508d643740b97f8a9ea4f3"
+    },
+    {
+      "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S123",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9855681562039182,
+      "macro_auroc": 0.9981237739674155,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "7c4e075d2b88d9c9de738898d7802a11b7bd379da3b4564b1ad4f8df7b29cb99"
+    },
+    {
+      "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S2026",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9792058227124344,
+      "macro_auroc": 0.9978240567076158,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "f33ca1d6e305a476a0adb435b2a92fa0596ee67e3494bf969c4ca6ee7850ecee"
+    },
+    {
+      "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S42",
+      "task": "Shared14",
+      "kind": "trained",
+      "macro_ap": 0.9842133535479,
+      "macro_auroc": 0.9975407221394201,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "94b368cd1ddcf5fa59840f36a6671e5a0613a33215cc0dfed979f9954e07009e"
+    },
+    {
+      "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9780731127562766,
+      "macro_auroc": 0.9983753151826323,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "47c41654294027c894d2e5ec29037902d82257013f83edaef87ba4c9053cf360"
+    },
+    {
+      "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9789510062652175,
+      "macro_auroc": 0.9978738179126414,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "bdbb0c89a03af288679c07aee7cc899aeaba7b3b9361833730d79e085c64309f"
+    },
+    {
+      "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "kind": "trained",
+      "macro_ap": 0.9790172317254188,
+      "macro_auroc": 0.9984177286437901,
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "350fbd5ef7fc3f706f0c9597ff774be6458b339a37e46dd46954256678b7f9a0"
+    }
+  ],
+  "note": "180 条件真实 Validation 回放；与历史预测对照"
+}

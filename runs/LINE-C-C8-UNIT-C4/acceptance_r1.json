@@ -1,0 +1,22 @@
+{
+  "schema": "line-c/c8/unit-c4-r1/acceptance/v1",
+  "dependency_manifest": {
+    "total": 564,
+    "verified": 535,
+    "trusted": 20,
+    "blocked": 3,
+    "missing": 6
+  },
+  "entry_check": {
+    "n_main": 180,
+    "n_aux": 36,
+    "n_gate": 72,
+    "n_encoders": 18,
+    "rows": 24
+  },
+  "entry_state": "PREDICTIONS_COMPLETE",
+  "real_entry_refused": true,
+  "real_entry_reason": "freeze schema or status is not FROZEN",
+  "candidate_status": "CANDIDATE_PENDING_INDEPENDENT_REVIEW",
+  "status": "PASS_WITH_BLOCKERS"
+}

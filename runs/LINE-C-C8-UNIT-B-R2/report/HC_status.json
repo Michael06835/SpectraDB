@@ -1,0 +1,592 @@
+{
+  "Shared14": {
+    "HC1": {
+      "status": "PROVISIONAL_SUPPORTED",
+      "evidence": [
+        {
+          "contrast": "linear3-best",
+          "point": 0.0191226083483922,
+          "ci": [
+            0.0088391529673526,
+            0.0510063305172053
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "mlp3-best",
+          "point": 0.0224860547821914,
+          "ci": [
+            0.0113232621755692,
+            0.066770294305577
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "sample-best",
+          "point": 0.0091437961642981,
+          "ci": [
+            -0.0022279058292797,
+            0.0550745068852514
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_INSUFFICIENT"
+        },
+        {
+          "contrast": "label-best",
+          "point": 0.0187947006422605,
+          "ci": [
+            0.0074490310918192,
+            0.0495863653822848
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "chem-best",
+          "point": 0.0198477019690812,
+          "ci": [
+            0.0086137060372427,
+            0.0635554193600645
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "avg3-best",
+          "point": 0.0090592653869028,
+          "ci": [
+            0.0017818249005748,
+            0.0225814287451489
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        }
+      ]
+    },
+    "HC2": [
+      {
+        "contrast": "mlp3-mlp2",
+        "point": 0.0031438224385383,
+        "ci": [
+          0.0008885089339741,
+          0.0055357667314208
+        ],
+        "n_valid": 1963,
+        "B": 2000,
+        "status": "PROVISIONAL_SUPPORTED"
+      },
+      {
+        "contrast": "linear3-linear2",
+        "point": 0.003664835528734,
+        "ci": [
+          0.0008878801469796,
+          0.0093184247697168
+        ],
+        "n_valid": 1963,
+        "B": 2000,
+        "status": "PROVISIONAL_SUPPORTED"
+      },
+      {
+        "contrast": "avg3-avg2",
+        "point": -0.0026180457767989,
+        "ci": [
+          -0.0082068778981388,
+          -0.0009689180624532
+        ],
+        "n_valid": 1963,
+        "B": 2000,
+        "status": "PROVISIONAL_NOT_SUPPORTED"
+      }
+    ],
+    "HC3": {
+      "status": "NO_OBSERVED_ADVANTAGE",
+      "evidence": [
+        {
+          "contrast": "sample-static",
+          "point": -0.0097902127119985,
+          "ci": [
+            -0.0150177680387826,
+            -0.0068864194902745
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_NOT_SUPPORTED"
+        },
+        {
+          "contrast": "label-sample",
+          "point": 0.0096509044779623,
+          "ci": [
+            -0.0054642208741626,
+            0.0161222708532745
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_INSUFFICIENT"
+        },
+        {
+          "contrast": "sample-capacity",
+          "point": -0.0115993874048127,
+          "ci": [
+            -0.0176561832846138,
+            -0.0002451852410458
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_NOT_SUPPORTED"
+        }
+      ]
+    },
+    "HC4": {
+      "status": "PARTIAL_EVIDENCE",
+      "evidence": [
+        {
+          "contrast": "chem-matched",
+          "point": 0.0007429859787759,
+          "ci": [
+            -0.0006646120328654,
+            0.0024799916977797
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_INSUFFICIENT"
+        },
+        {
+          "contrast": "chem-perm_infer",
+          "point": 0.0016667579079775,
+          "ci": [
+            0.0001517292492079,
+            0.0028671291821358
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "chem-perm_train",
+          "point": 0.0015482797095056,
+          "ci": [
+            -0.0002062530095787,
+            0.0037540452475126
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_INSUFFICIENT"
+        }
+      ]
+    },
+    "HC5": {
+      "status": "DESCRIPTIVE",
+      "per_seed": [
+        {
+          "task": "Shared14",
+          "seed": 42,
+          "n_labels": 14,
+          "pearson_ir": 0.3941348567907189,
+          "pearson_uv": 0.0103314327475656
+        },
+        {
+          "task": "Shared14",
+          "seed": 123,
+          "n_labels": 14,
+          "pearson_ir": 0.267080655018322,
+          "pearson_uv": -0.0203418420307667
+        },
+        {
+          "task": "Shared14",
+          "seed": 2026,
+          "n_labels": 14,
+          "pearson_ir": -0.1166440823370081,
+          "pearson_uv": -0.0765533620478478
+        }
+      ],
+      "note": "Gate weights are not causal attribution or XAI."
+    },
+    "HC6": {
+      "status": "NOT_APPLICABLE",
+      "evidence": [
+        {
+          "contrast": "mlp3-mlp2",
+          "point": 0.0031438224385383,
+          "ci": [
+            0.0008885089339741,
+            0.0055357667314208
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "delta_chem",
+          "point": 0.0063915558401094,
+          "ci": [
+            0.0004282254263466,
+            0.0107084641183477
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "delta_mitigation",
+          "point": 0.0032477334015711,
+          "ci": [
+            -0.0009121298956384,
+            0.0061180963354694
+          ],
+          "n_valid": 1963,
+          "B": 2000,
+          "status": "PROVISIONAL_INSUFFICIENT"
+        }
+      ]
+    },
+    "C6_AUX": [
+      {
+        "contrast": "aux01-aux0",
+        "point": -5.139641283406308e-05,
+        "ci": [
+          -0.0013100863149797,
+          0.0010715063983424
+        ],
+        "n_valid": 1963,
+        "B": 2000,
+        "status": "PROVISIONAL_INSUFFICIENT"
+      },
+      {
+        "contrast": "aux03-aux0",
+        "point": 0.000206734668815,
+        "ci": [
+          -0.0115472209213789,
+          0.0016536762258425
+        ],
+        "n_valid": 1963,
+        "B": 2000,
+        "status": "PROVISIONAL_INSUFFICIENT"
+      },
+      {
+        "contrast": "aux10-aux0",
+        "point": 0.0002541896536303,
+        "ci": [
+          -0.0058247021240862,
+          0.0021121852944735
+        ],
+        "n_valid": 1963,
+        "B": 2000,
+        "status": "PROVISIONAL_INSUFFICIENT"
+      },
+      {
+        "contrast": "auxchem03-auxchem0",
+        "point": 0.0009570791504555,
+        "ci": [
+          -0.0067567420819796,
+          0.0030761961699504
+        ],
+        "n_valid": 1963,
+        "B": 2000,
+        "status": "PROVISIONAL_INSUFFICIENT"
+      }
+    ]
+  },
+  "UVSPEC15": {
+    "HC1": {
+      "status": "PROVISIONAL_SUPPORTED",
+      "evidence": [
+        {
+          "contrast": "linear3-best",
+          "point": 0.0181272118899553,
+          "ci": [
+            0.0109003574531782,
+            0.0265335170053129
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "mlp3-best",
+          "point": 0.0249957195884017,
+          "ci": [
+            0.0153502666262151,
+            0.0354207512579855
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "sample-best",
+          "point": 0.0126253224375227,
+          "ci": [
+            0.00714373105679,
+            0.0180441687757285
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "label-best",
+          "point": 0.0100636895774048,
+          "ci": [
+            0.004421464007257,
+            0.0170135537867859
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "chem-best",
+          "point": 0.0065660970854096,
+          "ci": [
+            0.0011151355211326,
+            0.0127891226586991
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "avg3-best",
+          "point": 0.0106464679647333,
+          "ci": [
+            0.0055028102329313,
+            0.0176530384526629
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        }
+      ]
+    },
+    "HC2": [
+      {
+        "contrast": "mlp3-mlp2",
+        "point": 0.0037239681379726,
+        "ci": [
+          0.0020885661736452,
+          0.005708398846288
+        ],
+        "n_valid": 2000,
+        "B": 2000,
+        "status": "PROVISIONAL_SUPPORTED"
+      },
+      {
+        "contrast": "linear3-linear2",
+        "point": 0.0045453538699071,
+        "ci": [
+          0.0021210415580344,
+          0.0069116049760004
+        ],
+        "n_valid": 2000,
+        "B": 2000,
+        "status": "PROVISIONAL_SUPPORTED"
+      },
+      {
+        "contrast": "avg3-avg2",
+        "point": -0.0067392624264024,
+        "ci": [
+          -0.0105430009182085,
+          -0.0016832363234424
+        ],
+        "n_valid": 2000,
+        "B": 2000,
+        "status": "PROVISIONAL_NOT_SUPPORTED"
+      }
+    ],
+    "HC3": {
+      "status": "NO_OBSERVED_ADVANTAGE",
+      "evidence": [
+        {
+          "contrast": "sample-static",
+          "point": -0.0081287937098374,
+          "ci": [
+            -0.0135950601034814,
+            -0.003779619968226
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_NOT_SUPPORTED"
+        },
+        {
+          "contrast": "label-sample",
+          "point": -0.0025616328601179,
+          "ci": [
+            -0.0050068899302571,
+            0.0012707149614666
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_INSUFFICIENT"
+        },
+        {
+          "contrast": "sample-capacity",
+          "point": -0.0116525529026306,
+          "ci": [
+            -0.0172070528074439,
+            -0.0065660204150731
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_NOT_SUPPORTED"
+        }
+      ]
+    },
+    "HC4": {
+      "status": "PARTIAL_EVIDENCE",
+      "evidence": [
+        {
+          "contrast": "chem-matched",
+          "point": -0.0013849581207259,
+          "ci": [
+            -0.0036405969565196,
+            0.0009167251913806
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_INSUFFICIENT"
+        },
+        {
+          "contrast": "chem-perm_infer",
+          "point": 0.0016401818768602,
+          "ci": [
+            0.0008801965532331,
+            0.0026987983043115
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "chem-perm_train",
+          "point": -0.0006544549886493,
+          "ci": [
+            -0.0025785155824715,
+            0.0016537617168105
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_INSUFFICIENT"
+        }
+      ]
+    },
+    "HC5": {
+      "status": "DESCRIPTIVE",
+      "per_seed": [
+        {
+          "task": "UVSPEC15",
+          "seed": 42,
+          "n_labels": 15,
+          "pearson_ir": -0.0907189342494623,
+          "pearson_uv": -0.0220771859196611
+        },
+        {
+          "task": "UVSPEC15",
+          "seed": 123,
+          "n_labels": 15,
+          "pearson_ir": 0.3296524505924234,
+          "pearson_uv": 0.1214820121790213
+        },
+        {
+          "task": "UVSPEC15",
+          "seed": 2026,
+          "n_labels": 15,
+          "pearson_ir": -0.1429669884887489,
+          "pearson_uv": -0.0395941432193618
+        }
+      ],
+      "note": "Gate weights are not causal attribution or XAI."
+    },
+    "HC6": {
+      "status": "NOT_APPLICABLE",
+      "evidence": [
+        {
+          "contrast": "mlp3-mlp2",
+          "point": 0.0037239681379726,
+          "ci": [
+            0.0020885661736452,
+            0.005708398846288
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_SUPPORTED"
+        },
+        {
+          "contrast": "delta_chem",
+          "point": 0.0010660301457832,
+          "ci": [
+            -0.0023406616782272,
+            0.0043072947041694
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_INSUFFICIENT"
+        },
+        {
+          "contrast": "delta_mitigation",
+          "point": -0.0026579379921894,
+          "ci": [
+            -0.0066474571667379,
+            0.0011424422090705
+          ],
+          "n_valid": 2000,
+          "B": 2000,
+          "status": "PROVISIONAL_INSUFFICIENT"
+        }
+      ]
+    },
+    "C6_AUX": [
+      {
+        "contrast": "aux01-aux0",
+        "point": 0.0009584757770358,
+        "ci": [
+          0.0001421182593806,
+          0.0018463818897319
+        ],
+        "n_valid": 2000,
+        "B": 2000,
+        "status": "PROVISIONAL_SUPPORTED"
+      },
+      {
+        "contrast": "aux03-aux0",
+        "point": 0.000857318448347,
+        "ci": [
+          -0.0001570942109669,
+          0.00182518590839
+        ],
+        "n_valid": 2000,
+        "B": 2000,
+        "status": "PROVISIONAL_INSUFFICIENT"
+      },
+      {
+        "contrast": "aux10-aux0",
+        "point": 0.0005199123508396,
+        "ci": [
+          -0.000600873872571,
+          0.0015507541582204
+        ],
+        "n_valid": 2000,
+        "B": 2000,
+        "status": "PROVISIONAL_INSUFFICIENT"
+      },
+      {
+        "contrast": "auxchem03-auxchem0",
+        "point": -0.0016571145902725,
+        "ci": [
+          -0.0046681888593567,
+          0.001033290560812
+        ],
+        "n_valid": 2000,
+        "B": 2000,
+        "status": "PROVISIONAL_INSUFFICIENT"
+      }
+    ]
+  }
+}

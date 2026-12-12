@@ -1,0 +1,80 @@
+{
+  "schema": "line-c/c8/test-analysis/summary/v2",
+  "classification": "FORMAL_TEST_EXPLORATORY",
+  "n_conditions": 180,
+  "n_contrasts": 60,
+  "B": 2000,
+  "n_scaffolds": 2853,
+  "scaffold_mapping": "corrected (scaffold_ids[scaff_idx])",
+  "hc1": {
+    "Shared14": "PROVISIONAL_SUPPORTED_UNSTABLE_CI",
+    "UVSPEC15": "SUPPORTED"
+  },
+  "hc3": {
+    "Shared14": {
+      "sample-static": {
+        "delta": -0.011466078870240315,
+        "ci": [
+          -0.014013028093050594,
+          0.02367445571351101
+        ],
+        "dir": "insufficient",
+        "n_valid": 1734
+      },
+      "label-sample": {
+        "delta": 0.0010822086411021263,
+        "ci": [
+          -0.03852603226414701,
+          0.006602431434808203
+        ],
+        "dir": "insufficient",
+        "n_valid": 1734
+      },
+      "sample-capacity": {
+        "delta": -0.011207944096191635,
+        "ci": [
+          -0.014303521724620114,
+          0.03585556628287017
+        ],
+        "dir": "insufficient",
+        "n_valid": 1734
+      }
+    },
+    "UVSPEC15": {
+      "sample-static": {
+        "delta": -0.00434343402521468,
+        "ci": [
+          -0.007968049389943822,
+          -0.0029221788956647014
+        ],
+        "dir": "negative",
+        "n_valid": 2000
+      },
+      "label-sample": {
+        "delta": -0.0017151885439377439,
+        "ci": [
+          -0.005545644931159212,
+          0.0004971475436440505
+        ],
+        "dir": "insufficient",
+        "n_valid": 2000
+      },
+      "sample-capacity": {
+        "delta": -0.006417945235718185,
+        "ci": [
+          -0.010947854767419763,
+          -0.004619974176885072
+        ],
+        "dir": "negative",
+        "n_valid": 2000
+      }
+    }
+  },
+  "hc6": {
+    "Shared14": "NOT_APPLICABLE",
+    "UVSPEC15": "NOT_APPLICABLE"
+  },
+  "c6_aux_rows": 36,
+  "verification": true,
+  "note": "old TEST-ANALYSIS kept as historical"
+}

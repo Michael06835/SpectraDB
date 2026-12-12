@@ -1,0 +1,40 @@
+{
+  "schema": "line-c/c1/extract-run/v1",
+  "started_run_dir": "runs/LINE-C-C1-EXTRACT/smoke",
+  "cache_dir": "cache/line_c/smoke",
+  "smoke": true,
+  "models_requested": 1,
+  "models_completed": 1,
+  "aborted": false,
+  "abort_reason": null,
+  "batch_size": 512,
+  "device": "cuda",
+  "environment": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "tf32_matmul": false,
+    "tf32_cudnn": true,
+    "python": "3.12.13"
+  },
+  "results": [
+    {
+      "experiment_id": "EXP-IR-001-FULL",
+      "task": "Shared14",
+      "modality": "IR",
+      "seed": 42,
+      "n_labels": 14,
+      "checkpoint_sha256_before": "d60cc7b159891728d46597d15826f29028d00a84801475ab07120f3255613239",
+      "strict_load": true,
+      "label_order_ok": true,
+      "row_index_match_val": true,
+      "replay_max_abs_error": 0.0,
+      "replay_pass": true,
+      "checkpoint_sha256_after": "d60cc7b159891728d46597d15826f29028d00a84801475ab07120f3255613239",
+      "checkpoint_unchanged": true,
+      "seconds": 0.9,
+      "status": "PASS"
+    }
+  ],
+  "created_at": "2026-12-08T00:19:25.580664+08:00"
+}

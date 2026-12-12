@@ -1,0 +1,12 @@
+{
+  "condition": "PROBAVG|IR+Raman|Shared14|S2026",
+  "task": "Shared14",
+  "seed": 2026,
+  "kind": "prob_average",
+  "average": "probabilities (not logits), equal weights",
+  "sources": [
+    "0eaf262838828c6824fe5bde2d3a3e46d63c836bbe98d31df028d043fd9e18af",
+    "6e4e2bf9c83593e946b0a0a626940eba3c321734a7e6f8f9333f681b3f12a589"
+  ],
+  "created_at": "2026-12-08T10:43:52.925130+08:00"
+}

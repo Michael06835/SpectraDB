@@ -1,0 +1,37 @@
+{
+  "schema": "line-c/c8/unit-c4/asset-verification/v3",
+  "checks": {
+    "blocked_zero": true,
+    "missing_zero": true,
+    "duplicates_zero": true,
+    "derived_configs_six": true,
+    "code_sha_matches": true,
+    "spectra_baselines_bound": true,
+    "candidate_manifest_sha_matches": true
+  },
+  "counts": {
+    "total": 562,
+    "verified": 541,
+    "trusted": 21,
+    "blocked": 0,
+    "missing": 0
+  },
+  "integrity_baselines": {
+    "processed/qm9s/prepared/ir_float32.npy": {
+      "sha256": "af32cb729bc999f163cf908d9e7c0928c4a4754fd819ee93ed14637c488f7a53",
+      "bytes": 1817957396,
+      "status": "FIRST_ESTABLISHED_INTEGRITY_BASELINE"
+    },
+    "processed/qm9s/prepared/raman_float32.npy": {
+      "sha256": "ac62a7ed423101497ea8d770c4c3916fd2b7e6b3affe15b8d505fa1804e3e5a8",
+      "bytes": 1817957396,
+      "status": "FIRST_ESTABLISHED_INTEGRITY_BASELINE"
+    },
+    "processed/qm9s/prepared/uvvis_float32.npy": {
+      "sha256": "12cc4041a5cf10b9a8650088960210be5807865172e13578c93fb92232f9772a",
+      "bytes": 364006996,
+      "status": "FIRST_ESTABLISHED_INTEGRITY_BASELINE"
+    }
+  },
+  "authorization": "只读分块 SHA256；未解析 NPY、未提取 Test、未推断"
+}

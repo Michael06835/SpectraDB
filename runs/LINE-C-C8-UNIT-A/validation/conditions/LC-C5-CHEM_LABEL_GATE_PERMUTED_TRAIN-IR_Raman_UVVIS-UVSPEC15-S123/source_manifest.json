@@ -1,0 +1,15 @@
+{
+  "schema": "line-c/c8/condition/v1",
+  "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-UVSPEC15-S123",
+  "split": "val",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "config": "chem_label_gate_permuted_train",
+  "modalities": "IR+Raman+UVVIS",
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "b136b781c1728c9c936d9b12bcc4cd9bc9b1fa8be495622c20ab8399b94695f0",
+  "probs_sha256": "aff536923d1bca7db92d28f9415f5fba4bafa66f3caae4254e129ce54f52dc45",
+  "threshold_source": "runs\\LINE-C-C5\\runs\\LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-UVSPEC15-S123\\thresholds.json",
+  "device": "cpu",
+  "created_at": "2026-12-10T16:02:19.207913+08:00"
+}

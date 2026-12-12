@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-Shared14-S123",
+  "task": "Shared14",
+  "seed": 123,
+  "config": "label_gate_2m",
+  "device": "cuda",
+  "probs_sha256": "b164a9b8ac941672b5148a8c894a4e0189ba0636d6bc54e87e969d4f384a6808",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "1fea399dd881b734b337fe0ed691f5daefb76db362d522feb9996941e8984f6e"
+}

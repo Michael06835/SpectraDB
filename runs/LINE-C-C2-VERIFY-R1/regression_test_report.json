@@ -1,0 +1,33 @@
+{
+  "schema": "line-c/c2-r1/regression-tests/v1",
+  "checked_at": "2026-12-08T11:02:06.888125+08:00",
+  "negative_tests_c1r1": {
+    "n_tests": 22,
+    "n_pass": 22,
+    "forced_fix": "测试脚本仍使用大写键 item['features']['IR']，与 Dataset 的 小写模态键不一致；已改为 'ir' 并完整重跑"
+  },
+  "c2_pre_r1": {
+    "status": "PASS",
+    "n_rows": 144,
+    "n_param_match": 144,
+    "n_mask_ok": 6,
+    "n_grad_ok": 12
+  },
+  "algorithm_tests": {
+    "n_tests": 16,
+    "n_pass": 16
+  },
+  "threshold_tests": {
+    "n_tests": 5,
+    "n_pass": 5
+  },
+  "code_hashes": {
+    "training/line_c/bootstrap_ap.py": "c0488a382e68d9ab39d44fa439e5fdfa261dc9aadbc1d57347fa715e54db3b70",
+    "training/line_c/metrics.py": "91e816444c038092137fa1847365408550d00ef3597d6abe77e4cb02dee160ad",
+    "training/line_c/negative_tests_r1.py": "beed071ec60086a8c8adcb17c8d3f831de9ca232f36d9f30a7365baee4653283",
+    "training/line_c/c2_pre_r1.py": "97722369e6fdac580b90188e3902d4aff09bb13a634af66397b9ad04f8506b48",
+    "training/line_c/algorithm_tests.py": "40b7056542f07f38f08d78c4c4b7cc0f8ddef0307505362b29e0b5db57cd38bd",
+    "training/line_c/c2_r1_pipeline.py": "23c08527e2b0f73da5ec121cb39245f72b8fa280c19c6056a7a5e5037cccbb84"
+  },
+  "status": "PASS"
+}

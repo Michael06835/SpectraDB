@@ -1,0 +1,65 @@
+{
+  "schema": "line-c/c7-pre/document-audit/v1",
+  "checked_at": "2026-12-09T00:37:18.349495+08:00",
+  "before": {
+    "CHANGELOG.md": {
+      "path": "CHANGELOG.md",
+      "bytes": 43493,
+      "lines": 495,
+      "sha256": "2773e81570f0f5fd325b25182ef46e18073a61a2bb372353c0f0882e7772e89b",
+      "snapshot": "runs\\LINE-C-C7-PRE\\document_audit\\CHANGELOG.md.before"
+    },
+    "AGENTS.md": {
+      "path": "AGENTS.md",
+      "bytes": 25802,
+      "lines": 623,
+      "sha256": "8d0af2c3b0f11cccf4d85df32c8aaee2dfc64254a39e784fe31710b3e5f00272",
+      "snapshot": "runs\\LINE-C-C7-PRE\\document_audit\\AGENTS.md.before"
+    },
+    "TODO.md": {
+      "path": "TODO.md",
+      "bytes": 15256,
+      "lines": 202,
+      "sha256": "ae1e223024a13fc32f83b4d7f5f8560f88b5482bfbec575eb689f0505c4dbd46",
+      "snapshot": "runs\\LINE-C-C7-PRE\\document_audit\\TODO.md.before"
+    },
+    "README.md": {
+      "path": "README.md",
+      "bytes": 12154,
+      "lines": 185,
+      "sha256": "108919a2f139518242b8d6d4dececd3a9139c9c9903b9169d2eb7858ed3aafab",
+      "snapshot": "runs\\LINE-C-C7-PRE\\document_audit\\README.md.before"
+    }
+  },
+  "after": {
+    "CHANGELOG.md": {
+      "sha256": "0a1882e346431fe8241641ebbcceb35d35b2a479bed486f590652784a5ff27c3",
+      "bytes": 28770,
+      "lines": 396
+    },
+    "AGENTS.md": {
+      "sha256": "b25ead6102606ad900331a9be333b9971ffdcf06c973e2bdff2c7e0196e0960c",
+      "bytes": 21755,
+      "lines": 599
+    },
+    "TODO.md": {
+      "sha256": "5c4fc43ce5395473eb833b2e4fc1c4ccf6c84f15d8770bb1c4db070b0bb96dcf",
+      "bytes": 14563,
+      "lines": 199
+    },
+    "README.md": {
+      "sha256": "eec866e15635444a6dfce64530c8713209fe8f3e6506d83e96d0bdad1fe9f0f7",
+      "bytes": 12324,
+      "lines": 185
+    }
+  },
+  "diff_changed_lines": {
+    "CHANGELOG.md": 149,
+    "AGENTS.md": 156,
+    "TODO.md": 36,
+    "README.md": 12
+  },
+  "changelog_history_blob": "417a6cbc12d4efc7b663b58f782e0ffe2ce38289",
+  "changelog_history_blob_expected": "417a6cbc12d4efc7b663b58f782e0ffe2ce38289",
+  "changelog_history_ok": true
+}

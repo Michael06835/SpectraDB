@@ -1,0 +1,29 @@
+{
+  "schema": "line-c/c6-pre/regression-report/v1",
+  "results": {
+    "c1r1_negative": {
+      "n": 22,
+      "pass": 22
+    },
+    "c2pre_r1": {
+      "n_param": 144
+    },
+    "ap_threshold": {
+      "n": 16,
+      "pass": 16
+    },
+    "stats_negative": {
+      "n": 20,
+      "pass": 20
+    },
+    "mask_regression": {
+      "n": 27,
+      "pass": 27
+    },
+    "dualhead_gradient": {
+      "n": 14,
+      "pass": 14
+    }
+  },
+  "status": "PASS"
+}

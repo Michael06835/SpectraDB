@@ -1,0 +1,128 @@
+{
+  "schema": "line-c/c0-b-r2/freeze-candidate/v1",
+  "status": "CANDIDATE_NOT_FROZEN",
+  "protocol_version": "line-c-v1.0-draft.2",
+  "created_at": "2026-12-08T00:00:14.957530+08:00",
+  "frozen": false,
+  "approvable_after_human_review": true,
+  "line_b_freeze": {
+    "commit": "ab1e85dd0274e803bae074fc19acce47f6feb142",
+    "freeze_sha256": "65a84959356a9a1f7a6e1d6434449f607c75a4c224a17450f3345ba25bb92a0c"
+  },
+  "protocol_artifacts": {
+    "protocol": {
+      "path": "line_c_protocol_v1.0_DRAFT.md",
+      "sha256": "e3835c06882ab8f2b2b35ad0f58fc90918a36310d44037b62e519d30320c5a0d",
+      "bytes": 17200
+    },
+    "matrix": {
+      "path": "experiment_matrix.csv",
+      "sha256": "c6388b9ee46b5cfaa7eb79104be3e448e521c3f3c3a16a516fa072bd29b05b96",
+      "bytes": 77176
+    },
+    "hypotheses": {
+      "path": "hypothesis_registry.json",
+      "sha256": "b50e2ffa494a813492a45a7cfa0d682ad532c86659c8135b22320d213cd28939",
+      "bytes": 9491
+    },
+    "sap": {
+      "path": "statistical_analysis_plan.md",
+      "sha256": "c5d18ad3d7f18983255da9fb25a287d53b7ca0245f0b3e75a0c3204ba207fc06",
+      "bytes": 8816
+    },
+    "c1_checklist": {
+      "path": "c1_acceptance_checklist.md",
+      "sha256": "ad7ebf05d78e771f2ca7dfeaf8ab421cfc55549c20b786c241465ed0bf246bf6",
+      "bytes": 7041
+    },
+    "asset_resolution": {
+      "path": "asset_resolution_report.md",
+      "sha256": "789dad25cf300014f11d0d5a0965b4e9653fa3e391b353c542a03556cd4d2c78",
+      "bytes": 4718
+    },
+    "correction": {
+      "path": "c0_a_correction_report.md",
+      "sha256": "fd5fd7f27cb16be1758258432c1b4397310c757b28e193f9fa917afa689b44a9",
+      "bytes": 3521
+    },
+    "architecture": {
+      "path": "architecture_specification.md",
+      "sha256": "7b5a94aa5be921ffe6c5f300441c96133f5c2feff1234ad837c8cbc3e77b30f7",
+      "bytes": 13823
+    },
+    "test_boundary": {
+      "path": "test_boundary_statement_v2.json",
+      "sha256": "f83f3ff83ccbd113f0dda02352d5b6fd5c9cf1a519833e3812ae473ca16942c0",
+      "bytes": 3183
+    },
+    "diff": {
+      "path": "draft1_to_draft2_diff.md",
+      "sha256": "780546e0354f45151ae54171c2102842fe2f83de2584d3487f85ffe3f8e071ec",
+      "bytes": 5996
+    },
+    "dependency_registry": {
+      "path": "experiment_dependency_registry.json",
+      "sha256": "9a4c8945e9461822ccb72e2c9d38b4164b221f2259cb98cc5fb09fa6b043b2a1",
+      "bytes": 24516
+    }
+  },
+  "preflight": {
+    "path": "protocol_preflight.json",
+    "sha256": "fbceeee290997ebab1add503926359161c2094d7759987c3c889fd67fe345c0a",
+    "summary": {
+      "PASS": 25
+    },
+    "n_checks": 25
+  },
+  "dependency_registry": {
+    "path": "experiment_dependency_registry.json",
+    "sha256": "9a4c8945e9461822ccb72e2c9d38b4164b221f2259cb98cc5fb09fa6b043b2a1"
+  },
+  "eol_hash_rules": {
+    "binary_assets": "byte-level SHA256 only; CRLF normalization forbidden",
+    "model_text_sidecars": {
+      "paths": "prediction_manifest / optimal_thresholds / calibration_manifest",
+      "count": 54,
+      "hash_basis": "lf_git_blob",
+      "verification": "git show bytes; raw SHA256 must equal FREEZE"
+    },
+    "line_b_protocol": {
+      "path": "docs/experiments/line_b_protocol_draft.md",
+      "hash_basis": "crlf_working_tree",
+      "verification": "lf->crlf normalized SHA256 equals FREEZE protocol_sha256"
+    },
+    "evidence": "runs/LINE-C-C0-AUDIT-R1/archive_text_hash_convention.json"
+  },
+  "budget": {
+    "n_total": 192,
+    "n_trained": 144,
+    "n_eval_only": 48,
+    "trained_by_phase": {
+      "C2": 42,
+      "C3": 18,
+      "C4": 6,
+      "C5": 30,
+      "C6": 36,
+      "C7": 12
+    },
+    "by_role": {
+      "control": 54,
+      "diagnostic": 12,
+      "negative_control": 6,
+      "primary": 108,
+      "secondary": 12
+    }
+  },
+  "pending_human_decisions": [
+    "批准 draft.2 为 FROZEN（或提出修订）",
+    "确认 144 个训练型 run 的预算与 C2→C7 执行顺序",
+    "确认 C5 允许 Shared14 使用 1 个额外 UVSPEC15-UVVIS Encoder（1,016,367 参数）",
+    "确认 matched 条件使用固定随机投影（seed 20261207）且不得重选",
+    "确认 6 份派生 config 仅用于 C1 加载、不作历史原件",
+    "确认结构库主表须在 C7 前恢复，否则结构子群分析标记 NOT EXECUTED",
+    "确认删除 Holm 与显著性表述，全部按探索性效应量+区间报告",
+    "确认 Test 仅在 C8 导出一次，且结论标注 exploratory/post-hoc"
+  ],
+  "next_step_after_approval": "C1 (embedding extraction + head replay)",
+  "note": "人工批准后复制为 FREEZE.json，追加 approved_by / approved_at，状态改为 FROZEN。本文件本身不是冻结记录。"
+}

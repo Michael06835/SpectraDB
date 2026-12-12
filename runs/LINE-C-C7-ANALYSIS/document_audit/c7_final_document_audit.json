@@ -1,0 +1,73 @@
+{
+  "schema": "line-c/c7/final-document-audit/v1",
+  "files": {
+    "CHANGELOG.md": {
+      "sha256": "f61847ab15b4d345914465c3548f41283545d686b85b3ac251e3e22702963050",
+      "bytes": 29363,
+      "lines": 398,
+      "before_sha256": "0a1882e346431fe8241641ebbcceb35d35b2a479bed486f590652784a5ff27c3",
+      "diff_changed_lines": 10
+    },
+    "AGENTS.md": {
+      "sha256": "372866725ca0c40e7390a01c915a01960a8e1e30db36531862e6a998d2641dd1",
+      "bytes": 21461,
+      "lines": 598,
+      "before_sha256": "b25ead6102606ad900331a9be333b9971ffdcf06c973e2bdff2c7e0196e0960c",
+      "diff_changed_lines": 19
+    },
+    "TODO.md": {
+      "sha256": "7c0314b9d1e5ad0ab5544689137eee9660cc60831f6693c68f5ca287757406ca",
+      "bytes": 14849,
+      "lines": 201,
+      "before_sha256": "ce55e4ea7b98c9aa6f1d8cd5368990e8c9f610a994f4591528262fff370a9121",
+      "diff_changed_lines": 14
+    },
+    "README.md": {
+      "sha256": "77c83b84c00e90902a24b414e04527026e95b31429bc095856ba4799f791652d",
+      "bytes": 12482,
+      "lines": 186,
+      "before_sha256": "eec866e15635444a6dfce64530c8713209fe8f3e6506d83e96d0bdad1fe9f0f7",
+      "diff_changed_lines": 11
+    }
+  },
+  "changelog_dates": [
+    "2026-06-13",
+    "2026-06-18",
+    "2026-06-19",
+    "2026-06-20",
+    "2026-07-01",
+    "2026-07-02",
+    "2026-07-03",
+    "2026-07-14",
+    "2026-07-28",
+    "2026-07-30",
+    "2026-07-31",
+    "2026-08-01",
+    "2026-08-02",
+    "2026-08-09",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-08-15",
+    "2026-08-16",
+    "2026-10-24",
+    "2026-11-14",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-17",
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-20",
+    "2026-12-08",
+    "2026-12-09"
+  ],
+  "dates_unique_sorted": true,
+  "history_blob": "417a6cbc12d4efc7b663b58f782e0ffe2ce38289",
+  "history_ok": true,
+  "cross_doc": {
+    "all_144": true,
+    "all_c7": true,
+    "all_c8": true,
+    "freeze_candidate": true,
+    "hc4_partial": false
+  }
+}

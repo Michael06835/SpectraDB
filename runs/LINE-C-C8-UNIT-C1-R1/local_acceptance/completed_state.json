@@ -1,0 +1,32 @@
+{
+  "binding": {
+    "identity": "LINE_C_C8_SYNTHETIC_ONCE",
+    "output_dir": "C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\c8-c1-synthetic-06s0tybd\\main\\out",
+    "freeze_sha256": "fa8c176971d2a6b54bd4530d317860086017ba3b0f846300bd461af3e96c5e12",
+    "approval_sha256": "f947432e40c8af2e19347c7a6d46e19d06a915bd07ca6ed64151079e7a6c66ba"
+  },
+  "lock_sha256": "d4224830ce7053f38d3048e03fd75e56c2c1c42ecab25d7bbb3653692d101338",
+  "state": "COMPLETED",
+  "history": [
+    {
+      "state": "STARTED",
+      "at": "2026-12-10T19:29:40.252679+00:00",
+      "reason": ""
+    },
+    {
+      "state": "PREDICTIONS_COMPLETE",
+      "at": "2026-12-10T19:29:41.000860+00:00",
+      "reason": ""
+    },
+    {
+      "state": "STATS_COMPLETE",
+      "at": "2026-12-10T19:29:41.013543+00:00",
+      "reason": ""
+    },
+    {
+      "state": "COMPLETED",
+      "at": "2026-12-10T19:29:41.026549+00:00",
+      "reason": ""
+    }
+  ]
+}

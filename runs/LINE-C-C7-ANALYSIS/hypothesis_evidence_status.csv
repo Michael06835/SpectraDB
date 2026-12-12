@@ -1,0 +1,8 @@
+id,definition,evidence,interpretation,provisional
+HC1,融合优于 best_single,concat_proj−best_single: +0.0216/+0.0229（CI 下界>0）,是（多种融合配置方向稳定为正）,部分支持 (Validation-only)
+HC2,UV 增量/负迁移,3m−2m: concat MLP +0.0031/+0.0037；概率平均 −0.0026/−0.0067,依赖融合方式,部分支持
+HC3,动态门控优于容量匹配 MLP,sample_gate−capacity_mlp CI 下界 -0.0177 / -0.0172,两个 Task 均不支持（动态门控更差）,NOT SUPPORTED
+HC4,化学语义独立贡献,vs matched / permuted_train CI 跨 0；permuted_infer 为正,仅使用语义，不支持独立贡献,部分证据，独立贡献未获充分支持
+HC5,Gate 与化学证据一致,描述性相关：IR 权重与 IR 遮蔽 ΔAP 相关弱、UV 中等,尚无方向一致的证据,NOT VERIFIED（描述性）
+HC6,化学语义缓解负迁移,两 Task delta_concat 均为正,负迁移前提不成立,NOT_APPLICABLE
+C6-AUX,辅助监督主任务增益,Family5 7/8 CI 跨 0,未获稳定增益,未获稳定增益

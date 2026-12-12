@@ -1,0 +1,6 @@
+{
+  "seed": 20261208,
+  "n": 20000,
+  "index_sha256": "ed7e976a4632fceb5e5c6fb31d950f14c72b295ed3a38851db3f9f54d2f75307",
+  "independent_of_training_rng": true
+}

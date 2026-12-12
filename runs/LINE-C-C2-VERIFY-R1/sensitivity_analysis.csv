@@ -1,0 +1,13 @@
+task,condition,metric,excluded_labels,mean,sd,n_seeds
+Shared14,best_single,macro_ap_excluded_nitro,nitro(13),0.976303218444415,0.001796338731268977,3
+Shared14,best_single,support_weighted_macro_ap,none,0.985210055608209,0.0005572514273797889,3
+Shared14,concat_mlp_2m,macro_ap_excluded_nitro,nitro(13),0.9888326100031093,0.0008834629140098051,3
+Shared14,concat_mlp_2m,support_weighted_macro_ap,none,0.991673013533371,0.0010710899092689758,3
+Shared14,concat_mlp_3m,macro_ap_excluded_nitro,nitro(13),0.990696936736812,0.0007410311874789106,3
+Shared14,concat_mlp_3m,support_weighted_macro_ap,none,0.9933861790525347,0.0009779451348213895,3
+UVSPEC15,best_single,macro_ap_full,none,0.9557327935175582,0.0005384435693492999,3
+UVSPEC15,best_single,support_weighted_macro_ap,none,0.9763708041729909,0.0014403724806216873,3
+UVSPEC15,concat_mlp_2m,macro_ap_full,none,0.9770045449679872,0.002243335477069716,3
+UVSPEC15,concat_mlp_2m,support_weighted_macro_ap,none,0.9878460692832415,0.0011861532749758924,3
+UVSPEC15,concat_mlp_3m,macro_ap_full,none,0.9807285131059601,0.001264814309300036,3
+UVSPEC15,concat_mlp_3m,support_weighted_macro_ap,none,0.9903120772044338,0.000711547655985256,3

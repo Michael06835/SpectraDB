@@ -1,0 +1,28 @@
+{
+  "schema": "line-c/c5/semantic-replay/v1",
+  "tolerance": 1e-06,
+  "models": [
+    {
+      "seed": 42,
+      "run_name": "EXP-UVVIS-003-UVSPEC15-FULL",
+      "checkpoint_sha256": "11f2a467e863ac4f943f0ce2509342ae058b297da742daaf19a3a6cf41280ace",
+      "max_abs_diff": 1.7881393432617188e-07,
+      "pass": true
+    },
+    {
+      "seed": 123,
+      "run_name": "EXP-UVVIS-003-UVSPEC15-SEED123",
+      "checkpoint_sha256": "ded92d1d29ac26db56b3967f322fdbcca1143a527deb26abbafc0e9c3a54bdc8",
+      "max_abs_diff": 2.682209014892578e-07,
+      "pass": true
+    },
+    {
+      "seed": 2026,
+      "run_name": "EXP-UVVIS-003-UVSPEC15-SEED2026",
+      "checkpoint_sha256": "01792132650aa54a307ede0c0e26e0734baa4aa7f5148ef2db02fc033a126909",
+      "max_abs_diff": 3.5762786865234375e-07,
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}

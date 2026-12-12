@@ -1,0 +1,32 @@
+{
+  "schema": "line-c/c8-unit-c2/assets/v1",
+  "n_encoders": 18,
+  "n_seeds": 3,
+  "validation_rows": 12981,
+  "max_raw_diff": 0.0,
+  "max_probs_diff": 0.0,
+  "max_semantic_diff": 0.0,
+  "max_matched_diff": 0.0,
+  "policy": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "tf32_matmul": false,
+    "tf32_cudnn": true,
+    "amp": false,
+    "batch": 512,
+    "device": "cuda"
+  },
+  "files": {
+    "asset_manifest.json": "9ac0b5914d73bf86536240c520b5450479ba3254119b4c3c57e88fd64d609622",
+    "c2_512.log": "66dd3d533aefb183458552b33979c4d3853710a7f3cc01c23ea49b3417eef6af",
+    "c2_full.log": "c5a732955df61f24e280db93b5076d11f24cc1fd6fcd2136b023beda9e024c6c",
+    "c2_smoke.log": "734c2ad9005b64f802db57c28571dc8e85c7bbc88659ccb75e6acaa3d2645a6a",
+    "chemical_condition_replay.csv": "fdfbd430e9bd166cabd90c8ddeed7cfa46d56e0e69c624ddbd4865bff83c1fd8",
+    "encoder_validation_replay.csv": "b7de8b06bc8acd6ffa284a4514b30fc84dcec10c4b78d94faacfaa10b05aa638",
+    "S123.npz": "318c4d5ba8aacf9a82308cb08cd23c59b7c6a68e4bb54f487df2e7c688ffbf17",
+    "S2026.npz": "9722c3bc02ce6bff38aa3e421ad3b69ce18d23c514e81f2ff698e774fb449751",
+    "S42.npz": "ac7e9cf96116eca882e1d3ce755ffa19613eba5515e7119b665e9025e58c189d",
+    "status.md": "286bb1b494af9371bb563c49eaf8effe2cb2756adcb7c915102ce6589e771c96"
+  }
+}

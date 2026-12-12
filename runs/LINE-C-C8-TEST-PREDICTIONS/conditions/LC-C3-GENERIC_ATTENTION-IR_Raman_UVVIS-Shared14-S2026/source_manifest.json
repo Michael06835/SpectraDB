@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-Shared14-S2026",
+  "task": "Shared14",
+  "seed": 2026,
+  "config": "generic_attention",
+  "device": "cuda",
+  "probs_sha256": "9d892c671a21d61e50de237701581e4090707682f64f565062fbd7bcc24bd7b1",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "1fea399dd881b734b337fe0ed691f5daefb76db362d522feb9996941e8984f6e"
+}

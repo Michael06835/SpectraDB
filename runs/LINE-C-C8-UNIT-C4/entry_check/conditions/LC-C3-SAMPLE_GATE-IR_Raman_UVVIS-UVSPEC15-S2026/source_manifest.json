@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+  "task": "UVSPEC15",
+  "seed": 2026,
+  "config": "sample_gate",
+  "device": "cuda",
+  "probs_sha256": "84185094f79fe3b5bbc315fc3269cb61f511d54902e4489f77c6663e2f6e679d",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "4109a6f91392b086ed0260ec21e0f5415e8d4369d9b216027a7eec838702f383"
+}

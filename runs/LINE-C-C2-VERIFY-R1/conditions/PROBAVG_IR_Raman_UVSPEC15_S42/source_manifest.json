@@ -1,0 +1,12 @@
+{
+  "condition": "PROBAVG|IR+Raman|UVSPEC15|S42",
+  "task": "UVSPEC15",
+  "seed": 42,
+  "kind": "prob_average",
+  "average": "probabilities (not logits), equal weights",
+  "sources": [
+    "dc72a7e13e3dfae357e656eff97c74c101b418518ef55e01e0233237bd72c8bb",
+    "1ef3f9c3fb856bb5778d937036e6467c2566d0ea6dc6c14ab2ba9bbf3e9439d8"
+  ],
+  "created_at": "2026-12-08T10:43:52.928040+08:00"
+}

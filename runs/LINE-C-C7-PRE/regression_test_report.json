@@ -1,0 +1,91 @@
+{
+  "schema": "line-c/c7-pre/regression-report/v1",
+  "checked_at": "2026-12-09T00:48:55.458708+08:00",
+  "returncodes": {
+    "c1r1": 1,
+    "c2pre": 1,
+    "algo": 1,
+    "stats": 1,
+    "dualhead": 0,
+    "mask": 0
+  },
+  "results": {
+    "c1r1": [
+      22,
+      22
+    ],
+    "c2pre_param": 144,
+    "algo": [
+      16,
+      16
+    ],
+    "stats": [
+      20,
+      20
+    ],
+    "dualhead": [
+      14,
+      14
+    ],
+    "mask": [
+      27,
+      27
+    ],
+    "strict_loader": [
+      29,
+      29
+    ]
+  },
+  "document_status": {
+    "changelog_dates": [
+      "2026-06-13",
+      "2026-06-18",
+      "2026-06-19",
+      "2026-06-20",
+      "2026-07-01",
+      "2026-07-02",
+      "2026-07-03",
+      "2026-07-14",
+      "2026-07-28",
+      "2026-07-30",
+      "2026-07-31",
+      "2026-08-01",
+      "2026-08-02",
+      "2026-08-09",
+      "2026-08-13",
+      "2026-08-14",
+      "2026-08-15",
+      "2026-08-16",
+      "2026-10-24",
+      "2026-11-14",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-12-08",
+      "2026-12-09"
+    ],
+    "changelog_unique_sorted": true,
+    "changelog_history_blob_ok": true,
+    "agents_mentions_132": true,
+    "todo_mentions_132": true,
+    "readme_mentions_132": true,
+    "all_mention_c7pre": true,
+    "all_mention_c8_not_started": true
+  },
+  "checks": {
+    "c1r1_22": true,
+    "c2pre_144": true,
+    "algo_16": true,
+    "stats_20": true,
+    "dualhead_14": true,
+    "mask_27": true,
+    "strict_loader_29": true,
+    "production_integration": true,
+    "documents_consistent": true,
+    "history_bytes_preserved": true
+  },
+  "status": "PASS"
+}

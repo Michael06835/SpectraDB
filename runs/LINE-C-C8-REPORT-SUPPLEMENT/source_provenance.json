@@ -1,0 +1,86 @@
+{
+  "classification": "FORMAL_TEST_EXPLORATORY",
+  "frozen_sha256": "584b415184e06dc16f32a40d5858516f57af0d7695771da013b6369e042904d5",
+  "inputs": {
+    "R1/condition_point_metrics.csv": {
+      "sha256": "0e8998a2bff7d8d25dedd7f5c0547c35bf043f278841f3bd598e982d9ab4cc48",
+      "bytes": 41813
+    },
+    "R1/condition_per_label_metrics.csv": {
+      "sha256": "e4d5ba905fb6f09acf61908741fa46637ce82e14346e84b2d527176eb72c43cf",
+      "bytes": 804953
+    },
+    "R1/bootstrap_effects.npz": {
+      "sha256": "e0ab3c6ae152d43cdd6bdd5dbce4d1adfde00ec71e54d778749e8a009a1bf43a",
+      "bytes": 43392697
+    },
+    "R1/contrast_summary.csv": {
+      "sha256": "0f07f6cfe9ebadd8bec87bcf402088fdc338b384baa4d8c500f1409e3b02a2b2",
+      "bytes": 85453
+    },
+    "R1/T9_structure_subgroups.csv": {
+      "sha256": "b97dd4a9ea6df6370c9648aa98fda254199e5f98f63ae7347ec9817fb7274659",
+      "bytes": 1407
+    },
+    "B-R2/T1_condition_metrics.csv": {
+      "sha256": "519d400e06f500dbf7381c77cf99ef41bd42222d185bb2c0197c30dcfd490b8d",
+      "bytes": 45062
+    },
+    "B-R2/T7_train_validation_test.csv": {
+      "sha256": "ee9e2a0e277045fbde8a346e07f90cd075434a06b2f02d51f586195e84d0063d",
+      "bytes": 23175
+    },
+    "B-R2/T8_parameters.csv": {
+      "sha256": "d127e24e7bf25ddef264c88e236299ce5fb04a09bc959d16900f18bdecad30df",
+      "bytes": 16840
+    },
+    "B-R2/T10_mask_interventions.csv": {
+      "sha256": "9409f607abaf3bbe8d395f6811596554b4785f9bf0e6f55214957f12acdee963",
+      "bytes": 3204
+    },
+    "B-R2/T9_gate_correlations.csv": {
+      "sha256": "06fe8dfcc143b9a6138aedd897e5160fde221068556a3bd3fbaf53fb8f53f22e",
+      "bytes": 381
+    },
+    "B-R2/T9_subgroups.csv": {
+      "sha256": "d5c3a8746c37610e7fcae7edcee122d86c45b0361c4b67ae204da89589985684",
+      "bytes": 3483
+    },
+    "PRED/scaffold_index.npy": {
+      "sha256": "746799b78206aa830f743cb5fb01aca2f4b493a85cacf01adf066dfee2fc2b8e",
+      "bytes": 103976
+    },
+    "PRED/scaffold_draw_matrix.npy": {
+      "sha256": "2dd74f7b953274db2e1d2ee3c81818f2e21c3bf051457a8aa5a137a03054c6f8",
+      "bytes": 22824128
+    },
+    "structure_library": {
+      "sha256": "cfd5950dd290c6f31ad09d12056ba328cd98a76f8cd2ad2528a68a159c20627a",
+      "bytes": 28788269
+    },
+    "PRED/encoder_probabilities/EXP-IR-003-UVSPEC15-FULL.npy": {
+      "sha256": "b2e5617347a0d7b8222a03a0c9da49e10698be4d6440da92c104b283b23ddaa6",
+      "bytes": 778988
+    },
+    "PRED/encoder_probabilities/EXP-IR-003-UVSPEC15-SEED123.npy": {
+      "sha256": "7defe702490604e33be6373f35bca2af570a57ffca41863ad32ffe816fc44451",
+      "bytes": 778988
+    },
+    "PRED/encoder_probabilities/EXP-IR-003-UVSPEC15-SEED2026.npy": {
+      "sha256": "fd0402e2374cd811669b162b3eaf68327fd5e840b2f09cd0f83a98959e6de21d",
+      "bytes": 778988
+    },
+    "PRED/encoder_probabilities/EXP-RAMAN-003-UVSPEC15-FULL.npy": {
+      "sha256": "e661d776bd55c1183c80ced240c9ab3d571bbd140b23bee5e230813c58ed76d8",
+      "bytes": 778988
+    },
+    "PRED/encoder_probabilities/EXP-RAMAN-003-UVSPEC15-SEED123.npy": {
+      "sha256": "16247fd0c3a21f5486dbeba0e1ef5ac1d5dce002370a58806a04c034b6922cbf",
+      "bytes": 778988
+    },
+    "PRED/encoder_probabilities/EXP-RAMAN-003-UVSPEC15-SEED2026.npy": {
+      "sha256": "cb3dd1716fa72aee655f972a68d4dafcf779208443f8ecbe65b07eb0aef36a8c",
+      "bytes": 778988
+    }
+  }
+}

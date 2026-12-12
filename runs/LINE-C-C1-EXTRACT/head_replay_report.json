@@ -1,0 +1,150 @@
+{
+  "schema": "line-c/c1/head-replay/v1",
+  "tolerance": 1e-06,
+  "models": [
+    {
+      "experiment_id": "EXP-IR-001-FULL",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-IR-001-SEED123",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-IR-001-SEED2026",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-FULL",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-SEED123",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-SEED2026",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-FULL",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-SEED123",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-SEED2026",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-FULL",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-SEED123",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-SEED2026",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-FULL",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED123",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED2026",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-FULL",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED123",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED2026",
+      "max_abs_error": 0.0,
+      "tolerance": 1e-06,
+      "pass": true,
+      "spot_train": 0.0,
+      "spot_val": 0.0
+    }
+  ]
+}

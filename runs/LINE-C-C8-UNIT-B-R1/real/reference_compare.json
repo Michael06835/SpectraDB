@@ -1,0 +1,8 @@
+{
+  "n_compared": 60,
+  "n_bad": 0,
+  "bad": [],
+  "max_point_diff": 0.0,
+  "max_ci_diff": 0.0,
+  "pass": true
+}

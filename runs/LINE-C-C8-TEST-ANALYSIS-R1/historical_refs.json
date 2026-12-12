@@ -1,0 +1,14 @@
+{
+  "T7_train_validation_test.csv": {
+    "path": "runs\\LINE-C-C8-UNIT-B-R2\\report\\T7_train_validation_test.csv",
+    "exists": true
+  },
+  "T8_parameters.csv": {
+    "path": "runs\\LINE-C-C8-UNIT-B-R2\\report\\T8_parameters.csv",
+    "exists": true
+  },
+  "T10_mask_interventions.csv": {
+    "path": "runs\\LINE-C-C7-ANALYSIS\\T10_mask_interventions.csv",
+    "exists": false
+  }
+}

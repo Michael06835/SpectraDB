@@ -1,0 +1,13 @@
+{
+  "schema": "line-c/c8/test-analysis/verification/v2",
+  "checks": {
+    "first_draw_shared14": true,
+    "first_draw_uvspec15": true,
+    "n_valid_shared14_1734": true,
+    "n_valid_uvspec15_2000": true,
+    "point_estimates_unchanged": true,
+    "arrays_include_point_at_0": true
+  },
+  "convention": "effects[0]=point, 1..2000=draws",
+  "pass": true
+}

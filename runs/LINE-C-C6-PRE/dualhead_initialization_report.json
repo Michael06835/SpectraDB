@@ -1,0 +1,128 @@
+{
+  "schema": "line-c/c6/dualhead-initialization/v1",
+  "n_groups": 12,
+  "n_groups_equal": 12,
+  "all_equal": true,
+  "groups": [
+    {
+      "task": "Shared14",
+      "seed": 42,
+      "trunk": "chem",
+      "hashes": [
+        "e9bc295bec955a802e9b042737882bedd3c0a7d83076d5a46a25d1365fa65a24"
+      ],
+      "n_lambda": 1,
+      "all_equal": true
+    },
+    {
+      "task": "Shared14",
+      "seed": 42,
+      "trunk": "concat",
+      "hashes": [
+        "85cd9675e8ba86fd0ece4ad7e69ace261c0026e1e4d71657aa8755d47c73cac0"
+      ],
+      "n_lambda": 1,
+      "all_equal": true
+    },
+    {
+      "task": "Shared14",
+      "seed": 123,
+      "trunk": "chem",
+      "hashes": [
+        "3d2f2de75d10e0d0b8ae51f0b497d2cbe1f17655a5f7de519b314fd708caa367"
+      ],
+      "n_lambda": 1,
+      "all_equal": true
+    },
+    {
+      "task": "Shared14",
+      "seed": 123,
+      "trunk": "concat",
+      "hashes": [
+        "ba14e53b376a28143472d857325db75fa9008993f36b2c62043eb9ea8252104f"
+      ],
+      "n_lambda": 1,
+      "all_equal": true
+    },
+    {
+      "task": "Shared14",
+      "seed": 2026,
+      "trunk": "chem",
+      "hashes": [
+        "ccdcef951da6cd28ff028879c4cd128d37fba0a84060fc4a7f06d8a1ef3a12d9"
+      ],
+      "n_lambda": 1,
+      "all_equal": true
+    },
+    {
+      "task": "Shared14",
+      "seed": 2026,
+      "trunk": "concat",
+      "hashes": [
+        "00bec98eab95a0ffaa690aa26735e0cefc61de277c217d08a386dd0c9ab71579"
+      ],
+      "n_lambda": 1,
+      "all_equal": true
+    },
+    {
+      "task": "UVSPEC15",
+      "seed": 42,
+      "trunk": "chem",
+      "hashes": [
+        "f2727b044161dad4d6a331b553b20e5ae7cae35d699f2fffd0f32f8089ba7de0"
+      ],
+      "n_lambda": 1,
+      "all_equal": true
+    },
+    {
+      "task": "UVSPEC15",
+      "seed": 42,
+      "trunk": "concat",
+      "hashes": [
+        "2549492c74ebd471f0013c47d150c62bfb86626e7dc6a4f455144892eb4c10a5"
+      ],
+      "n_lambda": 1,
+      "all_equal": true
+    },
+    {
+      "task": "UVSPEC15",
+      "seed": 123,
+      "trunk": "chem",
+      "hashes": [
+        "67bc1c2ed9beaac60ebc97173ef8b88e2bede0c285e9a6dc37f191bb18386dad"
+      ],
+      "n_lambda": 1,
+      "all_equal": true
+    },
+    {
+      "task": "UVSPEC15",
+      "seed": 123,
+      "trunk": "concat",
+      "hashes": [
+        "d28f6100bfedf8c53a3c08147ffaa8422dc58fe27caf670040cff4688e30e6a5"
+      ],
+      "n_lambda": 1,
+      "all_equal": true
+    },
+    {
+      "task": "UVSPEC15",
+      "seed": 2026,
+      "trunk": "chem",
+      "hashes": [
+        "e3d7cb0186f368ccb0f18b67d055dde20939c28aa6a9883e46cf81fba3797884"
+      ],
+      "n_lambda": 1,
+      "all_equal": true
+    },
+    {
+      "task": "UVSPEC15",
+      "seed": 2026,
+      "trunk": "concat",
+      "hashes": [
+        "135681cf784af1993728f11af6862358b124fcb7f0490be6a3bc9cfa30280d74"
+      ],
+      "n_lambda": 1,
+      "all_equal": true
+    }
+  ]
+}

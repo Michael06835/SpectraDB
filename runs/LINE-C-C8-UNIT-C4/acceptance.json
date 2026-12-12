@@ -1,0 +1,35 @@
+{
+  "schema": "line-c/c8/unit-c4/acceptance/v1",
+  "dependency_manifest": {
+    "total": 520,
+    "verified": 499,
+    "trusted": 18,
+    "blocked": 3,
+    "missing": 0
+  },
+  "candidate": {
+    "status": "CANDIDATE_PENDING_INDEPENDENT_REVIEW"
+  },
+  "regression": {
+    "n": 180,
+    "main": 180,
+    "aux": 36,
+    "gate": 72,
+    "bootstrap": 20,
+    "status": "PASS"
+  },
+  "real_entry_refused": true,
+  "real_entry_msg": "real execution disabled at C-1",
+  "locked": {
+    "c8_runner.py": true,
+    "c8_statistics.py": true,
+    "c8_unit_b_output.py": true,
+    "c8_unit_c_adapter.py": true
+  },
+  "blockers": [
+    "3 个 raw spectra 文件含 Test 行且无可信 SHA（未读取）",
+    "run-test 正式分支未实现（仅合成）",
+    "正式 FROZEN 与人工批准未生成"
+  ],
+  "status": "PASS_WITH_BLOCKERS"
+}

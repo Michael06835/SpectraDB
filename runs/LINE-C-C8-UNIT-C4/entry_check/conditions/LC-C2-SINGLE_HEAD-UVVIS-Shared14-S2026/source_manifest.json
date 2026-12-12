@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-SINGLE_HEAD-UVVIS-Shared14-S2026",
+  "task": "Shared14",
+  "seed": 2026,
+  "config": "single_head",
+  "device": "cuda",
+  "probs_sha256": "93a0cc59fc406a37f75f1209298e0582f7bebd01d39388d2da85557ab1455cf8",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "f9f166b9bf225a149b2c359a92fdf02bc80db167697664dff74e3756298b1169"
+}

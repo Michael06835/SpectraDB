@@ -1,0 +1,85 @@
+{
+  "schema": "line-c/c7/condition-full-reconstruction/v1",
+  "note": "从原始未标准化 Embedding 重建 semantic/matched，并独立重算 Train-only 统计量",
+  "seeds": {
+    "42": {
+      "raw_train_sha256": "ff8bfbc6f30f39372b53cc606de07fc0465144306065b583cffd6db61fbb2189",
+      "raw_train_shape": [
+        103853,
+        15
+      ],
+      "raw_val_sha256": "8ab464245e873ab11e06cb773154dcdb3312662fdf6e72f1021dc3e9eee739cb",
+      "raw_val_shape": [
+        12981,
+        15
+      ],
+      "semantic_train_max_abs_diff": 0.0,
+      "semantic_val_max_abs_diff": 0.0,
+      "semantic_stats_max_diff_mean": 4.753430343784615e-09,
+      "semantic_stats_max_diff_std": 1.356703388522007e-08,
+      "matched_raw_train_sha256": "8a47cb557f43582a83b5cf8b8aaade4315fb49cc0a0e936206401e40e39c3a22",
+      "matched_raw_val_sha256": "cf735fae14fd039b9fb1c282c56aa2e69143139e382a3f7614584a7d051a9c9e",
+      "matched_train_max_abs_diff": 0.0,
+      "matched_val_max_abs_diff": 0.0,
+      "matched_stats_max_diff_mean": 1.1449911951899594e-06,
+      "matched_stats_max_diff_std": 8.867431695591677e-07,
+      "perm_train_bijection": true,
+      "perm_val_bijection": true,
+      "checkpoint_sha256": "11f2a467e863ac4f943f0ce2509342ae058b297da742daaf19a3a6cf41280ace",
+      "pass": true
+    },
+    "123": {
+      "raw_train_sha256": "fbee16c4f3fd5a5945a3fed6b840b9686050bcf79406880760d2f679eab000d8",
+      "raw_train_shape": [
+        103853,
+        15
+      ],
+      "raw_val_sha256": "035f3aea0ece3b93f093e8e03b5975baf21a073f96e8ddfd72f8655d3dd15a7f",
+      "raw_val_shape": [
+        12981,
+        15
+      ],
+      "semantic_train_max_abs_diff": 0.0,
+      "semantic_val_max_abs_diff": 0.0,
+      "semantic_stats_max_diff_mean": 1.2975224283895415e-08,
+      "semantic_stats_max_diff_std": 1.3548302590926653e-08,
+      "matched_raw_train_sha256": "e33df79c603803e658e726aaf0cfaf4ed2db89333970616a464f010dc0c630c0",
+      "matched_raw_val_sha256": "bba333513663f0d5fa010e05e807909b505f8636b3c3dc11b96ccd7665cf55ed",
+      "matched_train_max_abs_diff": 0.0,
+      "matched_val_max_abs_diff": 0.0,
+      "matched_stats_max_diff_mean": 1.2413018382062546e-06,
+      "matched_stats_max_diff_std": 8.317675153080017e-07,
+      "perm_train_bijection": true,
+      "perm_val_bijection": true,
+      "checkpoint_sha256": "ded92d1d29ac26db56b3967f322fdbcca1143a527deb26abbafc0e9c3a54bdc8",
+      "pass": true
+    },
+    "2026": {
+      "raw_train_sha256": "6c59cb56ec2930d3c00d7457f7b9ab0db612746cc3b5d6a4336e2cae5177a06f",
+      "raw_train_shape": [
+        103853,
+        15
+      ],
+      "raw_val_sha256": "9f7f6d0b9ba90ddf23eb3d50c14ee732c6267d99b403449a31e875ad10cd2859",
+      "raw_val_shape": [
+        12981,
+        15
+      ],
+      "semantic_train_max_abs_diff": 0.0,
+      "semantic_val_max_abs_diff": 0.0,
+      "semantic_stats_max_diff_mean": 7.122253758984343e-09,
+      "semantic_stats_max_diff_std": 1.2330171828001113e-08,
+      "matched_raw_train_sha256": "6fa57fc9bc82a3cebeb80fbe1435ab5a350b704e068b2ae134110e9d026ba9e3",
+      "matched_raw_val_sha256": "4d9d79a60f89803dc472ff3ae55b2f7740ee2ffdd1ed3c4e9e9f90f1549d0ac4",
+      "matched_train_max_abs_diff": 0.0,
+      "matched_val_max_abs_diff": 0.0,
+      "matched_stats_max_diff_mean": 9.395828541869378e-07,
+      "matched_stats_max_diff_std": 8.95769339592789e-07,
+      "perm_train_bijection": true,
+      "perm_val_bijection": true,
+      "checkpoint_sha256": "01792132650aa54a307ede0c0e26e0734baa4aa7f5148ef2db02fc033a126909",
+      "pass": true
+    }
+  },
+  "all_pass": true
+}

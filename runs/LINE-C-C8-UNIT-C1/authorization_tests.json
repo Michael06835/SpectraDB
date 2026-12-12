@@ -1,0 +1,148 @@
+{
+  "schema": "line-c/c8-unit-c1/authorization-tests/v1",
+  "n": 20,
+  "n_pass": 20,
+  "results": [
+    {
+      "case": "positive_synthetic_authorization",
+      "pass": true,
+      "actual": {
+        "freeze_ok": true,
+        "approval_ok": true
+      }
+    },
+    {
+      "case": "missing_approval",
+      "expected": "No such file",
+      "actual": "[Errno 2] No such file or directory: 'E:\\\\Projects\\\\曦源计划\\\\数据\\\\SpectraDB\\\\runs\\\\LINE-C-C8-UNIT-C1\\\\tmp\\\\nope.json'",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "empty_approver",
+      "expected": "approved_by empty",
+      "actual": "approved_by empty",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "bad_time",
+      "expected": "not a valid ISO",
+      "actual": "approval.approved_at not a valid ISO datetime",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "wrong_freeze_binding",
+      "expected": "not bound",
+      "actual": "approval not bound to this freeze sha",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "status_not_frozen",
+      "expected": "is not FROZEN",
+      "actual": "freeze status 'CANDIDATE' is not FROZEN",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "fictional_144_ids",
+      "expected": "trained does not match",
+      "actual": "freeze trained does not match authoritative set",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "wrong_180_set",
+      "expected": "c8 does not match",
+      "actual": "freeze c8 does not match authoritative set",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "wrong_12_set",
+      "expected": "excluded does not match",
+      "actual": "freeze excluded does not match authoritative set",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "checkpoint_sha",
+      "expected": "asset sha mismatch",
+      "actual": "asset sha mismatch: models\\LC-C2-CONCAT_LINEAR-IR_Raman-Shared14-S123.pt",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "config_sha",
+      "expected": "asset sha mismatch",
+      "actual": "asset sha mismatch: models\\LC-C2-CONCAT_LINEAR-IR_Raman-Shared14-S123.json",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "threshold_sha",
+      "expected": "asset sha mismatch",
+      "actual": "asset sha mismatch: deps\\thresholds.json",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "missing_dependency",
+      "expected": "asset missing",
+      "actual": "asset missing: deps\\split.npz",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "empty_assets",
+      "expected": "empty asset table",
+      "actual": "empty asset table",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "matrix_sha",
+      "expected": "matrix sha mismatch",
+      "actual": "experiment matrix sha mismatch",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "output_conflict",
+      "expected": "output dir exists",
+      "actual": "output dir exists",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "duplicate_lock",
+      "expected": "already claimed",
+      "actual": "execution lock already claimed",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "synthetic_in_real_namespace",
+      "expected": "synthetic approval",
+      "actual": "synthetic approval cannot authorize real execution",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "duplicate_json_key",
+      "expected": "duplicate json key",
+      "actual": "duplicate json key: 'a'",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "case": "path_escape",
+      "expected": "path escape",
+      "actual": "path escape not allowed: ../escape.txt",
+      "rejected": true,
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "line-c/c2-r1/threshold-algorithm-tests/v1",
+  "tolerance": 1e-10,
+  "results": [
+    {
+      "test": "threshold_all_tied",
+      "pass": true,
+      "detail": {
+        "threshold": 0.42,
+        "actual_f1": 0.6013986013986014,
+        "reported_best_f1": 0.6013986013986014,
+        "sklearn_best": 0.6013986013986014
+      }
+    },
+    {
+      "test": "threshold_saturated",
+      "pass": true,
+      "detail": {
+        "threshold": 0.0,
+        "actual_f1": 0.46449136276391556,
+        "reported_best_f1": 0.46449136276391556,
+        "sklearn_best": 0.46449136276391556
+      }
+    },
+    {
+      "test": "threshold_tie_mixed",
+      "pass": true,
+      "detail": {
+        "threshold": 0.9,
+        "actual_f1": 0.5830903790087464,
+        "reported_best_f1": 0.5830903790087464,
+        "sklearn_best": 0.5830903790087464
+      }
+    },
+    {
+      "test": "threshold_rare",
+      "pass": true,
+      "detail": {
+        "threshold": 0.9528114494090658,
+        "actual_f1": 0.02197802197802198,
+        "reported_best_f1": 0.02197802197802198,
+        "sklearn_best": 0.02197802197802198
+      }
+    },
+    {
+      "test": "threshold_real_c2",
+      "pass": true,
+      "detail": {
+        "threshold": 0.3942786455154419,
+        "actual_f1": 0.9913584514344971,
+        "reported_best_f1": 0.9913584514344971,
+        "sklearn_best": 0.9913584514344971
+      }
+    }
+  ],
+  "n_tests": 5,
+  "n_pass": 5
+}

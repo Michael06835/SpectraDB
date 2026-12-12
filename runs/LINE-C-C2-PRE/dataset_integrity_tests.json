@@ -1,0 +1,23 @@
+{
+  "schema": "line-c/c2-pre/dataset-integrity/v1",
+  "records": [
+    {
+      "task": "Shared14",
+      "n_modalities": 3,
+      "n_rows": 103853,
+      "row_mapping_ok": true,
+      "label_shape": [
+        14
+      ]
+    },
+    {
+      "task": "UVSPEC15",
+      "n_modalities": 3,
+      "n_rows": 103853,
+      "row_mapping_ok": true,
+      "label_shape": [
+        15
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "line-c/c5/random-projection-manifest/v1",
+  "rng": 20261207,
+  "shape": [
+    15,
+    256
+  ],
+  "dtype": "float64",
+  "path": "cache/line_c/conditions/R_fixed.npy",
+  "sha256": "6d3026c8ba275785cfc59a8309a431b11710a4a56964d1d15b9b63ce0a4d093f",
+  "used_by": "matched 条件（投影后独立 Train-only z-score）"
+}

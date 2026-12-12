@@ -1,0 +1,38 @@
+{
+  "schema": "line-c/c8/test-run-record/v1",
+  "executed_at": "2026-12-12T01:22:00+08:00",
+  "frozen_sha256": "584b415184e06dc16f32a40d5858516f57af0d7695771da013b6369e042904d5",
+  "approval_sha256": "83037eb271f64cb1f06d741f62813e28492c6a358f74e74151c1ffd8af346490",
+  "predictions_manifest": {
+    "n_main": 180,
+    "n_aux": 36,
+    "n_gate": 72,
+    "n_encoders": 18,
+    "rows": 12981,
+    "verified": {
+      "main": 180,
+      "aux": 36,
+      "gate": 72,
+      "thresholds": 180,
+      "encoder": 18
+    }
+  },
+  "state": "PREDICTIONS_COMPLETE",
+  "lock_present": true,
+  "assets_files": 1393,
+  "assets_sha256_list": "runs/LINE-C-C8-TEST-PREDICTIONS/asset_sha256.json",
+  "verification": {
+    "state_predictions_complete": true,
+    "rows_12981": true,
+    "main_180": true,
+    "aux_36": true,
+    "gate_72": true,
+    "thresholds_180": true,
+    "encoder_18": true,
+    "scaffolds_2853": true,
+    "draw_2000x2853": true,
+    "no_issues": true
+  },
+  "pass": true,
+  "note": "一次性执行；锁保留；不自动重跑"
+}

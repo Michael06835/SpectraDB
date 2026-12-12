@@ -1,0 +1,130 @@
+{
+  "schema": "line-c/c6-pre/dualhead-gradient/v1",
+  "n_tests": 14,
+  "n_pass": 14,
+  "failed": [],
+  "status": "PASS",
+  "note": "AdamW 下辅助分支即使 λ=0 也可能因参数进入 optimizer 而产生weight decay/动量更新差异；本报告只声明梯度层面无辅助损失贡献",
+  "results": [
+    {
+      "test": "aux_dualhead_concat_params",
+      "pass": true,
+      "detail": {
+        "expected": 408605,
+        "actual": 408605
+      }
+    },
+    {
+      "test": "aux_dualhead_concat_main_only",
+      "pass": true,
+      "detail": {
+        "main_head": 34.95074251294136,
+        "aux_head": 0.0,
+        "proj": 0.0,
+        "gate": 0.0,
+        "trunk": 100.97211104631424
+      }
+    },
+    {
+      "test": "aux_dualhead_concat_aux_only",
+      "pass": true,
+      "detail": {
+        "main_head": 0.0,
+        "aux_head": 39.448286563158035,
+        "proj": 0.0,
+        "gate": 0.0,
+        "trunk": 100.77358257770538
+      }
+    },
+    {
+      "test": "aux_dualhead_concat_total",
+      "pass": true,
+      "detail": {
+        "main_head": 34.95074251294136,
+        "aux_head": 11.83448712527752,
+        "gate": 0.0
+      }
+    },
+    {
+      "test": "aux_dualhead_concat_lambda0_loss_equal",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "aux_dualhead_concat_lambda0_no_aux_grad",
+      "pass": true,
+      "detail": {
+        "aux_head": 0.0,
+        "main_head": 34.95074251294136
+      }
+    },
+    {
+      "test": "aux_dualhead_concat_optimizer_match",
+      "pass": true,
+      "detail": {
+        "opt": 408605,
+        "model": 408605
+      }
+    },
+    {
+      "test": "aux_dualhead_chem_label_params",
+      "pass": true,
+      "detail": {
+        "expected": 219463,
+        "actual": 219463
+      }
+    },
+    {
+      "test": "aux_dualhead_chem_label_main_only",
+      "pass": true,
+      "detail": {
+        "main_head": 9.523292422294617,
+        "aux_head": 0.0,
+        "proj": 43.28693827986717,
+        "gate": 1.3012504130601883,
+        "trunk": 0.0
+      }
+    },
+    {
+      "test": "aux_dualhead_chem_label_aux_only",
+      "pass": true,
+      "detail": {
+        "main_head": 0.0,
+        "aux_head": 30.87148281931877,
+        "proj": 30.893971368670464,
+        "gate": 0.0,
+        "trunk": 0.0
+      }
+    },
+    {
+      "test": "aux_dualhead_chem_label_total",
+      "pass": true,
+      "detail": {
+        "main_head": 9.523292422294617,
+        "aux_head": 9.261444449424744,
+        "gate": 1.3012504130601883
+      }
+    },
+    {
+      "test": "aux_dualhead_chem_label_lambda0_loss_equal",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "aux_dualhead_chem_label_lambda0_no_aux_grad",
+      "pass": true,
+      "detail": {
+        "aux_head": 0.0,
+        "main_head": 9.523292422294617
+      }
+    },
+    {
+      "test": "aux_dualhead_chem_label_optimizer_match",
+      "pass": true,
+      "detail": {
+        "opt": 219463,
+        "model": 219463
+      }
+    }
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "schema": "line-c/c8-pre-r1/synthetic-e2e/v1",
+  "n_configs": 36,
+  "records": [
+    {
+      "config": "aux_dualhead_chem_label",
+      "lambda": 0.0,
+      "task": "Shared14",
+      "params": 219463,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.6858974358974359,
+      "thresholds_verified": false,
+      "aux_shape": [
+        4,
+        15
+      ]
+    },
+    {
+      "config": "aux_dualhead_chem_label",
+      "lambda": 0.0,
+      "task": "UVSPEC15",
+      "params": 219978,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.6351851851851851,
+      "thresholds_verified": true,
+      "aux_shape": [
+        4,
+        14
+      ]
+    },
+    {
+      "config": "aux_dualhead_chem_label",
+      "lambda": 0.3,
+      "task": "Shared14",
+      "params": 219463,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.6990740740740741,
+      "thresholds_verified": false,
+      "aux_shape": [
+        4,
+        15
+      ]
+    },
+    {
+      "config": "aux_dualhead_chem_label",
+      "lambda": 0.3,
+      "task": "UVSPEC15",
+      "params": 219978,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.6666666666666667,
+      "thresholds_verified": false,
+      "aux_shape": [
+        4,
+        14
+      ]
+    },
+    {
+      "config": "aux_dualhead_concat",
+      "lambda": 0.0,
+      "task": "Shared14",
+      "params": 408605,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.7628205128205129,
+      "thresholds_verified": false,
+      "aux_shape": [
+        4,
+        15
+      ]
+    },
+    {
+      "config": "aux_dualhead_concat",
+      "lambda": 0.0,
+      "task": "UVSPEC15",
+      "params": 408605,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.6180555555555556,
+      "thresholds_verified": false,
+      "aux_shape": [
+        4,
+        14
+      ]
+    },
+    {
+      "config": "aux_dualhead_concat",
+      "lambda": 0.1,
+      "task": "Shared14",
+      "params": 408605,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.6333333333333332,
+      "thresholds_verified": false,
+      "aux_shape": [
+        4,
+        15
+      ]
+    },
+    {
+      "config": "aux_dualhead_concat",
+      "lambda": 0.1,
+      "task": "UVSPEC15",
+      "params": 408605,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.5405982905982907,
+      "thresholds_verified": false,
+      "aux_shape": [
+        4,
+        14
+      ]
+    },
+    {
+      "config": "aux_dualhead_concat",
+      "lambda": 0.3,
+      "task": "Shared14",
+      "params": 408605,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.775,
+      "thresholds_verified": false,
+      "aux_shape": [
+        4,
+        15
+      ]
+    },
+    {
+      "config": "aux_dualhead_concat",
+      "lambda": 0.3,
+      "task": "UVSPEC15",
+      "params": 408605,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.6611111111111112,
+      "thresholds_verified": true,
+      "aux_shape": [
+        4,
+        14
+      ]
+    },
+    {
+      "config": "aux_dualhead_concat",
+      "lambda": 1.0,
+      "task": "Shared14",
+      "params": 408605,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.6805555555555555,
+      "thresholds_verified": false,
+      "aux_shape": [
+        4,
+        15
+      ]
+    },
+    {
+      "config": "aux_dualhead_concat",
+      "lambda": 1.0,
+      "task": "UVSPEC15",
+      "params": 408605,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.7414529914529914,
+      "thresholds_verified": false,
+      "aux_shape": [
+        4,
+        14
+      ]
+    },
+    {
+      "config": "capacity_matched_mlp",
+      "lambda": -1.0,
+      "task": "Shared14",
+      "params": 150350,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.6472222222222221,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "capacity_matched_mlp",
+      "lambda": -1.0,
+      "task": "UVSPEC15",
+      "params": 150543,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.6175213675213674,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "chem_label_gate",
+      "lambda": -1.0,
+      "task": "Shared14",
+      "params": 213688,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.5717592592592592,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "chem_label_gate",
+      "lambda": -1.0,
+      "task": "UVSPEC15",
+      "params": 214588,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.7569444444444443,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "chem_sample_gate",
+      "lambda": -1.0,
+      "task": "Shared14",
+      "params": 152081,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.7754629629629629,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "chem_sample_gate",
+      "lambda": -1.0,
+      "task": "UVSPEC15",
+      "params": 152210,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.6923076923076923,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "concat_linear",
+      "lambda": -1.0,
+      "task": "Shared14",
+      "params": 7182,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.5934343434343433,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "concat_linear",
+      "lambda": -1.0,
+      "task": "UVSPEC15",
+      "params": 7695,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.7175925925925926,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "concat_mlp",
+      "lambda": -1.0,
+      "task": "Shared14",
+      "params": 269838,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.601010101010101,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "concat_mlp",
+      "lambda": -1.0,
+      "task": "UVSPEC15",
+      "params": 270351,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.6495726495726495,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "concat_proj",
+      "lambda": -1.0,
+      "task": "Shared14",
+      "params": 104078,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.7268518518518517,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "concat_proj",
+      "lambda": -1.0,
+      "task": "UVSPEC15",
+      "params": 104463,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.6517094017094016,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "generic_attention",
+      "lambda": -1.0,
+      "task": "Shared14",
+      "params": 166542,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.5810185185185185,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "generic_attention",
+      "lambda": -1.0,
+      "task": "UVSPEC15",
+      "params": 166671,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.6161616161616161,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "label_gate",
+      "lambda": -1.0,
+      "task": "Shared14",
+      "params": 209848,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.7200854700854701,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "label_gate",
+      "lambda": -1.0,
+      "task": "UVSPEC15",
+      "params": 210748,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.736111111111111,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "label_gate_2m",
+      "lambda": -1.0,
+      "task": "Shared14",
+      "params": 140586,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.6004273504273504,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "label_gate_2m",
+      "lambda": -1.0,
+      "task": "UVSPEC15",
+      "params": 141229,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.705128205128205,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "sample_gate",
+      "lambda": -1.0,
+      "task": "Shared14",
+      "params": 150161,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.7072649572649573,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "sample_gate",
+      "lambda": -1.0,
+      "task": "UVSPEC15",
+      "params": 150290,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.6587301587301587,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "single_head",
+      "lambda": -1.0,
+      "task": "Shared14",
+      "params": 3598,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.7592592592592592,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "single_head",
+      "lambda": -1.0,
+      "task": "UVSPEC15",
+      "params": 3855,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.7074074074074074,
+      "thresholds_verified": true,
+      "aux_shape": null
+    },
+    {
+      "config": "static_weight",
+      "lambda": -1.0,
+      "task": "Shared14",
+      "params": 100497,
+      "logits_shape": [
+        4,
+        14
+      ],
+      "macro_ap": 0.673611111111111,
+      "thresholds_verified": false,
+      "aux_shape": null
+    },
+    {
+      "config": "static_weight",
+      "lambda": -1.0,
+      "task": "UVSPEC15",
+      "params": 100626,
+      "logits_shape": [
+        4,
+        15
+      ],
+      "macro_ap": 0.5833333333333333,
+      "thresholds_verified": false,
+      "aux_shape": null
+    }
+  ],
+  "note": "合成端到端仅验证工程路径，不产生科学结论"
+}

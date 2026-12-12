@@ -1,0 +1,29 @@
+{
+  "n": 6,
+  "conditions": [
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S42",
+      "sha256": "d62890a96e1f43954413dce84797dfc4aaa128f0547ac2e1d97ebd14b0531abe"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S123",
+      "sha256": "07f8b3656d64edc26250ce8bc9737f0a04723ba92082b1a6d06ad058e771f23f"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S2026",
+      "sha256": "fb93367fa4871e9e31c308af61d960f463e85fc18c8d5590042a8c455abbda15"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S42",
+      "sha256": "5fe0f0b0776e754c1d2fa33b9e54de2663408d28ac37f2f6b22a6aafb3c3c3a4"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S123",
+      "sha256": "e34a56f55894279a5801c426c56eaea9a7365c2c0fe55a6ff3392e604dcf7d5d"
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S2026",
+      "sha256": "8978b883d8271b17605993305970bfb1aced4e37c5255095658e52e027a33f8a"
+    }
+  ]
+}

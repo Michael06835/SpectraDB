@@ -1,0 +1,15 @@
+{
+  "schema": "line-c/c8/condition/v1",
+  "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S123",
+  "split": "val",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "config": "generic_attention",
+  "modalities": "IR+Raman+UVVIS",
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "b136b781c1728c9c936d9b12bcc4cd9bc9b1fa8be495622c20ab8399b94695f0",
+  "probs_sha256": "efca3cf52737caf16f942897268c4d3c1190209ca9b42b0ad2059db99ef88ef7",
+  "threshold_source": "runs\\LINE-C-C3\\runs\\LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S123\\thresholds.json",
+  "device": "cpu",
+  "created_at": "2026-12-10T16:02:10.937850+08:00"
+}

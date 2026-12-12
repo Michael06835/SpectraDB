@@ -1,0 +1,12 @@
+{
+  "condition": "PROBAVG|Raman+UVVIS|UVSPEC15|S2026",
+  "task": "UVSPEC15",
+  "seed": 2026,
+  "kind": "prob_average",
+  "average": "probabilities (not logits), equal weights",
+  "sources": [
+    "d90c0c9e18da9cc5da4b04207d475c5062c65436b1bc74ed0ba9f0925bc6570d",
+    "da92a422e1dcb7430242fc0255720b486c44b32f5af7f981fe8440d52376d8f7"
+  ],
+  "created_at": "2026-12-08T10:43:53.008801+08:00"
+}

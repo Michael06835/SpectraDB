@@ -1,0 +1,7 @@
+{
+  "best_epoch": 12,
+  "best_val_main_macro_ap": 0.980959025864818,
+  "epochs_run": 20,
+  "reloaded_ap": 0.980959025864818,
+  "reload_consistent": true
+}

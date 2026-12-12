@@ -1,0 +1,14 @@
+{
+  "schema": "line-c/c8-unit-c1-r1/acceptance/v1",
+  "n": 48,
+  "n_pass": 47,
+  "n_skipped": 1,
+  "skipped_cases": [
+    "symlink escape"
+  ],
+  "source_sha256": "75cdfba2a2abd7e69fedf62b1d547de4b0ff2a1e88be563ce868655569a34f90",
+  "source_sha_expected": "75cdfba2a2abd7e69fedf62b1d547de4b0ff2a1e88be563ce868655569a34f90",
+  "protocol_identity_ok": true,
+  "locked_unchanged": true,
+  "status": "PASS"
+}

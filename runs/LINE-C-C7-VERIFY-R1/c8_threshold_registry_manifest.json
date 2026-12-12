@@ -1,0 +1,13 @@
+{
+  "schema": "line-c/c8/threshold-registry/v1",
+  "n": 180,
+  "sha256": "6c483a1618a9ce5dbc0c3498403e526b0c104ab541b94d3d52de8500aa8b5702",
+  "policies": [
+    "C2-R1 corrected",
+    "C2-R1 corrected grouped thresholds",
+    "line-b-frozen",
+    "model validation-f1 (frozen file)",
+    "normal chem_label_gate frozen"
+  ],
+  "note": "C2 条件使用 C2-R1 修正阈值；best_single 使用 Line B 冻结阈值；mask 仅 0.5 + 正常模型冻结阈值（不重拟合）"
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "line-c/c7-pre/protocol-ambiguity/v1",
+  "status": "OPEN_FOR_HUMAN_REVIEW",
+  "items": [
+    {
+      "id": "A1",
+      "topic": "capacity_matched_mlp 的定位",
+      "text": "SAP 将 capacity_matched_mlp 列为探索性容量匹配对照；而 HC3 需要 sample_gate − capacity_matched_mlp 作为判定比较。两者是否冲突、该比较是否属于确认性判据，需人工明确。",
+      "impact": "HC3 判定口径"
+    },
+    {
+      "id": "A2",
+      "topic": "模型角色",
+      "text": "协议未明确'研究主模型'与'Validation 性能最佳模型'在 C8 评价中的优先次序。",
+      "impact": "C8 主评价对象"
+    },
+    {
+      "id": "A3",
+      "topic": "辅助监督 λ 是否可进入最终模型",
+      "text": "C6 未获稳定增益；协议未规定 λ 选择规则及是否允许在最终模型中启用辅助监督。",
+      "impact": "最终模型配置"
+    },
+    {
+      "id": "A4",
+      "topic": "跨架构选模",
+      "text": "协议未明确是否允许在 concat_proj / capacity_matched_mlp 与 chem_label_gate 之间做选模。",
+      "impact": "选模公平性"
+    },
+    {
+      "id": "A5",
+      "topic": "结构子群分析的前置",
+      "text": "若结构库未恢复，协议要求结构子群分析标记 NOT EXECUTED；是否阻塞整个 C7 或仅阻塞子群部分，需人工确认。",
+      "impact": "C7 放行范围"
+    }
+  ]
+}

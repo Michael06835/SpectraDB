@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-UVSPEC15-S123",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "config": "concat_linear",
+  "device": "cuda",
+  "probs_sha256": "d026f2763d01116093385cf75d9cd358168ead3e416bb1683027daca09554e2e",
+  "row_index_sha256": "6771a6ff24da3867da4d238a99fac8533cdef1f128030bf007ead7ca6b4cd761",
+  "labels_sha256": "4109a6f91392b086ed0260ec21e0f5415e8d4369d9b216027a7eec838702f383"
+}

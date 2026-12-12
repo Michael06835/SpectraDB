@@ -1,0 +1,815 @@
+{
+  "HC1": {
+    "Shared14": {
+      "status": "PROVISIONAL_SUPPORTED_UNSTABLE_CI",
+      "wins": [
+        "linear3-best",
+        "mlp3-best",
+        "sample-best",
+        "label-best",
+        "chem-best",
+        "avg3-best"
+      ],
+      "unstable_wins": [
+        "linear3-best",
+        "mlp3-best",
+        "sample-best",
+        "label-best",
+        "chem-best",
+        "avg3-best"
+      ],
+      "detail": {
+        "linear3-best": {
+          "delta": 0.01655637023242566,
+          "ci": [
+            0.010785123492948892,
+            0.05844709447337025
+          ],
+          "n_valid": 1734,
+          "valid_ratio": 0.867
+        },
+        "mlp3-best": {
+          "delta": 0.020737358523392573,
+          "ci": [
+            0.014833923029990237,
+            0.04834952508045523
+          ],
+          "n_valid": 1734,
+          "valid_ratio": 0.867
+        },
+        "sample-best": {
+          "delta": 0.008758114002876183,
+          "ci": [
+            0.002281370581790088,
+            0.06397445711817046
+          ],
+          "n_valid": 1734,
+          "valid_ratio": 0.867
+        },
+        "label-best": {
+          "delta": 0.009840322643978308,
+          "ci": [
+            0.004608745416958923,
+            0.03465957204291331
+          ],
+          "n_valid": 1734,
+          "valid_ratio": 0.867
+        },
+        "chem-best": {
+          "delta": 0.013543005066718572,
+          "ci": [
+            0.007411131414008038,
+            0.05586613159825078
+          ],
+          "n_valid": 1734,
+          "valid_ratio": 0.867
+        },
+        "avg3-best": {
+          "delta": 0.007593013752794642,
+          "ci": [
+            0.00025402379441778186,
+            0.01114782640265295
+          ],
+          "n_valid": 1734,
+          "valid_ratio": 0.867
+        },
+        "sample-static": {
+          "delta": -0.011466078870240315,
+          "ci": [
+            -0.014013028093050594,
+            0.02367445571351101
+          ],
+          "n_valid": 1734,
+          "valid_ratio": 0.867
+        },
+        "label-sample": {
+          "delta": 0.0010822086411021263,
+          "ci": [
+            -0.03852603226414701,
+            0.006602431434808203
+          ],
+          "n_valid": 1734,
+          "valid_ratio": 0.867
+        }
+      }
+    },
+    "UVSPEC15": {
+      "status": "SUPPORTED",
+      "wins": [
+        "linear3-best",
+        "mlp3-best",
+        "sample-best",
+        "label-best",
+        "chem-best",
+        "avg3-best"
+      ],
+      "unstable_wins": [],
+      "detail": {
+        "linear3-best": {
+          "delta": 0.012383257808868545,
+          "ci": [
+            0.008173691833254651,
+            0.020361173163407385
+          ],
+          "n_valid": 2000,
+          "valid_ratio": 1.0
+        },
+        "mlp3-best": {
+          "delta": 0.016653611260561602,
+          "ci": [
+            0.011537381916657766,
+            0.028357679479324608
+          ],
+          "n_valid": 2000,
+          "valid_ratio": 1.0
+        },
+        "sample-best": {
+          "delta": 0.010182571941167192,
+          "ci": [
+            0.006326303337085146,
+            0.018332306531991006
+          ],
+          "n_valid": 2000,
+          "valid_ratio": 1.0
+        },
+        "label-best": {
+          "delta": 0.008467383397229447,
+          "ci": [
+            0.0047060685690193775,
+            0.015440737936702843
+          ],
+          "n_valid": 2000,
+          "valid_ratio": 1.0
+        },
+        "chem-best": {
+          "delta": 0.009538790642430017,
+          "ci": [
+            0.005882245463206933,
+            0.017100037311620592
+          ],
+          "n_valid": 2000,
+          "valid_ratio": 1.0
+        },
+        "avg3-best": {
+          "delta": 0.008410811246982139,
+          "ci": [
+            0.004949721927445791,
+            0.015793089251313234
+          ],
+          "n_valid": 2000,
+          "valid_ratio": 1.0
+        },
+        "sample-static": {
+          "delta": -0.00434343402521468,
+          "ci": [
+            -0.007968049389943822,
+            -0.0029221788956647014
+          ],
+          "n_valid": 2000,
+          "valid_ratio": 1.0
+        },
+        "label-sample": {
+          "delta": -0.0017151885439377439,
+          "ci": [
+            -0.005545644931159212,
+            0.0004971475436440505
+          ],
+          "n_valid": 2000,
+          "valid_ratio": 1.0
+        }
+      }
+    }
+  },
+  "HC2": {
+    "Shared14": {
+      "mlp3-mlp2": {
+        "delta": 0.0012810684763096363,
+        "ci": [
+          -0.03873204876424884,
+          0.0031184567912926806
+        ],
+        "n_valid": 1734
+      },
+      "linear3-linear2": {
+        "delta": 0.0022848886306416163,
+        "ci": [
+          -0.00043537616489287373,
+          0.005936998071080897
+        ],
+        "n_valid": 1734
+      },
+      "avg3-avg2": {
+        "delta": -0.0023195462321021765,
+        "ci": [
+          -0.00793824436380111,
+          0.00012168765905362452
+        ],
+        "n_valid": 1734
+      }
+    },
+    "UVSPEC15": {
+      "mlp3-mlp2": {
+        "delta": 0.0016564193150959694,
+        "ci": [
+          0.0007855073760706793,
+          0.0033483254461808523
+        ],
+        "n_valid": 2000
+      },
+      "linear3-linear2": {
+        "delta": 0.0024565719211467516,
+        "ci": [
+          0.0008322740832773696,
+          0.005123941582085476
+        ],
+        "n_valid": 2000
+      },
+      "avg3-avg2": {
+        "delta": -0.0026331598050007474,
+        "ci": [
+          -0.006410140069682307,
+          -0.0009962482253040488
+        ],
+        "n_valid": 2000
+      }
+    }
+  },
+  "HC3": {
+    "Shared14": {
+      "sample-static": {
+        "delta": -0.011466078870240315,
+        "ci": [
+          -0.014013028093050594,
+          0.02367445571351101
+        ],
+        "dir": "insufficient",
+        "n_valid": 1734
+      },
+      "label-sample": {
+        "delta": 0.0010822086411021263,
+        "ci": [
+          -0.03852603226414701,
+          0.006602431434808203
+        ],
+        "dir": "insufficient",
+        "n_valid": 1734
+      },
+      "sample-capacity": {
+        "delta": -0.011207944096191635,
+        "ci": [
+          -0.014303521724620114,
+          0.03585556628287017
+        ],
+        "dir": "insufficient",
+        "n_valid": 1734
+      }
+    },
+    "UVSPEC15": {
+      "sample-static": {
+        "delta": -0.00434343402521468,
+        "ci": [
+          -0.007968049389943822,
+          -0.0029221788956647014
+        ],
+        "dir": "negative",
+        "n_valid": 2000
+      },
+      "label-sample": {
+        "delta": -0.0017151885439377439,
+        "ci": [
+          -0.005545644931159212,
+          0.0004971475436440505
+        ],
+        "dir": "insufficient",
+        "n_valid": 2000
+      },
+      "sample-capacity": {
+        "delta": -0.006417945235718185,
+        "ci": [
+          -0.010947854767419763,
+          -0.004619974176885072
+        ],
+        "dir": "negative",
+        "n_valid": 2000
+      }
+    }
+  },
+  "HC4": {
+    "Shared14": {
+      "chem-matched": {
+        "delta": 0.0005121776820592819,
+        "ci": [
+          -0.0021675521984875425,
+          0.01897597223234661
+        ],
+        "n_valid": 1734
+      },
+      "chem-perm_infer": {
+        "delta": 0.0021695089105438306,
+        "ci": [
+          0.000590359894675981,
+          0.04230726324033374
+        ],
+        "n_valid": 1734
+      },
+      "chem-perm_train": {
+        "delta": 0.0010978916848222535,
+        "ci": [
+          -0.0013997737272205555,
+          0.024725284677922902
+        ],
+        "n_valid": 1734
+      }
+    },
+    "UVSPEC15": {
+      "chem-matched": {
+        "delta": 0.0005570745672839698,
+        "ci": [
+          -0.0016072649341698007,
+          0.004742601727662076
+        ],
+        "n_valid": 2000
+      },
+      "chem-perm_infer": {
+        "delta": 0.0009439662545593178,
+        "ci": [
+          3.3705973670167255e-05,
+          0.0017792988312571151
+        ],
+        "n_valid": 2000
+      },
+      "chem-perm_train": {
+        "delta": 0.0006658497180123124,
+        "ci": [
+          -0.0008334272054350361,
+          0.004294540695050253
+        ],
+        "n_valid": 2000
+      }
+    }
+  },
+  "HC5": {
+    "status": "DESCRIPTIVE",
+    "note": "Gate 权重非因果贡献、非置信度、非完整 XAI"
+  },
+  "HC6": {
+    "Shared14": {
+      "delta_concat": {
+        "point": 0.0012810684763096363,
+        "ci": [
+          -0.03873204876424884,
+          0.0031184567912926806
+        ]
+      },
+      "delta_chem": {
+        "point": -0.0002956564480161017,
+        "ci": [
+          -0.003893222168553844,
+          0.03297275043437358
+        ],
+        "n_valid": 1734
+      },
+      "delta_mitigation": {
+        "point": -0.001576724924325738,
+        "ci": [
+          -0.005402232314766775,
+          0.06770476349780792
+        ]
+      },
+      "status": "NOT_APPLICABLE"
+    },
+    "UVSPEC15": {
+      "delta_concat": {
+        "point": 0.0016564193150959694,
+        "ci": [
+          0.0007855073760706793,
+          0.0033483254461808523
+        ]
+      },
+      "delta_chem": {
+        "point": 0.0028233118010223177,
+        "ci": [
+          0.0001304914271334871,
+          0.005382125023810159
+        ],
+        "n_valid": 2000
+      },
+      "delta_mitigation": {
+        "point": 0.001166892485926348,
+        "ci": [
+          -0.0023513069029156915,
+          0.0033958943430049105
+        ]
+      },
+      "status": "NOT_APPLICABLE"
+    }
+  },
+  "C6_AUX": [
+    {
+      "task": "Shared14",
+      "contrast": "aux01-aux0",
+      "delta": -5.248067894288629e-05,
+      "ci": [
+        -0.019879965136158143,
+        0.0005768152095224279
+      ],
+      "n_valid": 1734
+    },
+    {
+      "task": "Shared14",
+      "contrast": "aux03-aux0",
+      "delta": 0.00021962095756751973,
+      "ci": [
+        -0.016716437811940696,
+        0.000854070203568399
+      ],
+      "n_valid": 1734
+    },
+    {
+      "task": "Shared14",
+      "contrast": "aux10-aux0",
+      "delta": 2.6624940108706714e-05,
+      "ci": [
+        -0.018491423721390274,
+        0.000660055085333543
+      ],
+      "n_valid": 1734
+    },
+    {
+      "task": "Shared14",
+      "contrast": "auxchem03-auxchem0",
+      "delta": -0.0008635949342791956,
+      "ci": [
+        -0.031097509245380326,
+        0.0024022077234077273
+      ],
+      "n_valid": 1734
+    },
+    {
+      "task": "UVSPEC15",
+      "contrast": "aux01-aux0",
+      "delta": 0.00024041480455923767,
+      "ci": [
+        -0.0001374337931719936,
+        0.0005630140355665872
+      ],
+      "n_valid": 2000
+    },
+    {
+      "task": "UVSPEC15",
+      "contrast": "aux03-aux0",
+      "delta": 0.00016294396712231615,
+      "ci": [
+        -0.0003539608347610098,
+        0.000520209756304432
+      ],
+      "n_valid": 2000
+    },
+    {
+      "task": "UVSPEC15",
+      "contrast": "aux10-aux0",
+      "delta": -7.0264813621231e-05,
+      "ci": [
+        -0.0013456870882896637,
+        0.0003346895543406832
+      ],
+      "n_valid": 2000
+    },
+    {
+      "task": "UVSPEC15",
+      "contrast": "auxchem03-auxchem0",
+      "delta": -0.0015546421672545014,
+      "ci": [
+        -0.006985161036744203,
+        0.0004709873805792786
+      ],
+      "n_valid": 2000
+    }
+  ],
+  "C6_AUX_metrics": [
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S42",
+      "task": "Shared14",
+      "seed": 42,
+      "lambda": 0.0,
+      "aux_macro_ap": 0.12472249660487053,
+      "aux_macro_auroc": 0.5315992141480955,
+      "aux_macro_f1_05": 0.1647979841582007
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-Shared14-S42",
+      "task": "Shared14",
+      "seed": 42,
+      "lambda": 0.1,
+      "aux_macro_ap": 0.9844722610514921,
+      "aux_macro_auroc": 0.9991813876367492,
+      "aux_macro_f1_05": 0.9490282206174051
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-Shared14-S42",
+      "task": "Shared14",
+      "seed": 42,
+      "lambda": 0.3,
+      "aux_macro_ap": 0.9884935008907033,
+      "aux_macro_auroc": 0.9994391406845778,
+      "aux_macro_f1_05": 0.9549883011982021
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-Shared14-S42",
+      "task": "Shared14",
+      "seed": 42,
+      "lambda": 1.0,
+      "aux_macro_ap": 0.9893499202136559,
+      "aux_macro_auroc": 0.999493322361827,
+      "aux_macro_f1_05": 0.9581731027570186
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S123",
+      "task": "Shared14",
+      "seed": 123,
+      "lambda": 0.0,
+      "aux_macro_ap": 0.11265795619375371,
+      "aux_macro_auroc": 0.5332452279674658,
+      "aux_macro_f1_05": 0.129977904716446
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-Shared14-S123",
+      "task": "Shared14",
+      "seed": 123,
+      "lambda": 0.1,
+      "aux_macro_ap": 0.9826598811601267,
+      "aux_macro_auroc": 0.999015515145848,
+      "aux_macro_f1_05": 0.9438810181743819
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-Shared14-S123",
+      "task": "Shared14",
+      "seed": 123,
+      "lambda": 0.3,
+      "aux_macro_ap": 0.9837869426237574,
+      "aux_macro_auroc": 0.9990949541291979,
+      "aux_macro_f1_05": 0.9502506619594765
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-Shared14-S123",
+      "task": "Shared14",
+      "seed": 123,
+      "lambda": 1.0,
+      "aux_macro_ap": 0.9880744329040637,
+      "aux_macro_auroc": 0.9992859400556664,
+      "aux_macro_f1_05": 0.9572525691678248
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S2026",
+      "task": "Shared14",
+      "seed": 2026,
+      "lambda": 0.0,
+      "aux_macro_ap": 0.13877817121036828,
+      "aux_macro_auroc": 0.5682540923747029,
+      "aux_macro_f1_05": 0.153244043203138
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-Shared14-S2026",
+      "task": "Shared14",
+      "seed": 2026,
+      "lambda": 0.1,
+      "aux_macro_ap": 0.9778059849706157,
+      "aux_macro_auroc": 0.9987684668853788,
+      "aux_macro_f1_05": 0.9298623358368016
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-Shared14-S2026",
+      "task": "Shared14",
+      "seed": 2026,
+      "lambda": 0.3,
+      "aux_macro_ap": 0.9866053954872761,
+      "aux_macro_auroc": 0.9992602145590479,
+      "aux_macro_f1_05": 0.9511002726775959
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-Shared14-S2026",
+      "task": "Shared14",
+      "seed": 2026,
+      "lambda": 1.0,
+      "aux_macro_ap": 0.9871722967027099,
+      "aux_macro_auroc": 0.9993343729415218,
+      "aux_macro_f1_05": 0.9507384207019192
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "seed": 42,
+      "lambda": 0.0,
+      "aux_macro_ap": 0.15871848995105522,
+      "aux_macro_auroc": 0.47689135929904364,
+      "aux_macro_f1_05": 0.20961071352920982
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "seed": 42,
+      "lambda": 0.1,
+      "aux_macro_ap": 0.9797205092683948,
+      "aux_macro_auroc": 0.996967496840253,
+      "aux_macro_f1_05": 0.9357695470808897
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "seed": 42,
+      "lambda": 0.3,
+      "aux_macro_ap": 0.9847579834290904,
+      "aux_macro_auroc": 0.9972529363523205,
+      "aux_macro_f1_05": 0.9470575712096327
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "seed": 42,
+      "lambda": 1.0,
+      "aux_macro_ap": 0.9867435386207682,
+      "aux_macro_auroc": 0.9974616261614208,
+      "aux_macro_f1_05": 0.9499843358881274
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "seed": 123,
+      "lambda": 0.0,
+      "aux_macro_ap": 0.1853835335411917,
+      "aux_macro_auroc": 0.5533074023037717,
+      "aux_macro_f1_05": 0.20629714788620782
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "seed": 123,
+      "lambda": 0.1,
+      "aux_macro_ap": 0.9811895510356815,
+      "aux_macro_auroc": 0.9972834095615262,
+      "aux_macro_f1_05": 0.9407591066843333
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "seed": 123,
+      "lambda": 0.3,
+      "aux_macro_ap": 0.9853930725607153,
+      "aux_macro_auroc": 0.9976775701923103,
+      "aux_macro_f1_05": 0.9453676479190597
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "seed": 123,
+      "lambda": 1.0,
+      "aux_macro_ap": 0.987368365144194,
+      "aux_macro_auroc": 0.9978249463407736,
+      "aux_macro_f1_05": 0.950100897021854
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "seed": 2026,
+      "lambda": 0.0,
+      "aux_macro_ap": 0.1703639491996365,
+      "aux_macro_auroc": 0.43455814051100855,
+      "aux_macro_f1_05": 0.18111071303117615
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "seed": 2026,
+      "lambda": 0.1,
+      "aux_macro_ap": 0.9771715320549957,
+      "aux_macro_auroc": 0.996808187907163,
+      "aux_macro_f1_05": 0.9310080345116291
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "seed": 2026,
+      "lambda": 0.3,
+      "aux_macro_ap": 0.9809438028081318,
+      "aux_macro_auroc": 0.997214311957565,
+      "aux_macro_f1_05": 0.9422914115029277
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "seed": 2026,
+      "lambda": 1.0,
+      "aux_macro_ap": 0.983221051580271,
+      "aux_macro_auroc": 0.9975073711249497,
+      "aux_macro_f1_05": 0.9449065524141222
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S42",
+      "task": "Shared14",
+      "seed": 42,
+      "lambda": 0.0,
+      "aux_macro_ap": 0.1090249937530695,
+      "aux_macro_auroc": 0.5416202041793309,
+      "aux_macro_f1_05": 0.14913569314768554
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S42",
+      "task": "Shared14",
+      "seed": 42,
+      "lambda": 0.3,
+      "aux_macro_ap": 0.9738602721445574,
+      "aux_macro_auroc": 0.9983978140381974,
+      "aux_macro_f1_05": 0.9288485549814166
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S123",
+      "task": "Shared14",
+      "seed": 123,
+      "lambda": 0.0,
+      "aux_macro_ap": 0.09399551056757735,
+      "aux_macro_auroc": 0.4763611831791921,
+      "aux_macro_f1_05": 0.09109161305534963
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S123",
+      "task": "Shared14",
+      "seed": 123,
+      "lambda": 0.3,
+      "aux_macro_ap": 0.9791461515246429,
+      "aux_macro_auroc": 0.9986391548438946,
+      "aux_macro_f1_05": 0.9364579633500588
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S2026",
+      "task": "Shared14",
+      "seed": 2026,
+      "lambda": 0.0,
+      "aux_macro_ap": 0.0996567382724427,
+      "aux_macro_auroc": 0.48785096460942545,
+      "aux_macro_f1_05": 0.1326839421714928
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S2026",
+      "task": "Shared14",
+      "seed": 2026,
+      "lambda": 0.3,
+      "aux_macro_ap": 0.9738100669604258,
+      "aux_macro_auroc": 0.9982589484083451,
+      "aux_macro_f1_05": 0.9267477009453426
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "seed": 42,
+      "lambda": 0.0,
+      "aux_macro_ap": 0.1377106954918383,
+      "aux_macro_auroc": 0.41723754913873323,
+      "aux_macro_f1_05": 0.1328131716527008
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "seed": 42,
+      "lambda": 0.3,
+      "aux_macro_ap": 0.9770623065512706,
+      "aux_macro_auroc": 0.996474197272453,
+      "aux_macro_f1_05": 0.9331141906294195
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "seed": 123,
+      "lambda": 0.0,
+      "aux_macro_ap": 0.1654569490471571,
+      "aux_macro_auroc": 0.4424663095061878,
+      "aux_macro_f1_05": 0.1739199236802253
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "seed": 123,
+      "lambda": 0.3,
+      "aux_macro_ap": 0.9710816290865288,
+      "aux_macro_auroc": 0.9961340854234039,
+      "aux_macro_f1_05": 0.9199029129588387
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "seed": 2026,
+      "lambda": 0.0,
+      "aux_macro_ap": 0.188062968575497,
+      "aux_macro_auroc": 0.5054480395279085,
+      "aux_macro_f1_05": 0.17346318898491356
+    },
+    {
+      "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "seed": 2026,
+      "lambda": 0.3,
+      "aux_macro_ap": 0.9669533859033388,
+      "aux_macro_auroc": 0.9954178375715671,
+      "aux_macro_f1_05": 0.9167604924386954
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "line-c/c8/predictions/v1",
+  "summary": {
+    "n_main": 180,
+    "n_aux": 36,
+    "n_gate": 72,
+    "n_encoders": 18,
+    "rows": 12981,
+    "verified": {
+      "main": 180,
+      "aux": 36,
+      "gate": 72,
+      "thresholds": 180,
+      "encoder": 18
+    }
+  },
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "device_policy": {
+    "trained": "cuda",
+    "permuted_infer": "cpu",
+    "frozen_probs": "n/a"
+  }
+}

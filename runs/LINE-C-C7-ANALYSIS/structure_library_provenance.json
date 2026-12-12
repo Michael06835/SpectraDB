@@ -1,0 +1,11 @@
+{
+  "schema": "line-c/c7/structure-library-provenance/v1",
+  "path": "processed\\qm9s\\structures\\qm9s_structure_library.csv",
+  "sha256": "cfd5950dd290c6f31ad09d12056ba328cd98a76f8cd2ad2528a68a159c20627a",
+  "git_blob_commit": "ab1e85d",
+  "generator": "scripts/qm9s_structure_tools.py",
+  "build_report": "processed/qm9s/structures/build_structure_library_report.json",
+  "restored": true,
+  "regenerated": false,
+  "note": "从历史 Git 对象恢复原始字节，未重新生成"
+}

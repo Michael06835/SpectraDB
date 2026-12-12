@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-PROBAVG-Raman_UVVIS-Shared14-S42",
+  "task": "Shared14",
+  "seed": 42,
+  "config": "none_prob_average",
+  "device": "frozen_probs",
+  "probs_sha256": "17947da6c71179611657bf61c5bf983f402695e41c5501270586b62814931df1",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "1fea399dd881b734b337fe0ed691f5daefb76db362d522feb9996941e8984f6e"
+}

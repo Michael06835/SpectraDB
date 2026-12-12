@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S2026",
+  "task": "Shared14",
+  "seed": 2026,
+  "config": "static_weight",
+  "device": "cuda",
+  "probs_sha256": "a74b21f0a8bec5c746b3fad03e83ae6f23f97960088f0ee5c0986c65165d5553",
+  "row_index_sha256": "2a208c29c43b148dd12f15882e62fffc33c4f5cf40b999614fddf7a1ce185654",
+  "labels_sha256": "884d4f5db97afbecf12a605c68a30bfb6717f9068a8545d3df7f0d84ac9e1311"
+}

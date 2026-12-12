@@ -1,0 +1,20 @@
+{
+  "schema": "line-c/c7-pre/c6-statistical-supplement/v1",
+  "created_at": "2026-12-09T00:44:19.148034+08:00",
+  "problems": [
+    "C6 bootstrap_effects.npz 仅含 8 组 Family5 Macro-AP 效应",
+    "缺少 Family5 的 [B,L] 逐标签效应",
+    "缺少 12 组探索性 Task×对照 Macro-AP 逐次效应"
+  ],
+  "assets": {
+    "per_label_effects": "6b019cd50528ae019fef94ee197291bfc2dce66ac4447bb54ac1de57fd2bd308",
+    "per_label_report": "5074e74e79f6166d7810903b5ba74c74124e3e08e0f877edb0bdf71c73c7ded5",
+    "exploratory_effects": "6b72020ec7396f9f1ecbb6dcaf744bf819a8984a0b103dc8122003ddc95bb916",
+    "exploratory_report": "b892468d8c5d7b499157a704bc8278cd93f078cfd74fd4a17df67ec043996530"
+  },
+  "valid_repetitions": {
+    "Shared14": 1963,
+    "UVSPEC15": 2000
+  },
+  "policy": "主指标整次 undefined；逐标签 undefined 仅在标签层标记"
+}

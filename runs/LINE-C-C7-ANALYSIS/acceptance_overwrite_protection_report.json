@@ -1,0 +1,15 @@
+{
+  "schema": "line-c/c7/overwrite-protection/v1",
+  "tests": {
+    "training/line_c/c5_acceptance.py": 1,
+    "training/line_c/c6_acceptance.py": 1,
+    "training/line_c/c3c4_finalize.py": 1,
+    "training/line_c/finalize_c2.py": 1,
+    "training/line_c/evaluate_fusion.py": 1
+  },
+  "history_sha_before": "22114d737dd4af893826bfab769b2f11e87fcacce75f09dab539574689915a82",
+  "history_sha_after": "22114d737dd4af893826bfab769b2f11e87fcacce75f09dab539574689915a82",
+  "unchanged": true,
+  "env_bypass_removed": true,
+  "status": "PASS"
+}

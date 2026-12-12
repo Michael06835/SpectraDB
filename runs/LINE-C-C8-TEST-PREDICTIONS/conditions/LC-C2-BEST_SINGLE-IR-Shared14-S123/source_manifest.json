@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S123",
+  "task": "Shared14",
+  "seed": 123,
+  "config": "best_single",
+  "device": "frozen_probs",
+  "probs_sha256": "af7acfe5110d96c6e39eb14701959cfa8206daf29366efccb6d1c1556bbac3a7",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "1fea399dd881b734b337fe0ed691f5daefb76db362d522feb9996941e8984f6e"
+}

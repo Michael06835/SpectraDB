@@ -1,0 +1,34 @@
+{
+  "schema": "line-c/c5/run-manifest/v1",
+  "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-UVSPEC15-S42",
+  "created_at": "2026-12-08T20:31:17.848359+08:00",
+  "task": "UVSPEC15",
+  "seed": 42,
+  "config": "chem_label_gate_permuted_train",
+  "semantic_kind": "permuted",
+  "init_state_sha256": "8bae09938cf12c891beb20b0b583e856e9c675272d4a7ff67efe3447a8692b68",
+  "trainable_params": 214588,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "gate": {
+    "shape": [
+      12981,
+      15,
+      3
+    ],
+    "finite": true,
+    "row_sum_ok": false,
+    "sha256": "5a82dd6fc34295cf9fe819816a7dc4a4c1c8051ca906c0ee7690d5529fb50193",
+    "row_index_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4",
+    "aligned_to": "validation_row_index.npy"
+  },
+  "outputs": {
+    "best_model.pt": "d05d4cf111cb85a45bcdc72631771b983fa3b4e24a93aee2de4e13ffac2ff7f7",
+    "validation_probabilities.npy": "b69f73ee7c88824708de00703ec90d37c60e2c3b7e9f1ff87aed033bb7def285",
+    "validation_labels.npy": "7de303c5bdc37f5aa7747d209a144884400c5b877c52bf9ee7c8d2adca78cb35",
+    "thresholds.json": "03f616ceab2e2786b46a8eb811ea9059cfab0e0d19dd0c3bfa2633a884bef478",
+    "training_log.csv": "d95f13ac15e5c0fbb8ad5a5218bed8900757446ff80ab6d073bbb7b0a3bc408c"
+  },
+  "seconds": 55.0
+}

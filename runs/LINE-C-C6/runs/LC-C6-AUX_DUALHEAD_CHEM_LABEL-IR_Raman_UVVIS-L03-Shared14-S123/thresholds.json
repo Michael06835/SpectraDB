@@ -1,0 +1,103 @@
+{
+  "algorithm": "grouped_unique_scores_v2",
+  "thresholds": {
+    "0": {
+      "threshold": 0.4155927002429962,
+      "best_f1": 0.9862068965517241,
+      "verified_f1": 0.9862068965517241,
+      "verified": true,
+      "status": "defined"
+    },
+    "1": {
+      "threshold": 0.24484068155288696,
+      "best_f1": 0.9931058255773871,
+      "verified_f1": 0.9931058255773871,
+      "verified": true,
+      "status": "defined"
+    },
+    "2": {
+      "threshold": 0.8135342001914978,
+      "best_f1": 0.9853629976580797,
+      "verified_f1": 0.9853629976580797,
+      "verified": true,
+      "status": "defined"
+    },
+    "3": {
+      "threshold": 0.37479281425476074,
+      "best_f1": 0.9473279507881583,
+      "verified_f1": 0.9473279507881583,
+      "verified": true,
+      "status": "defined"
+    },
+    "4": {
+      "threshold": 0.2504521310329437,
+      "best_f1": 0.9163916391639164,
+      "verified_f1": 0.9163916391639164,
+      "verified": true,
+      "status": "defined"
+    },
+    "5": {
+      "threshold": 0.06010232865810394,
+      "best_f1": 0.908695652173913,
+      "verified_f1": 0.908695652173913,
+      "verified": true,
+      "status": "defined"
+    },
+    "6": {
+      "threshold": 0.9383672475814819,
+      "best_f1": 0.9929228591648974,
+      "verified_f1": 0.9929228591648974,
+      "verified": true,
+      "status": "defined"
+    },
+    "7": {
+      "threshold": 0.9647312164306641,
+      "best_f1": 0.964314036478985,
+      "verified_f1": 0.964314036478985,
+      "verified": true,
+      "status": "defined"
+    },
+    "8": {
+      "threshold": 0.6211537718772888,
+      "best_f1": 0.9468926553672317,
+      "verified_f1": 0.9468926553672317,
+      "verified": true,
+      "status": "defined"
+    },
+    "9": {
+      "threshold": 0.8571739196777344,
+      "best_f1": 0.9969612560141808,
+      "verified_f1": 0.9969612560141808,
+      "verified": true,
+      "status": "defined"
+    },
+    "10": {
+      "threshold": 0.9514105916023254,
+      "best_f1": 0.9656040268456376,
+      "verified_f1": 0.9656040268456376,
+      "verified": true,
+      "status": "defined"
+    },
+    "11": {
+      "threshold": 0.8879482746124268,
+      "best_f1": 0.9513602638087386,
+      "verified_f1": 0.9513602638087386,
+      "verified": true,
+      "status": "defined"
+    },
+    "12": {
+      "threshold": 0.3288898766040802,
+      "best_f1": 0.996173093906388,
+      "verified_f1": 0.996173093906388,
+      "verified": true,
+      "status": "defined"
+    },
+    "13": {
+      "threshold": 0.18536409735679626,
+      "best_f1": 0.9523809523809523,
+      "verified_f1": 0.9523809523809523,
+      "verified": true,
+      "status": "defined"
+    }
+  }
+}

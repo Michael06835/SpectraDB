@@ -1,0 +1,12 @@
+{
+  "schema": "line-c/c8-pre-r2/test-refusal/v1",
+  "runs": [
+    {
+      "freeze": "runs/LINE-C-C7-FREEZE-CANDIDATE-R2/FREEZE_CANDIDATE.json",
+      "rc": 1,
+      "stderr_tail": [
+        "training.line_c.c8_pipeline.TestAccessDenied: status 'CANDIDATE_PENDING_INDEPENDENT_REVIEW' rejects Test"
+      ]
+    }
+  ]
+}

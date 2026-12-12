@@ -1,0 +1,33 @@
+{
+  "schema": "line-c/c8/condition/v2",
+  "experiment_id": "LC-C2-SINGLE_HEAD-Raman-Shared14-S42",
+  "split": "val",
+  "task": "Shared14",
+  "seed": 42,
+  "config": "single_head",
+  "modalities": "Raman",
+  "weights": {
+    "kind": "trained_checkpoint",
+    "checkpoint_path": "runs\\LINE-C-C2\\runs\\LC-C2-SINGLE_HEAD-Raman-Shared14-S42\\best_model.pt",
+    "checkpoint_sha256": "5f57f2399b032baf7773a57a0350b7a897228f060cd46969cd17d1a517f4ce3e",
+    "config_sha256": "245392344e8c2c6dded0dd3cdc9b5af8f15177cdff9d09542aa53938ffa46776"
+  },
+  "encoder_sources": {
+    "raman": "EXP-RAMAN-001-FULL"
+  },
+  "condition_source": {
+    "seed": 42
+  },
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "cecf19fa0bfc760ce0bb568a7b22c9c299bef0cd4a03c58219bb848ed865e509",
+  "probs_sha256": "7f79001336396b2d010b41c9a411029bd94b995d649735515fa55a91117613c5",
+  "aux_sha256": null,
+  "gate_sha256": null,
+  "threshold_source": "runs/LINE-C-C2-VERIFY-R1/corrected_thresholds/LC-C2-SINGLE_HEAD-Raman-Shared14-S42.json",
+  "thresholds_sha256": "7f30eeab54cb076ab4a7955b919b48538426e98e234b077bca7df4e7a8bfdd4d",
+  "device": "cuda",
+  "batch_size": 4096,
+  "dtype": "float32",
+  "amp": false,
+  "created_at": "2026-12-10T16:23:09.234818+08:00"
+}

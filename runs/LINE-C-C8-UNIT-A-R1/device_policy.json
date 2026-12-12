@@ -1,0 +1,16 @@
+{
+  "schema": "line-c/c8-unit-a-r1/device-policy/v1",
+  "split": "val",
+  "device": "cuda",
+  "per_condition_devices": {
+    "cuda": 174,
+    "cpu": 6
+  },
+  "batch_size": 4096,
+  "dtype": "float32",
+  "amp": false,
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "cuda_available": true,
+  "n_conditions": 180
+}

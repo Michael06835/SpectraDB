@@ -1,0 +1,35 @@
+{
+  "schema": "line-c/c8/condition/v2",
+  "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+  "split": "val",
+  "task": "UVSPEC15",
+  "seed": 2026,
+  "config": "concat_mlp",
+  "modalities": "IR+Raman+UVVIS",
+  "weights": {
+    "kind": "trained_checkpoint",
+    "checkpoint_path": "runs\\LINE-C-C2\\runs\\LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S2026\\best_model.pt",
+    "checkpoint_sha256": "4706e5fb20ef8da19944896ebe6aaaaa6834bbdb514a87ccc9a7427acd630a05",
+    "config_sha256": "7aa44a5efc8f7d20cea253d11096d5aae59c1fcae243fe83f415a9d1817dbf06"
+  },
+  "encoder_sources": {
+    "ir": "EXP-IR-003-UVSPEC15-SEED2026",
+    "raman": "EXP-RAMAN-003-UVSPEC15-SEED2026",
+    "uvvis": "EXP-UVVIS-003-UVSPEC15-SEED2026"
+  },
+  "condition_source": {
+    "seed": 2026
+  },
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "b136b781c1728c9c936d9b12bcc4cd9bc9b1fa8be495622c20ab8399b94695f0",
+  "probs_sha256": "f95c648c671fd98c98c5db6be3bbed7bd79c54ffb61c05b4d44eb716fa53057f",
+  "aux_sha256": null,
+  "gate_sha256": null,
+  "threshold_source": "runs/LINE-C-C2-VERIFY-R1/corrected_thresholds/LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S2026.json",
+  "thresholds_sha256": "fdc9818d84ca8cb869640038047493f16befe3d9a9ab68ae7f1a16c6e4bf70b1",
+  "device": "cuda",
+  "batch_size": 4096,
+  "dtype": "float32",
+  "amp": false,
+  "created_at": "2026-12-10T16:23:17.906893+08:00"
+}

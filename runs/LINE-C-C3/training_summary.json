@@ -1,0 +1,212 @@
+{
+  "phase": "C3",
+  "n_runs": 15,
+  "n_skipped": 3,
+  "skipped": [
+    "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-Shared14-S42",
+    "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S42",
+    "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S42"
+  ],
+  "results": [
+    {
+      "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-Shared14-S123",
+      "best_epoch": 7,
+      "best_ap": 0.9794489632958067,
+      "epochs": 15,
+      "seconds": 18.2,
+      "params": 166542,
+      "gate_shape": [
+        12981,
+        3,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-Shared14-S2026",
+      "best_epoch": 21,
+      "best_ap": 0.9739357417242707,
+      "epochs": 29,
+      "seconds": 33.6,
+      "params": 166542,
+      "gate_shape": [
+        12981,
+        3,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S42",
+      "best_epoch": 19,
+      "best_ap": 0.9701770631214349,
+      "epochs": 27,
+      "seconds": 28.9,
+      "params": 166671,
+      "gate_shape": [
+        12981,
+        3,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S123",
+      "best_epoch": 20,
+      "best_ap": 0.9709120747700278,
+      "epochs": 28,
+      "seconds": 35.6,
+      "params": 166671,
+      "gate_shape": [
+        12981,
+        3,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "best_epoch": 18,
+      "best_ap": 0.9732269208422516,
+      "epochs": 26,
+      "seconds": 31.1,
+      "params": 166671,
+      "gate_shape": [
+        12981,
+        3,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S123",
+      "best_epoch": 50,
+      "best_ap": 0.958853986612777,
+      "epochs": 50,
+      "seconds": 304.1,
+      "params": 150161,
+      "gate_shape": [
+        12981,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S2026",
+      "best_epoch": 26,
+      "best_ap": 0.9746167775432442,
+      "epochs": 34,
+      "seconds": 110.9,
+      "params": 150161,
+      "gate_shape": [
+        12981,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+      "best_epoch": 24,
+      "best_ap": 0.9741382027237537,
+      "epochs": 32,
+      "seconds": 38.1,
+      "params": 150290,
+      "gate_shape": [
+        12981,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+      "best_epoch": 36,
+      "best_ap": 0.9630598705401024,
+      "epochs": 44,
+      "seconds": 72.8,
+      "params": 150290,
+      "gate_shape": [
+        12981,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "best_epoch": 13,
+      "best_ap": 0.9678762746013863,
+      "epochs": 21,
+      "seconds": 44.6,
+      "params": 150290,
+      "gate_shape": [
+        12981,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S123",
+      "best_epoch": 18,
+      "best_ap": 0.9831902508211555,
+      "epochs": 26,
+      "seconds": 62.4,
+      "params": 100497,
+      "gate_shape": [
+        12981,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S2026",
+      "best_epoch": 27,
+      "best_ap": 0.9787715729518908,
+      "epochs": 35,
+      "seconds": 33.7,
+      "params": 100497,
+      "gate_shape": [
+        12981,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S42",
+      "best_epoch": 17,
+      "best_ap": 0.9775225156610202,
+      "epochs": 25,
+      "seconds": 23.8,
+      "params": 100626,
+      "gate_shape": [
+        12981,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S123",
+      "best_epoch": 12,
+      "best_ap": 0.9748163957412287,
+      "epochs": 20,
+      "seconds": 19.0,
+      "params": 100626,
+      "gate_shape": [
+        12981,
+        3
+      ],
+      "reload_ok": true
+    },
+    {
+      "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S2026",
+      "best_epoch": 35,
+      "best_ap": 0.9771218175925065,
+      "epochs": 43,
+      "seconds": 39.1,
+      "params": 100626,
+      "gate_shape": [
+        12981,
+        3
+      ],
+      "reload_ok": true
+    }
+  ]
+}

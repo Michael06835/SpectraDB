@@ -1,0 +1,35 @@
+{
+  "schema": "line-c/c1/code-hashes/v1",
+  "created_at": "2026-12-08T00:30:50.367605+08:00",
+  "note": "C1 使用的代码版本（未修改既有 CNN/Dataset 源码）",
+  "files": {
+    "training/line_c/common.py": {
+      "sha256": "c879fc9fd01fb7f015902683229a4289ec928b5df8991533e7bff6df2528cb65",
+      "bytes": 7114
+    },
+    "training/line_c/extract_embeddings.py": {
+      "sha256": "b68e3e4a92bd4c7574b642ff8a43da339af9472d0d646d5fbf85de3365cb2464",
+      "bytes": 13497
+    },
+    "training/line_c/verify_embedding_cache.py": {
+      "sha256": "baef665a6ef51d51ec466308f8259217e678b6118d21f45d3dcd760fc002f466",
+      "bytes": 12206
+    },
+    "training/line_c/synthetic_tests.py": {
+      "sha256": "5da57fe0fb75be323a8212e67cf8faa3619aa9add2083b01005e3c62379ac8c7",
+      "bytes": 5062
+    },
+    "training/line_c/datasets/multimodal_embedding_dataset.py": {
+      "sha256": "180399141e6317dbc842c07aea0b9a146022164f301a0f02b02293f84453baae",
+      "bytes": 3006
+    },
+    "training/models/spectrum_cnn1d.py": {
+      "sha256": "8e19d7d6d651084fa3f17702632c185850ebdceca7dabe5e78a7df4647786936",
+      "bytes": 3917
+    },
+    "training/datasets/qm9s_spectrum_dataset.py": {
+      "sha256": "42ec169ae8413f3124b907f8fecd3da24f6f7a033697c2952d35ea7dd74f4b0c",
+      "bytes": 2641
+    }
+  }
+}

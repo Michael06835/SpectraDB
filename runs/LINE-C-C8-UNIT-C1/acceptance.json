@@ -1,0 +1,12 @@
+{
+  "schema": "line-c/c8-unit-c1/acceptance/v1",
+  "authorization": "20/20",
+  "state_machine": true,
+  "concurrent_lock": true,
+  "locked_unchanged": {
+    "c8_runner.py": true,
+    "c8_statistics.py": true,
+    "c8_unit_b_output.py": true
+  },
+  "status": "PASS"
+}

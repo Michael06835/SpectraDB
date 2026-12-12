@@ -1,0 +1,29 @@
+{
+  "schema": "line-c/c2-pre-r1/code-hashes/v1",
+  "files": {
+    "training/line_c/models/fusion.py": {
+      "sha256": "09280da10cd2d66ac3687db3f7fd91f93f7d3cbdd93418417c2c10f910c7a258",
+      "bytes": 10501
+    },
+    "training/line_c/models/__init__.py": {
+      "sha256": "a6a3976114bcab1c51782bb9dbc56e8cf58c78c5c6fd64d8eeedc353573b723c",
+      "bytes": 1417
+    },
+    "training/line_c/metrics.py": {
+      "sha256": "91e816444c038092137fa1847365408550d00ef3597d6abe77e4cb02dee160ad",
+      "bytes": 6111
+    },
+    "training/line_c/bootstrap_ap.py": {
+      "sha256": "c0488a382e68d9ab39d44fa439e5fdfa261dc9aadbc1d57347fa715e54db3b70",
+      "bytes": 2717
+    },
+    "training/line_c/c2_pre_r1.py": {
+      "sha256": "97722369e6fdac580b90188e3902d4aff09bb13a634af66397b9ad04f8506b48",
+      "bytes": 11363
+    },
+    "training/line_c/datasets/multimodal_embedding_dataset.py": {
+      "sha256": "7ac3d55780d40e4fba0ddfbb0d2309160f749d823ef97be2eb0a84201856800d",
+      "bytes": 10011
+    }
+  }
+}

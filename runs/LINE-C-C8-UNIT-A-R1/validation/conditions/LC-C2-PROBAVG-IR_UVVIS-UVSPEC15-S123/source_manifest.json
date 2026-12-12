@@ -1,0 +1,35 @@
+{
+  "schema": "line-c/c8/condition/v2",
+  "experiment_id": "LC-C2-PROBAVG-IR_UVVIS-UVSPEC15-S123",
+  "split": "val",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "config": "none_prob_average",
+  "modalities": "IR+UVVIS",
+  "weights": {
+    "kind": "probavg",
+    "encoders": [
+      "EXP-IR-003-UVSPEC15-SEED123",
+      "EXP-UVVIS-003-UVSPEC15-SEED123"
+    ]
+  },
+  "encoder_sources": {
+    "ir": "EXP-IR-003-UVSPEC15-SEED123",
+    "uvvis": "EXP-UVVIS-003-UVSPEC15-SEED123"
+  },
+  "condition_source": {
+    "seed": 123
+  },
+  "row_index_sha256": "45a1f3dbe34d9d7d1275e8be141d883e6ba0b62474951578556e284b43c92edb",
+  "labels_sha256": "b136b781c1728c9c936d9b12bcc4cd9bc9b1fa8be495622c20ab8399b94695f0",
+  "probs_sha256": "586d2cfa9cf6c3174dabc5f7f7568595a12262a64de9a9aec7cccad395b16cc7",
+  "aux_sha256": null,
+  "gate_sha256": null,
+  "threshold_source": "runs/LINE-C-C2-VERIFY-R1/corrected_thresholds/PROBAVG_IR_UVVIS_UVSPEC15_S123.json",
+  "thresholds_sha256": "391044ee9be85e1adb2ee5921e8ef7344aca287bfc5db7f091aa3f1cd24f5d7e",
+  "device": "cuda",
+  "batch_size": 4096,
+  "dtype": "float32",
+  "amp": false,
+  "created_at": "2026-12-10T16:23:47.545014+08:00"
+}

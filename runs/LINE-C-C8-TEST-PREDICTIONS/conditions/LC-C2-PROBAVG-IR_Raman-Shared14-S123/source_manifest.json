@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-PROBAVG-IR_Raman-Shared14-S123",
+  "task": "Shared14",
+  "seed": 123,
+  "config": "none_prob_average",
+  "device": "frozen_probs",
+  "probs_sha256": "269f0af8b7f0e218ed88a67877a3a710b776bf08c3d5d452867dcd9da7fe131e",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "1fea399dd881b734b337fe0ed691f5daefb76db362d522feb9996941e8984f6e"
+}

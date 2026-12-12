@@ -1,0 +1,27 @@
+{
+  "schema": "line-c/c8-unit-c2/acceptance/v1",
+  "n_encoders": 18,
+  "n_seeds": 3,
+  "validation_rows": 12981,
+  "max_raw_diff": 0.0,
+  "max_probs_diff": 0.0,
+  "max_semantic_diff": 0.0,
+  "max_matched_diff": 0.0,
+  "policy": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "cudnn": 91900,
+    "tf32_matmul": false,
+    "tf32_cudnn": true,
+    "amp": false,
+    "batch": 512,
+    "device": "cuda"
+  },
+  "locked_unchanged": {
+    "c8_runner.py": true,
+    "c8_statistics.py": true,
+    "c8_unit_b_output.py": true
+  },
+  "c1_authorization_sha_ok": true,
+  "status": "PASS"
+}

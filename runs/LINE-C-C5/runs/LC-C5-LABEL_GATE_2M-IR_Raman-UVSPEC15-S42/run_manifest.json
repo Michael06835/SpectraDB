@@ -1,0 +1,34 @@
+{
+  "schema": "line-c/c5/run-manifest/v1",
+  "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-UVSPEC15-S42",
+  "created_at": "2026-12-08T20:43:58.760236+08:00",
+  "task": "UVSPEC15",
+  "seed": 42,
+  "config": "label_gate_2m",
+  "semantic_kind": null,
+  "init_state_sha256": "806b507e5f78b598a3f827886b3f5acb4f0fc5c98457906f0adb3ff627781176",
+  "trainable_params": 141229,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "gate": {
+    "shape": [
+      12981,
+      15,
+      2
+    ],
+    "finite": true,
+    "row_sum_ok": false,
+    "sha256": "f4a7cbb4ede72f64e0746d11e7b96c3a68199bf3a2c820150fb743bb8bac2d41",
+    "row_index_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4",
+    "aligned_to": "validation_row_index.npy"
+  },
+  "outputs": {
+    "best_model.pt": "adbd83822d690939a61f9767a2912e6ffa95825ad7d5bbdb2c0aae14d8f46d95",
+    "validation_probabilities.npy": "8f42ac20b937eb52eee5263b0ad8842627e51fd6f517f2c2936fad4b031cc3a6",
+    "validation_labels.npy": "7de303c5bdc37f5aa7747d209a144884400c5b877c52bf9ee7c8d2adca78cb35",
+    "thresholds.json": "cc1ba8c6dcf6232dc9fdeb2a4f1827301a7e1d7946d22ab13b5f9588a6a80e0d",
+    "training_log.csv": "9d5704f97ad37ee7a364cc6f1b4e2dca6a3b878994df262865da4083a460eeea"
+  },
+  "seconds": 39.7
+}

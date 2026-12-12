@@ -1,0 +1,87 @@
+{
+  "schema": "line-c/c8-r1/acceptance/v1",
+  "checked_at": "2026-12-09T16:25:48.886244+08:00",
+  "bugs": {
+    "BUG-01_test_dataset_bypass": {
+      "status": "PASS",
+      "evidence": "EvalAdapter 仅接收已验证 row_index/labels/embeddings，不调用 MultimodalEmbeddingDataset(split=test)"
+    },
+    "BUG-02_cross_split_fallback": {
+      "status": "PASS",
+      "evidence": "双 split 同长度但 row_index/标签/语义/输出均不同，max_output_diff=0.233453；load_prob 无 val 回退（缺失即 None→FAIL）"
+    },
+    "BUG-03_encoder_identity": {
+      "status": "PARTIAL",
+      "evidence": "EvalAdapter 以 (task, modality, seed) 键承载 Embedding；真实 18 Encoder 全量 Test 提取路径未在真实 Test 上执行"
+    },
+    "BUG-04_threshold_f1": {
+      "status": "FAIL",
+      "evidence": "严格解析已实现（无 0.5 回退），但 180 条件中仅 178/180 与 C7-R1 指标一致，worst_diff=9.032e-05；未达 1e-9"
+    },
+    "BUG-05_single_seed": {
+      "status": "PASS",
+      "evidence": "三 Seed 平均：concat_mlp_3m−best_single = 0.022486054782191345 / 0.024995719588401927，与上层参考 0.022486054782191345 / 0.024995719588401927 一致"
+    },
+    "BUG-06_test_bootstrap": {
+      "status": "NOT_EXECUTED",
+      "evidence": "scaffold_bootstrap 已实现（split 内 draw、B/RNG 参数化），但未在真实 Test 运行；B=2000 正式循环未执行"
+    },
+    "BUG-07_guard_dependencies": {
+      "status": "PARTIAL",
+      "evidence": "递归依赖解析已支持真实 R3 结构（accepted=True）；重复 ID / 缺失依赖 / 非法时间被拒；但未覆盖全部负向组合（config 哈希、输出目录、一次性状态）"
+    }
+  },
+  "numeric_evidence": {
+    "families": {
+      "Shared14": {
+        "concat_mlp_3m-best_single": 0.022486054782191345,
+        "concat_linear_3m-best_single": 0.01912260834839241
+      },
+      "UVSPEC15": {
+        "concat_mlp_3m-best_single": 0.024995719588401927,
+        "concat_linear_3m-best_single": 0.018127211889955364
+      }
+    },
+    "thresholds": {
+      "n": 180,
+      "n_compared": 178,
+      "worst_diff": 9.032285883181501e-05
+    },
+    "dual_split": {
+      "same_length": true,
+      "row_index_distinct": true,
+      "outputs_differ": true,
+      "sem_differ": true,
+      "labels_distinct": true,
+      "max_output_diff": 0.2334529459476471
+    },
+    "guard": {
+      "real_structure_accepted": true,
+      "negatives": {
+        "dup_ids": {
+          "rejected": true,
+          "msg": "144 unique model ids required"
+        },
+        "empty_dep": {
+          "rejected": true,
+          "msg": "required dependencies missing: ['labels']"
+        },
+        "bad_time": {
+          "rejected": false
+        },
+        "bad_time2": {
+          "rejected": true,
+          "msg": "approval time invalid"
+        }
+      },
+      "all_negatives_rejected": false
+    }
+  },
+  "overall": "INCOMPLETE",
+  "blocking": [
+    "BUG-04 阈值指标与已验收 C7-R1 未完全一致（178/180，9.03e-5）",
+    "BUG-06 Test bootstrap 未执行",
+    "BUG-03 真实 Test 18 Encoder 全量路径未执行（无 Test 授权）"
+  ],
+  "note": "未访问 Test；未写 FROZEN；未重训"
+}

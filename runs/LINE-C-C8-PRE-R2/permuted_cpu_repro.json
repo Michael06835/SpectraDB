@@ -1,0 +1,91 @@
+{
+  "schema": "line-c/c8-pre-r2/permuted-cpu-repro/v1",
+  "records": [
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S42",
+      "task": "Shared14",
+      "seed": 42,
+      "device": "cpu",
+      "batch": 4096,
+      "checkpoint_sha256": "830f44545d0a7396c9195e57ffa470aaac220216d651d4ad90ec9d5a0d905fa8",
+      "perm_sha256": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "1c4650ca89a1cfe28a6f2559d05754eb23916af06d6707422edfcc868d1f67bd",
+      "macro_ap_history": 0.9762191054277203,
+      "macro_ap_cpu": 0.9762191054277203,
+      "delta_macro_ap": 0.0
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S123",
+      "task": "Shared14",
+      "seed": 123,
+      "device": "cpu",
+      "batch": 4096,
+      "checkpoint_sha256": "4cf227fdea8d41767986ae847c97d56dac64f36de0e18d3e43e931375e599498",
+      "perm_sha256": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "4bec11138e5fcf6bad9ec6dd3615b3ce70167a055978c00a7abb59010a653b42",
+      "macro_ap_history": 0.9856992965909538,
+      "macro_ap_cpu": 0.9856992965909538,
+      "delta_macro_ap": 0.0
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S2026",
+      "task": "Shared14",
+      "seed": 2026,
+      "device": "cpu",
+      "batch": 4096,
+      "checkpoint_sha256": "234d4e3ce5eecf4e0d3c6352608766684c9d0e3a95daac8ec7e5e77a57676247",
+      "perm_sha256": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "b5339f55ebb07d31ccc52a4d9a09ce68a6b34e1ac430edd54a2394ac71afa09c",
+      "macro_ap_history": 0.9766674683539823,
+      "macro_ap_cpu": 0.9766674683539823,
+      "delta_macro_ap": 0.0
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S42",
+      "task": "UVSPEC15",
+      "seed": 42,
+      "device": "cpu",
+      "batch": 4096,
+      "checkpoint_sha256": "9d9c82f22e293546de4e6a43a4fa38c3d424916a54d6ecd4df11c89155c8e510",
+      "perm_sha256": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "6f19f1c9bd6fff1b54c4ef735bc79bb2ae2f56e62b56313e3bb5da38c7645e9a",
+      "macro_ap_history": 0.9640191211063879,
+      "macro_ap_cpu": 0.9640191211063879,
+      "delta_macro_ap": 0.0
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S123",
+      "task": "UVSPEC15",
+      "seed": 123,
+      "device": "cpu",
+      "batch": 4096,
+      "checkpoint_sha256": "de70bb4de0a4b8d9a44149f6f0a66944c118b20ac48c518f95b5ab34378816ec",
+      "perm_sha256": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "3ffcffccf6a7bcd0c8adb551118063458e27fec37180999a9253aeff70fd458d",
+      "macro_ap_history": 0.9633357485495578,
+      "macro_ap_cpu": 0.9633357485495578,
+      "delta_macro_ap": 0.0
+    },
+    {
+      "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S2026",
+      "task": "UVSPEC15",
+      "seed": 2026,
+      "device": "cpu",
+      "batch": 4096,
+      "checkpoint_sha256": "e3ad28e71a0bbfc335baa6cce3ce3bc50789609ba6448a6930c39671d87c282c",
+      "perm_sha256": "339eb5582ea75ff82f94d9bfdfc2a2cb48d026e18bdb6ebc3fb86104ce3eee30",
+      "max_abs_diff_vs_history": 0.0,
+      "probs_sha256": "4c995776639825ccec68b748426026eb8125adfe80cc0f25b1c0e5db5cca03dc",
+      "macro_ap_history": 0.9546212565223783,
+      "macro_ap_cpu": 0.9546212565223783,
+      "delta_macro_ap": 0.0
+    }
+  ],
+  "max_diff": 0.0,
+  "all_within_1e6": true
+}

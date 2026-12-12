@@ -1,0 +1,86 @@
+{
+  "runs/LINE-B-MANIFESTS/FREEZE.json": {
+    "extracted_path": "runs/LINE-C-C0-AUDIT-R1/sources/runs__LINE-B-MANIFESTS__FREEZE.json",
+    "bytes": 111024,
+    "sha256": "65a84959356a9a1f7a6e1d6434449f607c75a4c224a17450f3345ba25bb92a0c",
+    "git_blob_sha": "6b2313e8bec0cbd0c479369ac5896dd879670491",
+    "blob_matches_extracted": true
+  },
+  "runs/LINE-B-MANIFESTS/test_access_log.json": {
+    "extracted_path": "runs/LINE-C-C0-AUDIT-R1/sources/runs__LINE-B-MANIFESTS__test_access_log.json",
+    "bytes": 31434,
+    "sha256": "e7b0bd49dccf816504afcca1438755e2cc82522f4dda688d6b20c5afc740580a",
+    "git_blob_sha": "808556545c01aae8a21eb75883dac35b969f5cb1",
+    "blob_matches_extracted": true
+  },
+  "runs/LINE-B-MANIFESTS/B3/code_provenance.json": {
+    "extracted_path": "runs/LINE-C-C0-AUDIT-R1/sources/runs__LINE-B-MANIFESTS__B3__code_provenance.json",
+    "bytes": 47769,
+    "sha256": "b1c5d2eb65b16f719dae971819c6f3623bcc1a355dc5eb89e687a25145e20e90",
+    "git_blob_sha": "858749db61b243549ebb25433aee7441bef2f3a3",
+    "blob_matches_extracted": true
+  },
+  "runs/LINE-B-MANIFESTS/B3/b3_export_audit.json": {
+    "extracted_path": "runs/LINE-C-C0-AUDIT-R1/sources/runs__LINE-B-MANIFESTS__B3__b3_export_audit.json",
+    "bytes": 1266,
+    "sha256": "07db923f34e67cd25f515b86e832b5d097382c9e4a4d8d88bc320a64f0bd575f",
+    "git_blob_sha": "9f0c9c8a3cd1b55679ed2e3b964c6bda2ce23d3e",
+    "blob_matches_extracted": true
+  },
+  "runs/LINE-B-MANIFESTS/B3/b3_5b_manifest_verification.json": {
+    "extracted_path": "runs/LINE-C-C0-AUDIT-R1/sources/runs__LINE-B-MANIFESTS__B3__b3_5b_manifest_verification.json",
+    "bytes": 56398,
+    "sha256": "747bb90fa7876b1dbb02e7bd366273e2e76ed192ffd7eabca6e79cd80541d114",
+    "git_blob_sha": "263e7acab6c33c04882f703987c1e23cf8ec6324",
+    "blob_matches_extracted": true
+  },
+  "docs/experiments/line_b_protocol_draft.md": {
+    "extracted_path": "runs/LINE-C-C0-AUDIT-R1/sources/docs__experiments__line_b_protocol_draft.md",
+    "bytes": 47769,
+    "sha256": "e7f3d97d69620eb7fc255f2cf977334dbfcffbec9f4797834cd3caa74755d740",
+    "git_blob_sha": "4180079a6f01af8d2d913afb710db8337d8151e6",
+    "blob_matches_extracted": true
+  },
+  "docs/experiments/line_b_b0_asset_audit.md": {
+    "extracted_path": "runs/LINE-C-C0-AUDIT-R1/sources/docs__experiments__line_b_b0_asset_audit.md",
+    "bytes": 49585,
+    "sha256": "461fe93a353115684070bfb34227c440193dc8eedccd434603212b05b411accd",
+    "git_blob_sha": "def9f037b3be9ab386661c8c0d5245a6bc4929b1",
+    "blob_matches_extracted": true
+  },
+  "runs/LINE-B-FINAL/line_b_final_report.md": {
+    "extracted_path": "runs/LINE-C-C0-AUDIT-R1/sources/runs__LINE-B-FINAL__line_b_final_report.md",
+    "bytes": 15133,
+    "sha256": "286b169bb2a75d593fad9c1a86b42b0350824716ffddb7cf3a91bfefc4ac6afa",
+    "git_blob_sha": "8f3bf3d584c6caf837906a04e4b49346de2fb048",
+    "blob_matches_extracted": true
+  },
+  "training/line_b/common.py": {
+    "extracted_path": "runs/LINE-C-C0-AUDIT-R1/sources/training__line_b__common.py",
+    "bytes": 15007,
+    "sha256": "5738a057d916ad374e010153b7008e48032f0339add7865a27f5f2a3ba1665e8",
+    "git_blob_sha": "f3cdde2f66229cce29d9b0f02bcc042b07988d55",
+    "blob_matches_extracted": true
+  },
+  "training/line_b/metrics.py": {
+    "extracted_path": "runs/LINE-C-C0-AUDIT-R1/sources/training__line_b__metrics.py",
+    "bytes": 4147,
+    "sha256": "e773f52da281d5ea69cf89c4e61b40ebbbdfca9ee00d5abb901401b42a105ac9",
+    "git_blob_sha": "04b0f0015881db25bfcc4ba5b8f753cedcc3157c",
+    "blob_matches_extracted": true
+  },
+  "training/line_b/export_line_b_predictions.py": {
+    "extracted_path": "runs/LINE-C-C0-AUDIT-R1/sources/training__line_b__export_line_b_predictions.py",
+    "bytes": 39371,
+    "sha256": "a5a7d15f69aaa4adbae612288fdce86e3aff1822e23999c7d45e7ab24ec8fc26",
+    "git_blob_sha": "a3dce84340390cc89eef671742c43f811e8769a3",
+    "blob_matches_extracted": true
+  },
+  "training/line_b/evaluate_line_b_multilabel.py": {
+    "extracted_path": "runs/LINE-C-C0-AUDIT-R1/sources/training__line_b__evaluate_line_b_multilabel.py",
+    "bytes": 23308,
+    "sha256": "c0589397e39f123e476b1d11c59c06877c66c69b7517aa88cd556ee595e59cfd",
+    "git_blob_sha": "ca354815d3469fcd79de4aea5232f882889d339a",
+    "blob_matches_extracted": true
+  }
+}

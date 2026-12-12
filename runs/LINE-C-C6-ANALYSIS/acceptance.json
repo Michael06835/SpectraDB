@@ -1,0 +1,24 @@
+{
+  "schema": "line-c/c6/acceptance-final/v1",
+  "checked_at": "2026-12-09T00:45:15.426127+08:00",
+  "checks": {
+    "ids_match_matrix_36": true,
+    "n_conditions_36": true,
+    "params_match_36": true,
+    "products_hashes": true,
+    "probabilities_valid": true,
+    "labels_and_index_aligned": true,
+    "thresholds_verified": true,
+    "init_fairness": true,
+    "bootstrap_2000_2852": true,
+    "draw_sha": true,
+    "family5_8": true,
+    "freeze_unchanged": true,
+    "c6_pre_pass": true
+  },
+  "counts": {
+    "conditions": 36,
+    "init_groups": 12
+  },
+  "status": "PASS"
+}

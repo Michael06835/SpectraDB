@@ -1,0 +1,1970 @@
+{
+  "Shared14|F1|linear3-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F1|mlp3-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F1|sample-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F1|label-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F1|chem-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F1|avg3-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F1|sample-static": {
+    "42": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F1|label-sample": {
+    "42": [
+      {
+        "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F2|mlp3-mlp2": {
+    "42": [
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F2|linear3-linear2": {
+    "42": [
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F2|avg3-avg2": {
+    "42": [
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F3|chem-matched": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F3|chem-perm_infer": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F3|chem-perm_train": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F5|aux01-aux0": {
+    "42": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F5|aux03-aux0": {
+    "42": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F5|aux10-aux0": {
+    "42": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F5|auxchem03-auxchem0": {
+    "42": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|HC3|sample-capacity": {
+    "42": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|EXPLORATORY|capacity-mlp3": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|EXPLORATORY|capacity-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|EXPLORATORY|proj-mlp3": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|EXPLORATORY|proj-linear3": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|EXPLORATORY|proj-static": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|EXPLORATORY|proj-sample": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|EXPLORATORY|proj-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|EXPLORATORY|attention-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|EXPLORATORY|chem_sample-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-IR-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F4|delta_chem": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-Shared14-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-Shared14-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-Shared14-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "Shared14|F4|delta_mitigation": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-Shared14-S42",
+        "coefficient": -1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S42",
+        "coefficient": -1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-Shared14-S42",
+        "coefficient": 1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-Shared14-S123",
+        "coefficient": -1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S123",
+        "coefficient": -1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-Shared14-S123",
+        "coefficient": 1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-Shared14-S2026",
+        "coefficient": -1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-Shared14-S2026",
+        "coefficient": -1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-Shared14-S2026",
+        "coefficient": 1
+      }
+    ]
+  },
+  "UVSPEC15|F1|linear3-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F1|mlp3-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F1|sample-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F1|label-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F1|chem-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F1|avg3-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F1|sample-static": {
+    "42": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F1|label-sample": {
+    "42": [
+      {
+        "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F2|mlp3-mlp2": {
+    "42": [
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F2|linear3-linear2": {
+    "42": [
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F2|avg3-avg2": {
+    "42": [
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-PROBAVG-IR_Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F3|chem-matched": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE_MATCHED-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F3|chem-perm_infer": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-PERMUTED_INFER-I_R_UV-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F3|chem-perm_train": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE_PERMUTED_TRAIN-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F5|aux01-aux0": {
+    "42": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F5|aux03-aux0": {
+    "42": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L03-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F5|aux10-aux0": {
+    "42": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L10-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L00-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F5|auxchem03-auxchem0": {
+    "42": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L03-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|HC3|sample-capacity": {
+    "42": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|EXPLORATORY|capacity-mlp3": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|EXPLORATORY|capacity-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CAPACITY_MATCHED_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|EXPLORATORY|proj-mlp3": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|EXPLORATORY|proj-linear3": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_LINEAR-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|EXPLORATORY|proj-static": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-STATIC_WEIGHT-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|EXPLORATORY|proj-sample": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|EXPLORATORY|proj-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C7-CONCAT_PROJ-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|EXPLORATORY|attention-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C3-GENERIC_ATTENTION-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|EXPLORATORY|chem_sample-best": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C2-BEST_SINGLE-Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F4|delta_chem": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-UVSPEC15-S42",
+        "coefficient": -1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-UVSPEC15-S123",
+        "coefficient": -1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      }
+    ]
+  },
+  "UVSPEC15|F4|delta_mitigation": {
+    "42": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-UVSPEC15-S42",
+        "coefficient": -1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S42",
+        "coefficient": -1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S42",
+        "coefficient": 1
+      }
+    ],
+    "123": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-UVSPEC15-S123",
+        "coefficient": -1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S123",
+        "coefficient": -1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S123",
+        "coefficient": 1
+      }
+    ],
+    "2026": [
+      {
+        "experiment_id": "LC-C5-CHEM_LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": 1
+      },
+      {
+        "experiment_id": "LC-C5-LABEL_GATE_2M-IR_Raman-UVSPEC15-S2026",
+        "coefficient": -1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman_UVVIS-UVSPEC15-S2026",
+        "coefficient": -1
+      },
+      {
+        "experiment_id": "LC-C2-CONCAT_MLP-IR_Raman-UVSPEC15-S2026",
+        "coefficient": 1
+      }
+    ]
+  }
+}

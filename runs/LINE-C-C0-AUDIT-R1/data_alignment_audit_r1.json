@@ -1,0 +1,1310 @@
+{
+  "audit": {
+    "audit_id": "LINE-C-C0-A-R1",
+    "scope": "train/validation only; no test rows indexed"
+  },
+  "split_sizes": {
+    "canonical": {
+      "train": 103855,
+      "val": 12981
+    },
+    "uvvis": {
+      "train": 103853,
+      "val": 12981
+    },
+    "multimodal": {
+      "train": 103853,
+      "val": 12981
+    }
+  },
+  "label_names": {
+    "shared14": [
+      "aldehyde",
+      "alkene",
+      "alkyne",
+      "amide",
+      "amine",
+      "c_f_bond",
+      "carbonyl",
+      "ester",
+      "ether",
+      "hydroxyl",
+      "imine",
+      "ketone",
+      "nitrile",
+      "nitro"
+    ],
+    "uvspec15": [
+      "has_conjugation",
+      "has_nonaromatic_conjugation",
+      "acyclic_conjugated_system",
+      "cyclic_conjugated_system",
+      "has_aromatic_system",
+      "heteroaromatic",
+      "mixed_aromatic_nonaromatic_conjugation",
+      "pi_conjugated_carbonyl",
+      "alpha_beta_unsaturated_carbonyl",
+      "aryl_carbonyl",
+      "pi_conjugated_imine",
+      "pi_conjugated_nitrile",
+      "has_donor_substituted_pi_system",
+      "has_acceptor_substituted_pi_system",
+      "donor_acceptor_same_conjugated_system"
+    ]
+  },
+  "access_log": {
+    "files": [
+      {
+        "kind": "npy_header",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\ir_float32.npy"
+      },
+      {
+        "kind": "npy_header",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\raman_float32.npy"
+      },
+      {
+        "kind": "npy_header",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\uvvis_float32.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\ir_float32.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\raman_float32.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\uvvis_float32.npy"
+      },
+      {
+        "kind": "axis",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\ir_axis.npy"
+      },
+      {
+        "kind": "axis",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\raman_axis.npy"
+      },
+      {
+        "kind": "axis",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\uvvis_axis.npy"
+      },
+      {
+        "kind": "npz",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\scaffold_split_80_10_10.npz"
+      },
+      {
+        "kind": "npz",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\uvvis_scaffold_split_valid.npz"
+      },
+      {
+        "kind": "npz",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\multimodal_complete_scaffold_split.npz"
+      },
+      {
+        "kind": "npz",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\modality_valid_masks.npz"
+      },
+      {
+        "kind": "npy_mmap",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\functional_group_labels.npy"
+      },
+      {
+        "kind": "npy_mmap",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\uvspec15_labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\functional_group_labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\uvspec15_labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\functional_group_label_names.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\uvspec15_label_names.json"
+      },
+      {
+        "kind": "csv",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\qm9s_manifest_with_modality_validity.csv"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\qm9s_manifest_with_modality_validity.csv"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-IR-001-FULL\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-IR-001-FULL\\config.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\IR\\EXP-IR-001-FULL\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\IR\\EXP-IR-001-FULL\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\IR\\EXP-IR-001-FULL\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\IR\\EXP-IR-001-FULL\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-IR-001-FULL\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-IR-001-FULL\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-IR-001-SEED123\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-IR-001-SEED123\\config.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\IR\\EXP-IR-001-SEED123\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\IR\\EXP-IR-001-SEED123\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\IR\\EXP-IR-001-SEED123\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\IR\\EXP-IR-001-SEED123\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-IR-001-SEED123\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-IR-001-SEED123\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-IR-001-SEED2026\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-IR-001-SEED2026\\config.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\IR\\EXP-IR-001-SEED2026\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\IR\\EXP-IR-001-SEED2026\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\IR\\EXP-IR-001-SEED2026\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\IR\\EXP-IR-001-SEED2026\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-IR-001-SEED2026\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-IR-001-SEED2026\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-RAMAN-001-FULL\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-RAMAN-001-FULL\\config.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\Raman\\EXP-RAMAN-001-FULL\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\Raman\\EXP-RAMAN-001-FULL\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\Raman\\EXP-RAMAN-001-FULL\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\Raman\\EXP-RAMAN-001-FULL\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-RAMAN-001-FULL\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-RAMAN-001-FULL\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-RAMAN-001-SEED123\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-RAMAN-001-SEED123\\config.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\Raman\\EXP-RAMAN-001-SEED123\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\Raman\\EXP-RAMAN-001-SEED123\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\Raman\\EXP-RAMAN-001-SEED123\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\Raman\\EXP-RAMAN-001-SEED123\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-RAMAN-001-SEED123\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-RAMAN-001-SEED123\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-RAMAN-001-SEED2026\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-RAMAN-001-SEED2026\\config.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\Raman\\EXP-RAMAN-001-SEED2026\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\Raman\\EXP-RAMAN-001-SEED2026\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\Raman\\EXP-RAMAN-001-SEED2026\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\Raman\\EXP-RAMAN-001-SEED2026\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-RAMAN-001-SEED2026\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-RAMAN-001-SEED2026\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-UVVIS-001-FULL\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-UVVIS-001-FULL\\config.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\UVVis\\EXP-UVVIS-001-FULL\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\UVVis\\EXP-UVVIS-001-FULL\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\UVVis\\EXP-UVVIS-001-FULL\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\UVVis\\EXP-UVVIS-001-FULL\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-UVVIS-001-FULL\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-UVVIS-001-FULL\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-UVVIS-001-SEED123\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-UVVIS-001-SEED123\\config.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\UVVis\\EXP-UVVIS-001-SEED123\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\UVVis\\EXP-UVVIS-001-SEED123\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\UVVis\\EXP-UVVIS-001-SEED123\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\UVVis\\EXP-UVVIS-001-SEED123\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-UVVIS-001-SEED123\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-UVVIS-001-SEED123\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-UVVIS-001-SEED2026\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-UVVIS-001-SEED2026\\config.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\UVVis\\EXP-UVVIS-001-SEED2026\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\UVVis\\EXP-UVVIS-001-SEED2026\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\UVVis\\EXP-UVVIS-001-SEED2026\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\Shared14\\UVVis\\EXP-UVVIS-001-SEED2026\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-UVVIS-001-SEED2026\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\Shared14\\EXP-UVVIS-001-SEED2026\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-IR-003-UVSPEC15-FULL\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\IR\\EXP-IR-003-UVSPEC15-FULL\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\IR\\EXP-IR-003-UVSPEC15-FULL\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\IR\\EXP-IR-003-UVSPEC15-FULL\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\IR\\EXP-IR-003-UVSPEC15-FULL\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-IR-003-UVSPEC15-FULL\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-IR-003-UVSPEC15-FULL\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-IR-003-UVSPEC15-SEED123\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\IR\\EXP-IR-003-UVSPEC15-SEED123\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\IR\\EXP-IR-003-UVSPEC15-SEED123\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\IR\\EXP-IR-003-UVSPEC15-SEED123\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\IR\\EXP-IR-003-UVSPEC15-SEED123\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-IR-003-UVSPEC15-SEED123\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-IR-003-UVSPEC15-SEED123\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-IR-003-UVSPEC15-SEED2026\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\IR\\EXP-IR-003-UVSPEC15-SEED2026\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\IR\\EXP-IR-003-UVSPEC15-SEED2026\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\IR\\EXP-IR-003-UVSPEC15-SEED2026\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\IR\\EXP-IR-003-UVSPEC15-SEED2026\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-IR-003-UVSPEC15-SEED2026\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-IR-003-UVSPEC15-SEED2026\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-RAMAN-003-UVSPEC15-FULL\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\Raman\\EXP-RAMAN-003-UVSPEC15-FULL\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\Raman\\EXP-RAMAN-003-UVSPEC15-FULL\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\Raman\\EXP-RAMAN-003-UVSPEC15-FULL\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\Raman\\EXP-RAMAN-003-UVSPEC15-FULL\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-RAMAN-003-UVSPEC15-FULL\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-RAMAN-003-UVSPEC15-FULL\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-RAMAN-003-UVSPEC15-SEED123\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\Raman\\EXP-RAMAN-003-UVSPEC15-SEED123\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\Raman\\EXP-RAMAN-003-UVSPEC15-SEED123\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\Raman\\EXP-RAMAN-003-UVSPEC15-SEED123\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\Raman\\EXP-RAMAN-003-UVSPEC15-SEED123\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-RAMAN-003-UVSPEC15-SEED123\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-RAMAN-003-UVSPEC15-SEED123\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-RAMAN-003-UVSPEC15-SEED2026\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\Raman\\EXP-RAMAN-003-UVSPEC15-SEED2026\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\Raman\\EXP-RAMAN-003-UVSPEC15-SEED2026\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\Raman\\EXP-RAMAN-003-UVSPEC15-SEED2026\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\Raman\\EXP-RAMAN-003-UVSPEC15-SEED2026\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-RAMAN-003-UVSPEC15-SEED2026\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-RAMAN-003-UVSPEC15-SEED2026\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-UVVIS-003-UVSPEC15-FULL\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-UVVIS-003-UVSPEC15-FULL\\config.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\UVVis\\EXP-UVVIS-003-UVSPEC15-FULL\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\UVVis\\EXP-UVVIS-003-UVSPEC15-FULL\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\UVVis\\EXP-UVVIS-003-UVSPEC15-FULL\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\UVVis\\EXP-UVVIS-003-UVSPEC15-FULL\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-UVVIS-003-UVSPEC15-FULL\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-UVVIS-003-UVSPEC15-FULL\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-UVVIS-003-UVSPEC15-SEED123\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-UVVIS-003-UVSPEC15-SEED123\\config.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\UVVis\\EXP-UVVIS-003-UVSPEC15-SEED123\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\UVVis\\EXP-UVVIS-003-UVSPEC15-SEED123\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\UVVis\\EXP-UVVIS-003-UVSPEC15-SEED123\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\UVVis\\EXP-UVVIS-003-UVSPEC15-SEED123\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-UVVIS-003-UVSPEC15-SEED123\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-UVVIS-003-UVSPEC15-SEED123\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-UVVIS-003-UVSPEC15-SEED2026\\best_model.pt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\EXP-UVVIS-003-UVSPEC15-SEED2026\\config.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\UVVis\\EXP-UVVIS-003-UVSPEC15-SEED2026\\validation\\probabilities.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\UVVis\\EXP-UVVIS-003-UVSPEC15-SEED2026\\validation\\row_index.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\UVVis\\EXP-UVVIS-003-UVSPEC15-SEED2026\\validation\\labels.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-PREDICTIONS\\UVSPEC15\\UVVis\\EXP-UVVIS-003-UVSPEC15-SEED2026\\validation\\prediction_manifest.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-UVVIS-003-UVSPEC15-SEED2026\\optimal_thresholds.json"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-B-THRESHOLDS\\UVSPEC15\\EXP-UVVIS-003-UVSPEC15-SEED2026\\calibration_manifest.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C0-AUDIT-R1\\derived_configs\\EXP-IR-003-UVSPEC15-FULL\\config.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C0-AUDIT-R1\\derived_configs\\EXP-IR-003-UVSPEC15-SEED123\\config.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C0-AUDIT-R1\\derived_configs\\EXP-IR-003-UVSPEC15-SEED2026\\config.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C0-AUDIT-R1\\derived_configs\\EXP-RAMAN-003-UVSPEC15-FULL\\config.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C0-AUDIT-R1\\derived_configs\\EXP-RAMAN-003-UVSPEC15-SEED123\\config.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C0-AUDIT-R1\\derived_configs\\EXP-RAMAN-003-UVSPEC15-SEED2026\\config.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C0-AUDIT-R1\\derived_configs\\EXP-IR-003-UVSPEC15-FULL\\config.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C0-AUDIT-R1\\derived_configs\\EXP-IR-003-UVSPEC15-SEED123\\config.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C0-AUDIT-R1\\derived_configs\\EXP-IR-003-UVSPEC15-SEED2026\\config.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C0-AUDIT-R1\\derived_configs\\EXP-RAMAN-003-UVSPEC15-FULL\\config.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C0-AUDIT-R1\\derived_configs\\EXP-RAMAN-003-UVSPEC15-SEED123\\config.json"
+      },
+      {
+        "kind": "hash_stream",
+        "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\runs\\LINE-C-C0-AUDIT-R1\\derived_configs\\EXP-RAMAN-003-UVSPEC15-SEED2026\\config.json"
+      },
+      {
+        "kind": "npy",
+        "path": "validation row_index/labels (val only)"
+      },
+      {
+        "kind": "npy",
+        "path": "validation row_index/labels (val only)"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\c0b_selftest_zx8uggqu\\bin.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\c0b_selftest_zx8uggqu\\bin.npy"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\c0b_selftest_zx8uggqu\\note.txt"
+      },
+      {
+        "kind": "read_bytes",
+        "path": "C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\c0b_selftest_zx8uggqu\\side.json"
+      }
+    ],
+    "split_keys": [
+      {
+        "file": "scaffold_split_80_10_10.npz",
+        "keys_read": [
+          "train",
+          "val"
+        ]
+      },
+      {
+        "file": "uvvis_scaffold_split_valid.npz",
+        "keys_read": [
+          "train",
+          "val"
+        ]
+      },
+      {
+        "file": "multimodal_complete_scaffold_split.npz",
+        "keys_read": [
+          "train",
+          "val"
+        ]
+      }
+    ],
+    "test_indexed": false,
+    "test_models_read": false
+  },
+  "test_boundary": {
+    "definition": {
+      "A": "全库文件完整性、哈希、格式与样本身份检查（文件级，不产生性能结论）",
+      "B": "Test 样本的模型推理、性能分析、阈值拟合与模型选择"
+    },
+    "r0_actual_scope": {
+      "A": [
+        "三模态光谱与标签矩阵的全文件 SHA256",
+        "标签 dtype/形状与全矩阵 unique 取值（覆盖 test 行）",
+        "manifest 全库行身份（row_index 连续性 / qm9_number 唯一）",
+        "全库 canonical SMILES 重复分组（分组结果仅出现在 train/val 内）",
+        "split 行数统计（含 test=12981）"
+      ],
+      "B": [],
+      "statement": "C0-A 未执行任何 Test 推理、Test 性能计算、Test 阈值拟合或基于 Test 的模型/seed 选择；但确实读取了覆盖 test 行的全库标签取值与全库行统计，因此不能声称'未读取任何 Test 相关信息'。"
+    },
+    "r1_actual_scope": {
+      "A": [
+        "三模态光谱/标签/名称/manifest 的文件级哈希与身份检查"
+      ],
+      "B": [],
+      "restrictions": [
+        "标签统计仅使用 train+val 行（nontest 索引）",
+        "重复 SMILES 与 scaffold 分析仅限 train/val",
+        "split 只索引 train/val 键",
+        "未打开任何 runs/LINE-B-TEST-* 文件"
+      ]
+    },
+    "line_b_test_access": {
+      "source": "runs/LINE-B-MANIFESTS/test_access_log.json（归档）",
+      "n_entries": 18,
+      "classification": "exploratory/post-hoc",
+      "blind_claim": false
+    },
+    "rules_for_c1_c7": [
+      "不得索引 Test 光谱、标签、预测概率或性能数据用于任何实验决策",
+      "Test 只允许在 C8 按冻结协议导出一次",
+      "任何基于 Test 的模型/阈值/seed/子群选择均视为协议违规"
+    ]
+  },
+  "checks": [
+    {
+      "id": "DATA-01",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "光谱矩阵形状与 dtype 必须与 FREEZE 一致",
+      "observed": {
+        "ir": {
+          "observed": {
+            "shape": [
+              129817,
+              3501
+            ],
+            "dtype": "float32",
+            "size_bytes": 1817957396
+          },
+          "expected_shape": [
+            129817,
+            3501
+          ],
+          "expected_dtype": "float32",
+          "ok": true
+        },
+        "raman": {
+          "observed": {
+            "shape": [
+              129817,
+              3501
+            ],
+            "dtype": "float32",
+            "size_bytes": 1817957396
+          },
+          "expected_shape": [
+            129817,
+            3501
+          ],
+          "expected_dtype": "float32",
+          "ok": true
+        },
+        "uvvis": {
+          "observed": {
+            "shape": [
+              129817,
+              701
+            ],
+            "dtype": "float32",
+            "size_bytes": 364006996
+          },
+          "expected_shape": [
+            129817,
+            701
+          ],
+          "expected_dtype": "float32",
+          "ok": true
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-02",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "三模态光谱矩阵字节级 SHA256 必须与 FREEZE 一致（流式读取）",
+      "observed": {
+        "ir": {
+          "sha256": "af32cb729bc999f163cf908d9e7c0928c4a4754fd819ee93ed14637c488f7a53",
+          "match": true,
+          "match_kind": "byte"
+        },
+        "raman": {
+          "sha256": "ac62a7ed423101497ea8d770c4c3916fd2b7e6b3affe15b8d505fa1804e3e5a8",
+          "match": true,
+          "match_kind": "byte"
+        },
+        "uvvis": {
+          "sha256": "12cc4041a5cf10b9a8650088960210be5807865172e13578c93fb92232f9772a",
+          "match": true,
+          "match_kind": "byte"
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-03",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "谱轴必须单调递增且等间距",
+      "observed": {
+        "ir": {
+          "n": 3501,
+          "min": 500.0,
+          "max": 4000.0,
+          "monotonic": true,
+          "uniform": true
+        },
+        "raman": {
+          "n": 3501,
+          "min": 500.0,
+          "max": 4000.0,
+          "monotonic": true,
+          "uniform": true
+        },
+        "uvvis": {
+          "n": 701,
+          "min": 1.0,
+          "max": 15.0,
+          "monotonic": true,
+          "uniform": true
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-04",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "多模态 split 必须为 train=103853 / val=12981，且 UV split 与之相同",
+      "observed": {
+        "canonical": {
+          "train": 103855,
+          "val": 12981
+        },
+        "uvvis": {
+          "train": 103853,
+          "val": 12981
+        },
+        "multimodal": {
+          "train": 103853,
+          "val": 12981
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-05",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "Validation 行索引必须逐元素同序（canonical / uvvis / multimodal）",
+      "observed": {
+        "canonical_vs_multimodal": {
+          "n_a": 12981,
+          "n_b": 12981,
+          "equal": true,
+          "sorted_equal": true
+        },
+        "uvvis_vs_multimodal": {
+          "n_a": 12981,
+          "n_b": 12981,
+          "equal": true,
+          "sorted_equal": true
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-06",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "canonical train 与多模态 train 的差异必须恰为 row_index 13998/14000",
+      "observed": {
+        "only_in_canonical_train": [
+          13998,
+          14000
+        ],
+        "only_in_multimodal_train": [],
+        "n_canonical": 103855,
+        "n_multimodal": 103853
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-07",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "模态有效性 mask 计数必须与冻结值一致",
+      "observed": {
+        "observed": {
+          "valid_ir": 129817,
+          "valid_raman": 129817,
+          "valid_uvvis": 129815,
+          "valid_multimodal_complete": 129815
+        },
+        "expected": {
+          "valid_ir": 129817,
+          "valid_raman": 129817,
+          "valid_uvvis": 129815,
+          "valid_multimodal_complete": 129815
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-08",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "多模态 split 的 train/val 必须三模态 100% 完整",
+      "observed": {
+        "train": {
+          "n": 103853,
+          "ir": 103853,
+          "raman": 103853,
+          "uvvis": 103853,
+          "all_three": 103853
+        },
+        "val": {
+          "n": 12981,
+          "ir": 12981,
+          "raman": 12981,
+          "uvvis": 12981,
+          "all_three": 12981
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-09",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "两套标签矩阵形状/dtype/取值必须符合冻结定义（仅 train+val 行）",
+      "observed": {
+        "scope": "train+val rows only (n=116834)",
+        "shared14": {
+          "shape": [
+            129817,
+            14
+          ],
+          "dtype": "uint8",
+          "values": [
+            0,
+            1
+          ]
+        },
+        "uvspec15": {
+          "shape": [
+            129817,
+            15
+          ],
+          "dtype": "float32",
+          "values": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-10",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "标签矩阵与名称文件哈希必须与 FREEZE 一致",
+      "observed": {
+        "labels14": {
+          "match": true,
+          "kind": "byte"
+        },
+        "labels15": {
+          "match": true,
+          "kind": "byte"
+        },
+        "names14": {
+          "match": true,
+          "kind": "byte"
+        },
+        "names15": {
+          "match": true,
+          "kind": "byte"
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-11",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "每个标签在 train 与 val 都必须至少有一个正例",
+      "observed": {
+        "shared14": {
+          "train": [
+            10757,
+            11802,
+            13761,
+            11200,
+            31948,
+            1706,
+            36381,
+            5763,
+            40374,
+            32958,
+            13245,
+            12211,
+            13157,
+            104
+          ],
+          "val": [
+            1447,
+            2914,
+            1708,
+            1297,
+            3728,
+            230,
+            4238,
+            633,
+            5794,
+            3949,
+            1191,
+            1223,
+            1697,
+            11
+          ]
+        },
+        "uvspec15": {
+          "train": [
+            25117,
+            7334,
+            3200,
+            21917,
+            17941,
+            17683,
+            5896,
+            8874,
+            1986,
+            1694,
+            2182,
+            1973,
+            20923,
+            10416,
+            3519
+          ],
+          "val": [
+            3147,
+            1137,
+            382,
+            2765,
+            2037,
+            2035,
+            636,
+            1174,
+            392,
+            155,
+            214,
+            281,
+            1945,
+            1380,
+            318
+          ]
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-12",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "row_index 必须 0..129816 连续唯一且 qm9_number 唯一（A 类全库身份检查）",
+      "observed": {
+        "rows": 129817,
+        "row_index_unique": true,
+        "row_index_min": 0,
+        "row_index_max": 129816,
+        "row_index_contiguous": true,
+        "qm9_number_unique": true,
+        "null_scaffold": 0
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-13",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "manifest split 列与多模态 split 仅允许 13998/14000 两行差异（train 侧）",
+      "observed": {
+        "train": {
+          "manifest": 103855,
+          "encoder": 103853,
+          "only_manifest": [
+            13998,
+            14000
+          ],
+          "only_encoder": []
+        },
+        "val": {
+          "manifest": 12981,
+          "encoder": 12981,
+          "only_manifest": [],
+          "only_encoder": []
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-14",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "重复 canonical SMILES 必须全部落在单一 split 内（train/val 范围内）",
+      "observed": {
+        "scope": "train+val only",
+        "n_dup_rows": 166,
+        "n_dup_groups": 83,
+        "patterns": {
+          "('val',)": 58,
+          "('train',)": 25
+        },
+        "cross_split_groups": 0,
+        "train_val_smiles_overlap": 0
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-15",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "PASS",
+      "rule": "train–val scaffold 交集必须为 0",
+      "observed": {
+        "train_scaffolds": 22796,
+        "val_scaffolds": 2852,
+        "overlap": 0,
+        "unique_total": 28501
+      },
+      "reason": ""
+    },
+    {
+      "id": "DATA-16",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "WARN",
+      "rule": "FREEZE 记录的 prepared manifest 若缺失，替代资产必须覆盖 C1 所需字段",
+      "observed": {
+        "freeze_path": "processed/qm9s/prepared/qm9s_manifest_prepared.csv",
+        "freeze_path_exists": false,
+        "alternative": "processed/qm9s/prepared/qm9s_manifest_with_modality_validity.csv",
+        "alternative_exists": true,
+        "alternative_sha256": "40d5f0293c3b3259017783cf618867e8d909a0e77f7ef58dade822020e944cf2",
+        "required_fields": [
+          "row_index",
+          "qm9_number",
+          "canonical_smiles",
+          "murcko_scaffold",
+          "split"
+        ],
+        "missing_fields": []
+      },
+      "reason": "原始 manifest 缺失；替代文件字段满足 C1 需求，条件放行"
+    },
+    {
+      "id": "DATA-17",
+      "category": "data",
+      "stage": "C0-B",
+      "status": "WARN",
+      "rule": "结构库主表若缺失，必须记录为已知缺口且不影响 C1/C2",
+      "observed": {
+        "freeze_path": "processed/qm9s/structures/qm9s_structure_library.csv",
+        "freeze_path_exists": false,
+        "alternatives": {
+          "qm9s_atom_annotations.jsonl.gz": true,
+          "qm9s_bond_annotations.jsonl.gz": true,
+          "qm9s_functional_groups.jsonl.gz": true,
+          "build_structure_library_report.json": true
+        }
+      },
+      "reason": "结构库主表缺失；C1/C2 不依赖该表，C7 结构子群分析前必须恢复"
+    }
+  ]
+}

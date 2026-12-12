@@ -1,0 +1,13 @@
+experiment_id,phase,evaluation_rule
+LC-C7-MASK-IR-CHEM_LABEL_GATE-Shared14-S42,C7,C7_validation_only_mechanism_analysis
+LC-C7-MASK-UVVIS-CHEM_LABEL_GATE-Shared14-S42,C7,C7_validation_only_mechanism_analysis
+LC-C7-MASK-IR-CHEM_LABEL_GATE-Shared14-S123,C7,C7_validation_only_mechanism_analysis
+LC-C7-MASK-UVVIS-CHEM_LABEL_GATE-Shared14-S123,C7,C7_validation_only_mechanism_analysis
+LC-C7-MASK-IR-CHEM_LABEL_GATE-Shared14-S2026,C7,C7_validation_only_mechanism_analysis
+LC-C7-MASK-UVVIS-CHEM_LABEL_GATE-Shared14-S2026,C7,C7_validation_only_mechanism_analysis
+LC-C7-MASK-IR-CHEM_LABEL_GATE-UVSPEC15-S42,C7,C7_validation_only_mechanism_analysis
+LC-C7-MASK-UVVIS-CHEM_LABEL_GATE-UVSPEC15-S42,C7,C7_validation_only_mechanism_analysis
+LC-C7-MASK-IR-CHEM_LABEL_GATE-UVSPEC15-S123,C7,C7_validation_only_mechanism_analysis
+LC-C7-MASK-UVVIS-CHEM_LABEL_GATE-UVSPEC15-S123,C7,C7_validation_only_mechanism_analysis
+LC-C7-MASK-IR-CHEM_LABEL_GATE-UVSPEC15-S2026,C7,C7_validation_only_mechanism_analysis
+LC-C7-MASK-UVVIS-CHEM_LABEL_GATE-UVSPEC15-S2026,C7,C7_validation_only_mechanism_analysis

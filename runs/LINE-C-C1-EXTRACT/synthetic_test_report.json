@@ -1,0 +1,138 @@
+{
+  "schema": "line-c/c1/synthetic-tests/v1",
+  "n_tests": 15,
+  "n_pass": 15,
+  "results": [
+    {
+      "test": "output_conflict",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "sample_misorder_detected",
+      "expected": false,
+      "observed": false,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "sample_order_control",
+      "expected": true,
+      "observed": true,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "label_order_ok",
+      "expected": true,
+      "observed": true,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "label_misorder_detected",
+      "expected": false,
+      "observed": false,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "label_length_mismatch_detected",
+      "expected": false,
+      "observed": false,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "checkpoint_hash_mismatch",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "nonfinite_detected",
+      "expected": false,
+      "observed": false,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "finite_control",
+      "expected": true,
+      "observed": true,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "replay_exact_control",
+      "expected": true,
+      "observed": true,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "replay_mismatch_detected",
+      "expected": false,
+      "observed": false,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "test_access_refused",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "frozen_bn_not_updated",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "frozen_no_grad",
+      "expected": false,
+      "observed": false,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "frozen_deterministic",
+      "expected": true,
+      "observed": true,
+      "pass": true,
+      "detail": {}
+    }
+  ]
+}

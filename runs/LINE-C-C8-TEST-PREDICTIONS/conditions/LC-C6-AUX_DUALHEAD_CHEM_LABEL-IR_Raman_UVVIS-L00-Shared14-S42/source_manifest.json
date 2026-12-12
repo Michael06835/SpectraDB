@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C6-AUX_DUALHEAD_CHEM_LABEL-IR_Raman_UVVIS-L00-Shared14-S42",
+  "task": "Shared14",
+  "seed": 42,
+  "config": "aux_dualhead_chem_label",
+  "device": "cuda",
+  "probs_sha256": "f2ca77ce560cc051ced7d7c4e22bf0193b39ec0f4c86328df836224aafb974e8",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "1fea399dd881b734b337fe0ed691f5daefb76db362d522feb9996941e8984f6e"
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "line-c/c8/unit-c4-r2/acceptance/v1",
+  "p0_alignment": {
+    "rows": [
+      4,
+      7
+    ],
+    "spectra_first_col": {
+      "ir": [
+        4.0,
+        7.0
+      ],
+      "raman": [
+        4.0,
+        7.0
+      ],
+      "uvvis": [
+        4.0,
+        7.0
+      ]
+    },
+    "labels_first_col": {
+      "Shared14": [
+        4.0,
+        7.0
+      ],
+      "UVSPEC15": [
+        4.0,
+        7.0
+      ]
+    },
+    "spectra_aligned": true,
+    "labels_aligned": true,
+    "row_index_aligned": true,
+    "pass": true
+  },
+  "synthetic_check": {
+    "n_main": 180,
+    "n_aux": 36,
+    "n_gate": 72,
+    "n_encoders": 18,
+    "rows": 12
+  },
+  "entry_state": "PREDICTIONS_COMPLETE",
+  "real_entry_refused": true,
+  "dependency_manifest": {
+    "total": 565,
+    "verified": 536,
+    "trusted": 20,
+    "blocked": 3,
+    "missing": 6
+  },
+  "threshold_dedup_removed": 0,
+  "candidate_status": "CANDIDATE_PENDING_INDEPENDENT_REVIEW",
+  "blockers": [
+    "3 个含 Test 行光谱矩阵无可信 SHA（未读取）",
+    "6 个 UVSPEC15 IR/Raman Encoder config.json 缺失",
+    "正式 FROZEN 与人工批准未生成"
+  ],
+  "status": "PASS_WITH_BLOCKERS"
+}

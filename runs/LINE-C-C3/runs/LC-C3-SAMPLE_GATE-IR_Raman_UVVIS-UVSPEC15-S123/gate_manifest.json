@@ -1,0 +1,14 @@
+{
+  "experiment_id": "LC-C3-SAMPLE_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+  "kind": "sample",
+  "shape": [
+    12981,
+    3
+  ],
+  "dtype": "float32",
+  "row_index_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4",
+  "gate_sha256": "fe6bb730d713b24acc14761efa1c0ee9f96d3a38ff916f39265fb7e3863b1e7d",
+  "aligned_to": "validation_row_index.npy",
+  "n_rows": 12981,
+  "static_check_max_row_diff": null
+}

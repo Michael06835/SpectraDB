@@ -1,0 +1,103 @@
+{
+  "HC1": {
+    "Shared14": {
+      "status": "PROVISIONAL_SUPPORTED",
+      "wins": [
+        "linear3-best",
+        "avg3-best"
+      ]
+    },
+    "UVSPEC15": {
+      "status": "PROVISIONAL_SUPPORTED",
+      "wins": [
+        "avg3-best",
+        "label-sample"
+      ]
+    }
+  },
+  "HC3": {
+    "Shared14": {
+      "contrast": "sample-capacity",
+      "dir": "ns"
+    },
+    "UVSPEC15": {
+      "contrast": "sample-capacity",
+      "dir": "negative"
+    }
+  },
+  "HC4": {
+    "Shared14": {
+      "chem-matched": "ns",
+      "chem-perm_infer": "ns",
+      "chem-perm_train": "ns"
+    },
+    "UVSPEC15": {
+      "chem-matched": "ns",
+      "chem-perm_infer": "ns",
+      "chem-perm_train": "negative"
+    }
+  },
+  "HC6": {
+    "Shared14": {
+      "delta_concat": -0.0011724386724386582,
+      "status": "TRIGGERED"
+    },
+    "UVSPEC15": {
+      "delta_concat": -0.010376159438308163,
+      "status": "TRIGGERED"
+    }
+  },
+  "HC5": {
+    "status": "DESCRIPTIVE"
+  },
+  "C6_AUX": [
+    {
+      "task": "Shared14",
+      "contrast": "aux01-aux0",
+      "delta": 0.0,
+      "dir": "ns"
+    },
+    {
+      "task": "Shared14",
+      "contrast": "aux03-aux0",
+      "delta": 0.0,
+      "dir": "ns"
+    },
+    {
+      "task": "Shared14",
+      "contrast": "aux10-aux0",
+      "delta": 0.0,
+      "dir": "ns"
+    },
+    {
+      "task": "Shared14",
+      "contrast": "auxchem03-auxchem0",
+      "delta": -0.0013156111362556677,
+      "dir": "ns"
+    },
+    {
+      "task": "UVSPEC15",
+      "contrast": "aux01-aux0",
+      "delta": -0.0019397327895351868,
+      "dir": "negative"
+    },
+    {
+      "task": "UVSPEC15",
+      "contrast": "aux03-aux0",
+      "delta": -0.0019397327895351868,
+      "dir": "negative"
+    },
+    {
+      "task": "UVSPEC15",
+      "contrast": "aux10-aux0",
+      "delta": -0.0018685077183101158,
+      "dir": "negative"
+    },
+    {
+      "task": "UVSPEC15",
+      "contrast": "auxchem03-auxchem0",
+      "delta": 0.004717783198859182,
+      "dir": "positive"
+    }
+  ]
+}

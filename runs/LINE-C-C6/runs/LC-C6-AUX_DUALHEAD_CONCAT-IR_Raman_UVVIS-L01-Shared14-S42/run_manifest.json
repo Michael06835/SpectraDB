@@ -1,0 +1,24 @@
+{
+  "schema": "line-c/c6/run-manifest/v1",
+  "experiment_id": "LC-C6-AUX_DUALHEAD_CONCAT-IR_Raman_UVVIS-L01-Shared14-S42",
+  "created_at": "2026-12-08T23:15:08.473189+08:00",
+  "task": "Shared14",
+  "aux_task": "uvspec15",
+  "lambda": 0.1,
+  "config": "aux_dualhead_concat",
+  "init_state_sha256": "85cd9675e8ba86fd0ece4ad7e69ace261c0026e1e4d71657aa8755d47c73cac0",
+  "trainable_params": 408605,
+  "params_match": true,
+  "n_train": 103853,
+  "n_val": 12981,
+  "outputs": {
+    "best_model.pt": "8462a9e8717fa4b1bcebee560d47a7466b75afdd6d97b89bf28cfee706ab305c",
+    "validation_probabilities.npy": "7d8178ec47f08920717cd31a771d04ac547b7220efd352df0b9bb25d4f772c41",
+    "validation_labels.npy": "707635e9607797069596590e5d0ce06f187d074b1b0b544214032a9b1c51d0c1",
+    "aux_validation_probabilities.npy": "9eacb99945354ba62c22cd76e0d0160d203dec23e1468fca58d54105832f9de6",
+    "aux_validation_labels.npy": "7de303c5bdc37f5aa7747d209a144884400c5b877c52bf9ee7c8d2adca78cb35",
+    "thresholds.json": "d5e18e45f23b11a146b5490212ebb7dc553657ed4dbb0e1349744a7c0b402599",
+    "training_log.csv": "027159cddc6436dd47f6850479fb5f85fc28081960875ccc492d44fb4b1f6b59"
+  },
+  "seconds": 28.1
+}

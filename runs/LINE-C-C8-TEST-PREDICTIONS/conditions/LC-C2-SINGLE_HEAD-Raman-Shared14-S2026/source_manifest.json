@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-SINGLE_HEAD-Raman-Shared14-S2026",
+  "task": "Shared14",
+  "seed": 2026,
+  "config": "single_head",
+  "device": "cuda",
+  "probs_sha256": "e3461f35b685966842367b08a8d6259cb55a1b1cdaaafda774d8a9e295db1dfb",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "1fea399dd881b734b337fe0ed691f5daefb76db362d522feb9996941e8984f6e"
+}

@@ -1,0 +1,5 @@
+{
+  "role": "primary_research_model",
+  "architecture": "chem_label_gate",
+  "test_reselection": false
+}

@@ -1,0 +1,11 @@
+{
+  "T8_parameters.csv": {
+    "source": "runs\\LINE-C-C7-VERIFY-R1\\parameter_comparison.csv",
+    "sha256": "ee9cd222038b040e2cfac137a52526dfae281fc3a095889dc1249a6b1d73d590"
+  },
+  "T10_mask_interventions.csv": {
+    "source": "runs\\LINE-C-C7-ANALYSIS\\mask_intervention_metrics.csv",
+    "sha256": "8a8ce2fc4aec698b288706f02e3595c93192b66380e38bda6e2e132817e5ca22",
+    "scope": "VALIDATION_ONLY"
+  }
+}

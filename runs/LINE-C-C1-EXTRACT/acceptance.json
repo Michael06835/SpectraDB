@@ -1,0 +1,27 @@
+{
+  "schema": "line-c/c1/acceptance/v1",
+  "checked_at": "2026-12-08T00:29:27.479096+08:00",
+  "n_models": 18,
+  "n_pass": 18,
+  "n_fail": 0,
+  "checks": {
+    "A1_checkpoint_hash_before_after": true,
+    "A2_strict_load_recorded": true,
+    "A3_shape_dtype_finite": true,
+    "A4_head_replay": true,
+    "A5_row_index_alignment": true,
+    "A6_label_order": true,
+    "A7_train_val_sizes": true,
+    "A8_manifests_and_standardization": true,
+    "A9_data_area_bytes": true,
+    "A10_warnings_investigated": true,
+    "A11_no_test_access": true,
+    "M6_spot_check": true
+  },
+  "all_hard_checks_pass": true,
+  "expected_bytes": 2153484288,
+  "observed_bytes": 2153484288,
+  "tolerance": 1e-06,
+  "failures": [],
+  "status": "PASS"
+}

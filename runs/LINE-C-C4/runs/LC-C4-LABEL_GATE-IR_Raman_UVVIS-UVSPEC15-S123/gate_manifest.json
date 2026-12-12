@@ -1,0 +1,15 @@
+{
+  "experiment_id": "LC-C4-LABEL_GATE-IR_Raman_UVVIS-UVSPEC15-S123",
+  "kind": "label",
+  "shape": [
+    12981,
+    15,
+    3
+  ],
+  "dtype": "float32",
+  "row_index_sha256": "27d9c90fff26dfd3b3e97e5ecfbdeb107a539d3dbabf072ffaa17f55445b83f4",
+  "gate_sha256": "c73d4c1874d481610c07070ec26dc897901273ff4ab156a5b8698d37016b4663",
+  "aligned_to": "validation_row_index.npy",
+  "n_rows": 12981,
+  "static_check_max_row_diff": null
+}

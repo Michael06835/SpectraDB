@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-PROBAVG-IR_UVVIS-Shared14-S123",
+  "task": "Shared14",
+  "seed": 123,
+  "config": "none_prob_average",
+  "device": "frozen_probs",
+  "probs_sha256": "efb509fc769f04f12a43c9946d3c9b195593abb9b5f8bbfcdf645498e451f864",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "1fea399dd881b734b337fe0ed691f5daefb76db362d522feb9996941e8984f6e"
+}

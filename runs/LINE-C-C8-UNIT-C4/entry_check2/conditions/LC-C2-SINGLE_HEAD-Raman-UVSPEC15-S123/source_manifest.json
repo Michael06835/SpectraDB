@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C2-SINGLE_HEAD-Raman-UVSPEC15-S123",
+  "task": "UVSPEC15",
+  "seed": 123,
+  "config": "single_head",
+  "device": "cuda",
+  "probs_sha256": "6b9fa3ae260129bace175d0686587111b6af36991143c0d3a6b68d9e1d6d3b18",
+  "row_index_sha256": "2a208c29c43b148dd12f15882e62fffc33c4f5cf40b999614fddf7a1ce185654",
+  "labels_sha256": "c10f0d762ddad4c6ec6d70af126f38326e4a597988f7362b4a97cc28bcf55b71"
+}

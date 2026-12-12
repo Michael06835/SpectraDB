@@ -1,0 +1,329 @@
+{
+  "schema": "line-c/c5/bootstrap/v1",
+  "B": 2000,
+  "rng_seed": 20261207,
+  "draw_matrix_sha256": "e52fe75827abab6c6fe6d2c21b92e6532678d40ffb725e759031d3cfbdca8feb",
+  "n_scaffolds": 2852,
+  "ap_method": "grouped weighted AP",
+  "tasks": {
+    "Shared14": {
+      "chem_label_gate-best_single": {
+        "family": "Family1",
+        "point_estimate": 0.019847701969081217,
+        "bootstrap_mean": 0.021493660176176693,
+        "ci_low": 0.00861370603724278,
+        "ci_high": 0.06355541936006452,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "chem_label_gate-matched": {
+        "family": "Family3",
+        "point_estimate": 0.0007429859787760895,
+        "bootstrap_mean": 0.0007053219175914814,
+        "ci_low": -0.0006646120328654691,
+        "ci_high": 0.0024799916977797615,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "chem_label_gate-permuted_infer": {
+        "family": "Family3",
+        "point_estimate": 0.0016667579079775452,
+        "bootstrap_mean": 0.0015056836506398058,
+        "ci_low": 0.0001517292492079214,
+        "ci_high": 0.002867129182135825,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "chem_label_gate-permuted_train": {
+        "family": "Family3",
+        "point_estimate": 0.0015482797095059952,
+        "bootstrap_mean": 0.0014964435410974547,
+        "ci_low": -0.00020625300957877174,
+        "ci_high": 0.003754045247512685,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "chem_label_gate-label_gate": {
+        "family": "Supplemental",
+        "point_estimate": 0.0010530013268203648,
+        "bootstrap_mean": 0.0017680947948654616,
+        "ci_low": -0.00110431900111142,
+        "ci_high": 0.011686117641355156,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "chem_sample_gate-sample_gate": {
+        "family": "Supplemental",
+        "point_estimate": 0.00501282804522533,
+        "bootstrap_mean": 0.0057379850651998856,
+        "ci_low": 0.00275751659651407,
+        "ci_high": 0.009202718747923706,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "chem_label_gate-chem_sample_gate": {
+        "family": "Supplemental",
+        "point_estimate": 0.005691077759557832,
+        "bootstrap_mean": 0.004660795471295115,
+        "ci_low": -0.0012628408062249907,
+        "ci_high": 0.010212063993026583,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "chem_label_gate-concat_mlp_3m": {
+        "family": "Supplemental",
+        "point_estimate": -0.0026383528131101266,
+        "bootstrap_mean": -0.002888060350261525,
+        "ci_low": -0.004350430351100237,
+        "ci_high": -0.001782855079434542,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "chem_label_gate-static_weight": {
+        "family": "Supplemental",
+        "point_estimate": 0.000913693092784551,
+        "bootstrap_mean": 0.00012918369510935297,
+        "ci_low": -0.0036806848261639546,
+        "ci_high": 0.0038562329592622745,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "matched-best_single": {
+        "family": "Supplemental",
+        "point_estimate": 0.019104715990305127,
+        "bootstrap_mean": 0.020788338258585212,
+        "ci_low": 0.008000592652588711,
+        "ci_high": 0.06332055033086322,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "permuted_train-best_single": {
+        "family": "Supplemental",
+        "point_estimate": 0.01829942225957522,
+        "bootstrap_mean": 0.019997216635079237,
+        "ci_low": 0.007898061283443437,
+        "ci_high": 0.06272224742558168,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "label_gate_2m-best_single": {
+        "family": "Supplemental",
+        "point_estimate": 0.013456146128971539,
+        "bootstrap_mean": 0.015960863309514784,
+        "ci_low": 0.003391168959941204,
+        "ci_high": 0.06150034667772607,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "chem_sample_gate-best_single": {
+        "family": "Supplemental",
+        "point_estimate": 0.014156624209523386,
+        "bootstrap_mean": 0.016832864704881576,
+        "ci_low": 0.003516250052402542,
+        "ci_high": 0.06382924049020833,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "Family4|delta_concat": {
+        "family": "Family4",
+        "point_estimate": 0.0029401912976601908,
+        "ci_low": 0.0008885089339741636,
+        "ci_high": 0.005535766731420877,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "Family4|delta_chem": {
+        "family": "Family4",
+        "point_estimate": 0.005532796866661909,
+        "ci_low": 0.00042822542634667895,
+        "ci_high": 0.010708464118347727,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      },
+      "Family4|delta_mitigation": {
+        "family": "Family4",
+        "point_estimate": 0.0025926055690017186,
+        "ci_low": -0.0009121298956384249,
+        "ci_high": 0.006118096335469414,
+        "n_valid": 1963,
+        "valid_ratio": 0.9815,
+        "unstable": false
+      }
+    },
+    "UVSPEC15": {
+      "chem_label_gate-best_single": {
+        "family": "Family1",
+        "point_estimate": 0.006566097085410116,
+        "bootstrap_mean": 0.006878078306840196,
+        "ci_low": 0.0011151355211326014,
+        "ci_high": 0.012789122658699156,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "chem_label_gate-matched": {
+        "family": "Family3",
+        "point_estimate": -0.0013849581207254769,
+        "bootstrap_mean": -0.0013131301981301909,
+        "ci_low": -0.003640596956519651,
+        "ci_high": 0.0009167251913806759,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "chem_label_gate-permuted_infer": {
+        "family": "Family3",
+        "point_estimate": 0.001640181876860325,
+        "bootstrap_mean": 0.0017022033891151609,
+        "ci_low": 0.0008801965532331923,
+        "ci_high": 0.002698798304311531,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "chem_label_gate-permuted_train": {
+        "family": "Family3",
+        "point_estimate": -0.0006544549886490595,
+        "bootstrap_mean": -0.0004870381270120839,
+        "ci_low": -0.0025785155824715688,
+        "ci_high": 0.001653761716810528,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "chem_label_gate-label_gate": {
+        "family": "Supplemental",
+        "point_estimate": -0.003497592491994772,
+        "bootstrap_mean": -0.003414318955854609,
+        "ci_low": -0.006141716236013717,
+        "ci_high": -0.000946860908463263,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "chem_sample_gate-sample_gate": {
+        "family": "Supplemental",
+        "point_estimate": -0.000544831364449975,
+        "bootstrap_mean": -0.00044386522662577635,
+        "ci_low": -0.0014195217521666581,
+        "ci_high": 0.0005975240276506684,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "chem_label_gate-chem_sample_gate": {
+        "family": "Supplemental",
+        "point_estimate": -0.005514393987662514,
+        "bootstrap_mean": -0.005048945676866348,
+        "ci_low": -0.008339242340438906,
+        "ci_high": -0.0016218502005064573,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "chem_label_gate-concat_mlp_3m": {
+        "family": "Supplemental",
+        "point_estimate": -0.01842962250299181,
+        "bootstrap_mean": -0.017828135225206095,
+        "ci_low": -0.024751778879251958,
+        "ci_high": -0.010360172243744298,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "chem_label_gate-static_weight": {
+        "family": "Supplemental",
+        "point_estimate": -0.014188019061950144,
+        "bootstrap_mean": -0.013803900863691685,
+        "ci_low": -0.019279553014741206,
+        "ci_high": -0.00771928932284523,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "matched-best_single": {
+        "family": "Supplemental",
+        "point_estimate": 0.007951055206135593,
+        "bootstrap_mean": 0.008191208504970387,
+        "ci_low": 0.0020199284766256294,
+        "ci_high": 0.014472274191033668,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "permuted_train-best_single": {
+        "family": "Supplemental",
+        "point_estimate": 0.007220552074059176,
+        "bootstrap_mean": 0.007365116433852279,
+        "ci_low": 0.0017744707899225943,
+        "ci_high": 0.01339404211663813,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "label_gate_2m-best_single": {
+        "family": "Supplemental",
+        "point_estimate": 0.0055000669396263096,
+        "bootstrap_mean": 0.005871218234601001,
+        "ci_low": 0.0009102260349409837,
+        "ci_high": 0.011446611363974965,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "chem_sample_gate-best_single": {
+        "family": "Supplemental",
+        "point_estimate": 0.01208049107307263,
+        "bootstrap_mean": 0.011927023983706542,
+        "ci_low": 0.006911837627496226,
+        "ci_high": 0.017349410529933988,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "Family4|delta_concat": {
+        "family": "Family4",
+        "point_estimate": 0.0036687534804435043,
+        "ci_low": 0.0020885661736452844,
+        "ci_high": 0.005708398846288046,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "Family4|delta_chem": {
+        "family": "Family4",
+        "point_estimate": 0.0010068600722391936,
+        "ci_low": -0.0023406616782272764,
+        "ci_high": 0.004307294704169467,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      },
+      "Family4|delta_mitigation": {
+        "family": "Family4",
+        "point_estimate": -0.0026618934082043104,
+        "ci_low": -0.0066474571667379636,
+        "ci_high": 0.001142442209070579,
+        "n_valid": 2000,
+        "valid_ratio": 1.0,
+        "unstable": false
+      }
+    }
+  },
+  "bootstrap_effects_sha256": "bd1b725b9d2eb960cdb2e624ce84ad2f3cdce68609ef2f8658a1444d8594f797"
+}

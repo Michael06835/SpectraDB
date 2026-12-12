@@ -1,0 +1,31 @@
+{
+  "schema": "line-c/c7-r1/overwrite-protection/v1",
+  "hardening": [
+    "c3c4_finalize bypass removed"
+  ],
+  "tests": {
+    "training/line_c/c5_acceptance.py": {
+      "rc": 1,
+      "hash_unchanged": true,
+      "refused": true
+    },
+    "training/line_c/c6_acceptance.py": {
+      "rc": 1,
+      "hash_unchanged": true,
+      "refused": true
+    },
+    "training/line_c/c7_acceptance.py": {
+      "rc": 1,
+      "hash_unchanged": true,
+      "refused": true
+    },
+    "training/line_c/c3c4_finalize.py": {
+      "rc": 1,
+      "hash_unchanged": true,
+      "refused": true
+    }
+  },
+  "all_unchanged": true,
+  "all_refused": true,
+  "env_bypass_present": false
+}

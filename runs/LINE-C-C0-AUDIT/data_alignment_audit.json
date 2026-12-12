@@ -1,0 +1,1135 @@
+{
+  "audit": {
+    "audit_id": "LINE-C-C0-A",
+    "scope": "data assets, train/validation only"
+  },
+  "split_sizes_train_val": {
+    "canonical": {
+      "train": 103855,
+      "val": 12981
+    },
+    "ir_valid": {
+      "train": 103855,
+      "val": 12981
+    },
+    "raman_valid": {
+      "train": 103855,
+      "val": 12981
+    },
+    "uvvis_valid": {
+      "train": 103853,
+      "val": 12981
+    },
+    "multimodal": {
+      "train": 103853,
+      "val": 12981
+    }
+  },
+  "train_alignment": {
+    "ir_valid_vs_raman_valid": {
+      "equal_order": true,
+      "equal_as_set": true,
+      "n_a": 103855,
+      "n_b": 103855,
+      "n_only_a": 0,
+      "n_only_b": 0
+    },
+    "ir_valid_vs_uvvis_valid": {
+      "equal_order": false,
+      "equal_as_set": false,
+      "n_a": 103855,
+      "n_b": 103853,
+      "n_only_a": 2,
+      "n_only_b": 0
+    },
+    "uvvis_valid_vs_multimodal": {
+      "equal_order": true,
+      "equal_as_set": true,
+      "n_a": 103853,
+      "n_b": 103853,
+      "n_only_a": 0,
+      "n_only_b": 0
+    },
+    "canonical_vs_ir_valid": {
+      "equal_order": true,
+      "equal_as_set": true,
+      "n_a": 103855,
+      "n_b": 103855,
+      "n_only_a": 0,
+      "n_only_b": 0
+    }
+  },
+  "val_alignment": {
+    "ir_valid_vs_raman_valid": {
+      "equal_order": true,
+      "equal_as_set": true,
+      "n_a": 12981,
+      "n_b": 12981,
+      "n_only_a": 0,
+      "n_only_b": 0
+    },
+    "ir_valid_vs_uvvis_valid": {
+      "equal_order": true,
+      "equal_as_set": true,
+      "n_a": 12981,
+      "n_b": 12981,
+      "n_only_a": 0,
+      "n_only_b": 0
+    },
+    "uvvis_valid_vs_multimodal": {
+      "equal_order": true,
+      "equal_as_set": true,
+      "n_a": 12981,
+      "n_b": 12981,
+      "n_only_a": 0,
+      "n_only_b": 0
+    },
+    "canonical_vs_ir_valid": {
+      "equal_order": true,
+      "equal_as_set": true,
+      "n_a": 12981,
+      "n_b": 12981,
+      "n_only_a": 0,
+      "n_only_b": 0
+    }
+  },
+  "train_diff_rows": {
+    "only_in_ir_raman": [
+      13998,
+      14000
+    ],
+    "only_in_uvvis": []
+  },
+  "modality_validity": {
+    "mask_true_counts": {
+      "valid_ir": 129817,
+      "valid_raman": 129817,
+      "valid_uvvis": 129815,
+      "valid_multimodal_complete": 129815
+    },
+    "counts_multimodal_split": {
+      "train": {
+        "n_samples": 103853,
+        "ir_valid": 103853,
+        "raman_valid": 103853,
+        "uvvis_valid": 103853,
+        "ir_and_raman_only": 0,
+        "ir_and_raman": 103853,
+        "ir_and_uvvis_only": 0,
+        "raman_and_uvvis_only": 0,
+        "all_three": 103853
+      },
+      "val": {
+        "n_samples": 12981,
+        "ir_valid": 12981,
+        "raman_valid": 12981,
+        "uvvis_valid": 12981,
+        "ir_and_raman_only": 0,
+        "ir_and_raman": 12981,
+        "ir_and_uvvis_only": 0,
+        "raman_and_uvvis_only": 0,
+        "all_three": 12981
+      }
+    },
+    "counts_ir_raman_train_split": {
+      "n_samples": 103855,
+      "ir_valid": 103855,
+      "raman_valid": 103855,
+      "uvvis_valid": 103853,
+      "all_three": 103853
+    }
+  },
+  "label_assets": {
+    "matrix_info": {
+      "shared14": {
+        "shape": [
+          129817,
+          14
+        ],
+        "dtype": "uint8",
+        "unique_values_sampled": [
+          0,
+          1
+        ]
+      },
+      "uvspec15": {
+        "shape": [
+          129817,
+          15
+        ],
+        "dtype": "float32",
+        "unique_values_sampled": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "names": {
+      "shared14": [
+        "aldehyde",
+        "alkene",
+        "alkyne",
+        "amide",
+        "amine",
+        "c_f_bond",
+        "carbonyl",
+        "ester",
+        "ether",
+        "hydroxyl",
+        "imine",
+        "ketone",
+        "nitrile",
+        "nitro"
+      ],
+      "uvspec15": [
+        "has_conjugation",
+        "has_nonaromatic_conjugation",
+        "acyclic_conjugated_system",
+        "cyclic_conjugated_system",
+        "has_aromatic_system",
+        "heteroaromatic",
+        "mixed_aromatic_nonaromatic_conjugation",
+        "pi_conjugated_carbonyl",
+        "alpha_beta_unsaturated_carbonyl",
+        "aryl_carbonyl",
+        "pi_conjugated_imine",
+        "pi_conjugated_nitrile",
+        "has_donor_substituted_pi_system",
+        "has_acceptor_substituted_pi_system",
+        "donor_acceptor_same_conjugated_system"
+      ]
+    },
+    "format": {
+      "shared14_dtype": "uint8",
+      "uvspec15_dtype": "float32",
+      "shared14_value_set": [
+        0,
+        1
+      ],
+      "uvspec15_value_set": [
+        0.0,
+        1.0
+      ],
+      "shared14_binary": true,
+      "uvspec15_binary": true
+    },
+    "positive_counts": {
+      "shared14_train": [
+        10757,
+        11802,
+        13763,
+        11200,
+        31948,
+        1706,
+        36381,
+        5763,
+        40374,
+        32958,
+        13245,
+        12211,
+        13158,
+        104
+      ],
+      "shared14_val": [
+        1447,
+        2914,
+        1708,
+        1297,
+        3728,
+        230,
+        4238,
+        633,
+        5794,
+        3949,
+        1191,
+        1223,
+        1697,
+        11
+      ],
+      "uvspec15_train": [
+        25119,
+        7336,
+        3202,
+        21917,
+        17941,
+        17683,
+        5896,
+        8874,
+        1986,
+        1694,
+        2182,
+        1974,
+        20923,
+        10417,
+        3519
+      ],
+      "uvspec15_val": [
+        3147,
+        1137,
+        382,
+        2765,
+        2037,
+        2035,
+        636,
+        1174,
+        392,
+        155,
+        214,
+        281,
+        1945,
+        1380,
+        318
+      ]
+    },
+    "uvspec15_manifest": {
+      "target_set": "UVSPEC15",
+      "label_names": [
+        "has_conjugation",
+        "has_nonaromatic_conjugation",
+        "acyclic_conjugated_system",
+        "cyclic_conjugated_system",
+        "has_aromatic_system",
+        "heteroaromatic",
+        "mixed_aromatic_nonaromatic_conjugation",
+        "pi_conjugated_carbonyl",
+        "alpha_beta_unsaturated_carbonyl",
+        "aryl_carbonyl",
+        "pi_conjugated_imine",
+        "pi_conjugated_nitrile",
+        "has_donor_substituted_pi_system",
+        "has_acceptor_substituted_pi_system",
+        "donor_acceptor_same_conjugated_system"
+      ],
+      "column_indices_in_source": [
+        0,
+        1,
+        11,
+        12,
+        17,
+        24,
+        15,
+        32,
+        33,
+        35,
+        42,
+        45,
+        55,
+        56,
+        57
+      ],
+      "source_annotation_dir": "processed\\qm9s\\uvvis_annotations_v1_0_1",
+      "source_annotation_builder_version": "1.0.1",
+      "source_schema_sha256": "dd2100b7a1af4e562a48292c010e26d186d26b12a9243bd4178890ad5aa2ea2b",
+      "source_binary_labels_sha256": "6de1918823ab0cd856c2c9bd339cd1641180fec262e286b50efb8a1dacc7dcec",
+      "source_row_count": 129817,
+      "label_matrix_shape": [
+        129817,
+        15
+      ],
+      "row_alignment": "same row positions as original QM9S spectra; no filtering or sorting",
+      "uv_split": "processed\\qm9s\\prepared\\uvvis_scaffold_split_valid.npz",
+      "split_sizes": {
+        "train": 103853,
+        "val": 12981,
+        "test": 12981
+      },
+      "num_workers_for_training": 4
+    }
+  },
+  "sample_identity": {
+    "path_used": "processed/qm9s/prepared/qm9s_manifest_with_modality_validity.csv",
+    "rows": 129817,
+    "row_index_min": 0,
+    "row_index_max": 129816,
+    "row_index_unique": true,
+    "row_index_contiguous": true,
+    "qm9_number_unique": true,
+    "n_unique_canonical_smiles": 129734,
+    "n_duplicate_smiles_rows": 166,
+    "n_duplicate_smiles_groups": 83,
+    "duplicate_group_split_patterns": {
+      "('val',)": 58,
+      "('train',)": 25
+    },
+    "n_cross_split_duplicate_groups": 0,
+    "train_val_smiles_overlap": 0,
+    "n_unique_scaffold": 28501,
+    "null_scaffold": 0,
+    "scaffold_train_n": 22796,
+    "scaffold_val_n": 2852,
+    "scaffold_train_val_overlap": 0,
+    "split_counts_train_val_only": {
+      "train": 103855,
+      "val": 12981
+    },
+    "manifest_vs_encoder_train": {
+      "manifest_train": 103855,
+      "encoder_multimodal_train": 103853,
+      "only_in_manifest": [
+        13998,
+        14000
+      ]
+    },
+    "manifest_vs_encoder_val": {
+      "manifest_val": 12981,
+      "encoder_multimodal_val": 12981
+    }
+  },
+  "npy_headers": {
+    "ir": {
+      "path": "processed/qm9s/prepared/ir_float32.npy",
+      "shape": [
+        129817,
+        3501
+      ],
+      "dtype": "float32",
+      "size_bytes": 1817957396
+    },
+    "raman": {
+      "path": "processed/qm9s/prepared/raman_float32.npy",
+      "shape": [
+        129817,
+        3501
+      ],
+      "dtype": "float32",
+      "size_bytes": 1817957396
+    },
+    "uvvis": {
+      "path": "processed/qm9s/prepared/uvvis_float32.npy",
+      "shape": [
+        129817,
+        701
+      ],
+      "dtype": "float32",
+      "size_bytes": 364006996
+    },
+    "ir_axis": {
+      "path": "processed/qm9s/prepared/ir_axis.npy",
+      "shape": [
+        3501
+      ],
+      "dtype": "float32",
+      "size_bytes": 14132
+    },
+    "raman_axis": {
+      "path": "processed/qm9s/prepared/raman_axis.npy",
+      "shape": [
+        3501
+      ],
+      "dtype": "float32",
+      "size_bytes": 14132
+    },
+    "uvvis_axis": {
+      "path": "processed/qm9s/prepared/uvvis_axis.npy",
+      "shape": [
+        701
+      ],
+      "dtype": "float32",
+      "size_bytes": 2932
+    },
+    "shared14": {
+      "path": "processed/qm9s/prepared/functional_group_labels.npy",
+      "shape": [
+        129817,
+        14
+      ],
+      "dtype": "uint8",
+      "size_bytes": 1817566
+    },
+    "uvspec15": {
+      "path": "processed/qm9s/prepared/uvspec15_labels.npy",
+      "shape": [
+        129817,
+        15
+      ],
+      "dtype": "float32",
+      "size_bytes": 7789148
+    }
+  },
+  "axes": {
+    "ir": {
+      "n_points": 3501,
+      "min": 500.0,
+      "max": 4000.0,
+      "monotonic_increasing": true,
+      "grid_uniform": true
+    },
+    "raman": {
+      "n_points": 3501,
+      "min": 500.0,
+      "max": 4000.0,
+      "monotonic_increasing": true,
+      "grid_uniform": true
+    },
+    "uvvis": {
+      "n_points": 701,
+      "min": 1.0,
+      "max": 15.0,
+      "monotonic_increasing": true,
+      "grid_uniform": true
+    }
+  },
+  "freeze_hash_verification": {
+    "ir_spectra": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\ir_float32.npy",
+      "expected_sha256": "af32cb729bc999f163cf908d9e7c0928c4a4754fd819ee93ed14637c488f7a53",
+      "expected_size_bytes": 1817957396,
+      "exists": true,
+      "size_bytes": 1817957396,
+      "actual_sha256": "af32cb729bc999f163cf908d9e7c0928c4a4754fd819ee93ed14637c488f7a53",
+      "match_bytes": true,
+      "size_match": true,
+      "has_crlf": true,
+      "match_after_eol_normalization": true,
+      "match": true,
+      "match_kind": "byte"
+    },
+    "raman_spectra": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\raman_float32.npy",
+      "expected_sha256": "ac62a7ed423101497ea8d770c4c3916fd2b7e6b3affe15b8d505fa1804e3e5a8",
+      "expected_size_bytes": 1817957396,
+      "exists": true,
+      "size_bytes": 1817957396,
+      "actual_sha256": "ac62a7ed423101497ea8d770c4c3916fd2b7e6b3affe15b8d505fa1804e3e5a8",
+      "match_bytes": true,
+      "size_match": true,
+      "has_crlf": true,
+      "match_after_eol_normalization": true,
+      "match": true,
+      "match_kind": "byte"
+    },
+    "uvvis_spectra": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\uvvis_float32.npy",
+      "expected_sha256": "12cc4041a5cf10b9a8650088960210be5807865172e13578c93fb92232f9772a",
+      "expected_size_bytes": 364006996,
+      "exists": true,
+      "size_bytes": 364006996,
+      "actual_sha256": "12cc4041a5cf10b9a8650088960210be5807865172e13578c93fb92232f9772a",
+      "match_bytes": true,
+      "size_match": true,
+      "has_crlf": true,
+      "match_after_eol_normalization": true,
+      "match": true,
+      "match_kind": "byte"
+    },
+    "shared14_labels": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\functional_group_labels.npy",
+      "expected_sha256": "a44323a3e8f4f3ef5bf75cf555f1b3996004844fc5ba22a8078e0fd1f73419a4",
+      "expected_size_bytes": 1817566,
+      "exists": true,
+      "size_bytes": 1817566,
+      "actual_sha256": "a44323a3e8f4f3ef5bf75cf555f1b3996004844fc5ba22a8078e0fd1f73419a4",
+      "match_bytes": true,
+      "size_match": true,
+      "has_crlf": false,
+      "match_after_eol_normalization": true,
+      "match": true,
+      "match_kind": "byte"
+    },
+    "uvspec15_labels": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\uvspec15_labels.npy",
+      "expected_sha256": "f08170df62972828076b4cfdb1136b2890b86a4eec36f280466180f5c64f1705",
+      "expected_size_bytes": 7789148,
+      "exists": true,
+      "size_bytes": 7789148,
+      "actual_sha256": "f08170df62972828076b4cfdb1136b2890b86a4eec36f280466180f5c64f1705",
+      "match_bytes": true,
+      "size_match": true,
+      "has_crlf": false,
+      "match_after_eol_normalization": true,
+      "match": true,
+      "match_kind": "byte"
+    },
+    "shared14_names": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\functional_group_label_names.json",
+      "expected_sha256": "31377e3d6a68d626e9e6939bc5b11d6934dfd9ebe79c75ff0bcc33fab89ad942",
+      "expected_size_bytes": 188,
+      "exists": true,
+      "size_bytes": 188,
+      "actual_sha256": "31377e3d6a68d626e9e6939bc5b11d6934dfd9ebe79c75ff0bcc33fab89ad942",
+      "match_bytes": true,
+      "size_match": true,
+      "has_crlf": true,
+      "match_after_eol_normalization": true,
+      "match": true,
+      "match_kind": "byte"
+    },
+    "uvspec15_names": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\uvspec15_label_names.json",
+      "expected_sha256": "c759f3d8e21ad841daf0e9ccb63e743acb36f39226b6b7f738a8d0e723cd9afc",
+      "expected_size_bytes": 478,
+      "exists": true,
+      "size_bytes": 478,
+      "actual_sha256": "c759f3d8e21ad841daf0e9ccb63e743acb36f39226b6b7f738a8d0e723cd9afc",
+      "match_bytes": true,
+      "size_match": true,
+      "has_crlf": true,
+      "match_after_eol_normalization": true,
+      "match": true,
+      "match_kind": "byte"
+    },
+    "scaffold_split": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\scaffold_split_80_10_10.npz",
+      "expected_sha256": "da6855944e536e3036d0b8de3511b55b6ab98cb6a7527f025791836444395610",
+      "expected_size_bytes": 199044,
+      "exists": true,
+      "size_bytes": 199044,
+      "actual_sha256": "da6855944e536e3036d0b8de3511b55b6ab98cb6a7527f025791836444395610",
+      "match_bytes": true,
+      "size_match": true,
+      "has_crlf": false,
+      "match_after_eol_normalization": true,
+      "match": true,
+      "match_kind": "byte"
+    },
+    "multimodal_split": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\multimodal_complete_scaffold_split.npz",
+      "expected_sha256": "4d37d902a5dc8ab904bf21aa1947f11931772ebea63128becb72a81f3bddc7bb",
+      "expected_size_bytes": 199041,
+      "exists": true,
+      "size_bytes": 199041,
+      "actual_sha256": "4d37d902a5dc8ab904bf21aa1947f11931772ebea63128becb72a81f3bddc7bb",
+      "match_bytes": true,
+      "size_match": true,
+      "has_crlf": false,
+      "match_after_eol_normalization": true,
+      "match": true,
+      "match_kind": "byte"
+    },
+    "validity_masks": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\modality_valid_masks.npz",
+      "expected_sha256": "967dae03d8816083a6f83960ee7ca6a86f87b0aa70f636eaa317c781c610b10b",
+      "expected_size_bytes": 1460,
+      "exists": true,
+      "size_bytes": 1460,
+      "actual_sha256": "967dae03d8816083a6f83960ee7ca6a86f87b0aa70f636eaa317c781c610b10b",
+      "match_bytes": true,
+      "size_match": true,
+      "has_crlf": false,
+      "match_after_eol_normalization": true,
+      "match": true,
+      "match_kind": "byte"
+    },
+    "prepared_manifest": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\qm9s_manifest_prepared.csv",
+      "expected_sha256": "e5fd1710bde44fe7e5c57bc7115d8d69751ac36cb70ea01e6e6351f48013e51c",
+      "expected_size_bytes": 13827853,
+      "exists": false,
+      "match": false,
+      "size_match": false,
+      "match_kind": "missing"
+    },
+    "structure_library": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\structures\\qm9s_structure_library.csv",
+      "expected_sha256": "945d6308b360d16b066ec04cd9c589ca10c823ad55020ccc99bcc3998a0df6d9",
+      "expected_size_bytes": 28918087,
+      "exists": false,
+      "match": false,
+      "size_match": false,
+      "match_kind": "missing"
+    },
+    "structure_library_invalid": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\structures\\qm9s_invalid_structures.csv",
+      "expected_sha256": "e3c7e6bc7dc36c1254c58d3a4625851efae1fb9ed46dee6ee47ca408eee5df6a",
+      "expected_size_bytes": 38,
+      "exists": true,
+      "size_bytes": 38,
+      "actual_sha256": "e3c7e6bc7dc36c1254c58d3a4625851efae1fb9ed46dee6ee47ca408eee5df6a",
+      "match_bytes": true,
+      "size_match": true,
+      "has_crlf": true,
+      "match_after_eol_normalization": true,
+      "match": true,
+      "match_kind": "byte"
+    },
+    "structure_library_report": {
+      "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\structures\\build_structure_library_report.json",
+      "expected_sha256": "2be5a0e7c60a5a93145b3e58d7f49d9ec515b0ff5718f286e864d4f85d3ef574",
+      "expected_size_bytes": 1727,
+      "exists": true,
+      "size_bytes": 1727,
+      "actual_sha256": "2be5a0e7c60a5a93145b3e58d7f49d9ec515b0ff5718f286e864d4f85d3ef574",
+      "match_bytes": true,
+      "size_match": true,
+      "has_crlf": true,
+      "match_after_eol_normalization": true,
+      "match": true,
+      "match_kind": "byte"
+    }
+  },
+  "leakage_checks": {
+    "scaffold_train_val_overlap": 0,
+    "train_val_smiles_overlap": 0,
+    "cross_split_duplicate_smiles_groups": 0,
+    "normalization": "per-spectrum max(abs), no cross-split statistic",
+    "labels_derived_from": "RDKit structure annotations, not from spectra",
+    "test_accessed": false
+  },
+  "checks": [
+    {
+      "id": "DATA-01",
+      "category": "data",
+      "status": "PASS",
+      "statement": "三模态光谱矩阵形状/dtype 与冻结记录一致（IR/Raman 129817×3501，UV 129817×701，float32），且 SHA256 与 FREEZE 完全一致",
+      "evidence": {
+        "ir": {
+          "path": "processed/qm9s/prepared/ir_float32.npy",
+          "shape": [
+            129817,
+            3501
+          ],
+          "dtype": "float32",
+          "size_bytes": 1817957396
+        },
+        "raman": {
+          "path": "processed/qm9s/prepared/raman_float32.npy",
+          "shape": [
+            129817,
+            3501
+          ],
+          "dtype": "float32",
+          "size_bytes": 1817957396
+        },
+        "uvvis": {
+          "path": "processed/qm9s/prepared/uvvis_float32.npy",
+          "shape": [
+            129817,
+            701
+          ],
+          "dtype": "float32",
+          "size_bytes": 364006996
+        },
+        "ir_hash_match": true,
+        "raman_hash_match": true,
+        "uv_hash_match": true
+      }
+    },
+    {
+      "id": "DATA-02",
+      "category": "data",
+      "status": "PASS",
+      "statement": "谱轴单调递增且等间距；IR/Raman 500–4000 cm⁻¹（3501 点），UV 1–15 eV（701 点）",
+      "evidence": {
+        "ir": {
+          "n_points": 3501,
+          "min": 500.0,
+          "max": 4000.0,
+          "monotonic_increasing": true,
+          "grid_uniform": true
+        },
+        "raman": {
+          "n_points": 3501,
+          "min": 500.0,
+          "max": 4000.0,
+          "monotonic_increasing": true,
+          "grid_uniform": true
+        },
+        "uvvis": {
+          "n_points": 701,
+          "min": 1.0,
+          "max": 15.0,
+          "monotonic_increasing": true,
+          "grid_uniform": true
+        }
+      }
+    },
+    {
+      "id": "DATA-03",
+      "category": "data",
+      "status": "PASS",
+      "statement": "scaffold split 规模与冻结一致；train/val 的 Bemis–Murcko scaffold 交集为 0",
+      "evidence": {
+        "split_sizes": {
+          "canonical": {
+            "train": 103855,
+            "val": 12981
+          },
+          "ir_valid": {
+            "train": 103855,
+            "val": 12981
+          },
+          "raman_valid": {
+            "train": 103855,
+            "val": 12981
+          },
+          "uvvis_valid": {
+            "train": 103853,
+            "val": 12981
+          },
+          "multimodal": {
+            "train": 103853,
+            "val": 12981
+          }
+        },
+        "scaffold_train_val_overlap": 0,
+        "n_unique_scaffold": 28501
+      }
+    },
+    {
+      "id": "DATA-04",
+      "category": "data",
+      "status": "PASS",
+      "statement": "IR/Raman/UV 的 Validation 行索引逐元素相同（顺序也相同），三模态配对评估可直接按行对齐",
+      "evidence": {
+        "ir_valid_vs_raman_valid": {
+          "equal_order": true,
+          "equal_as_set": true,
+          "n_a": 12981,
+          "n_b": 12981,
+          "n_only_a": 0,
+          "n_only_b": 0
+        },
+        "ir_valid_vs_uvvis_valid": {
+          "equal_order": true,
+          "equal_as_set": true,
+          "n_a": 12981,
+          "n_b": 12981,
+          "n_only_a": 0,
+          "n_only_b": 0
+        },
+        "uvvis_valid_vs_multimodal": {
+          "equal_order": true,
+          "equal_as_set": true,
+          "n_a": 12981,
+          "n_b": 12981,
+          "n_only_a": 0,
+          "n_only_b": 0
+        },
+        "canonical_vs_ir_valid": {
+          "equal_order": true,
+          "equal_as_set": true,
+          "n_a": 12981,
+          "n_b": 12981,
+          "n_only_a": 0,
+          "n_only_b": 0
+        }
+      }
+    },
+    {
+      "id": "DATA-05",
+      "category": "data",
+      "status": "PASS",
+      "statement": "训练集存在 103855 vs 103853 的两行差异，且差异可定位到 row_index 13998/14000，仅影响 train 侧",
+      "evidence": {
+        "train_alignment": {
+          "ir_valid_vs_raman_valid": {
+            "equal_order": true,
+            "equal_as_set": true,
+            "n_a": 103855,
+            "n_b": 103855,
+            "n_only_a": 0,
+            "n_only_b": 0
+          },
+          "ir_valid_vs_uvvis_valid": {
+            "equal_order": false,
+            "equal_as_set": false,
+            "n_a": 103855,
+            "n_b": 103853,
+            "n_only_a": 2,
+            "n_only_b": 0
+          },
+          "uvvis_valid_vs_multimodal": {
+            "equal_order": true,
+            "equal_as_set": true,
+            "n_a": 103853,
+            "n_b": 103853,
+            "n_only_a": 0,
+            "n_only_b": 0
+          },
+          "canonical_vs_ir_valid": {
+            "equal_order": true,
+            "equal_as_set": true,
+            "n_a": 103855,
+            "n_b": 103855,
+            "n_only_a": 0,
+            "n_only_b": 0
+          }
+        },
+        "diff_rows": {
+          "only_in_ir_raman": [
+            13998,
+            14000
+          ],
+          "only_in_uvvis": []
+        },
+        "train_ir_raman_split": {
+          "n_samples": 103855,
+          "ir_valid": 103855,
+          "raman_valid": 103855,
+          "uvvis_valid": 103853,
+          "all_three": 103853
+        }
+      }
+    },
+    {
+      "id": "DATA-06",
+      "category": "data",
+      "status": "PASS",
+      "statement": "模态有效性 mask 计数与冻结一致：valid_ir/valid_raman 129817，valid_uvvis 129815",
+      "evidence": {
+        "valid_ir": 129817,
+        "valid_raman": 129817,
+        "valid_uvvis": 129815,
+        "valid_multimodal_complete": 129815
+      }
+    },
+    {
+      "id": "DATA-07",
+      "category": "data",
+      "status": "PASS",
+      "statement": "统一多模态 split（103853/12981）内，Train 与 Validation 的三模态完整有效样本均为 100%；双模态有效数与此相同，因为 2 条 UV 全零样本已被排除在 split 层",
+      "evidence": {
+        "train": {
+          "n_samples": 103853,
+          "ir_valid": 103853,
+          "raman_valid": 103853,
+          "uvvis_valid": 103853,
+          "ir_and_raman_only": 0,
+          "ir_and_raman": 103853,
+          "ir_and_uvvis_only": 0,
+          "raman_and_uvvis_only": 0,
+          "all_three": 103853
+        },
+        "val": {
+          "n_samples": 12981,
+          "ir_valid": 12981,
+          "raman_valid": 12981,
+          "uvvis_valid": 12981,
+          "ir_and_raman_only": 0,
+          "ir_and_raman": 12981,
+          "ir_and_uvvis_only": 0,
+          "raman_and_uvvis_only": 0,
+          "all_three": 12981
+        }
+      }
+    },
+    {
+      "id": "DATA-08",
+      "category": "data",
+      "status": "PASS",
+      "statement": "Shared14（129817×14 uint8，{0,1}）与 UVSPEC15（129817×15 float32，{0,1}）标签矩阵形状/dtype/取值与冻结一致，SHA256 完全匹配",
+      "evidence": {
+        "label_matrix_info": {
+          "shared14": {
+            "shape": [
+              129817,
+              14
+            ],
+            "dtype": "uint8",
+            "unique_values_sampled": [
+              0,
+              1
+            ]
+          },
+          "uvspec15": {
+            "shape": [
+              129817,
+              15
+            ],
+            "dtype": "float32",
+            "unique_values_sampled": [
+              0.0,
+              1.0
+            ]
+          }
+        },
+        "shared14_hash_match": true,
+        "uvspec15_hash_match": true
+      }
+    },
+    {
+      "id": "DATA-09",
+      "category": "data",
+      "status": "PASS",
+      "statement": "标签名称与顺序来自唯一权威 JSON，18 个冻结 checkpoint 内 label_names 与 JSON 完全一致",
+      "evidence": {
+        "shared14": [
+          "aldehyde",
+          "alkene",
+          "alkyne",
+          "amide",
+          "amine",
+          "c_f_bond",
+          "carbonyl",
+          "ester",
+          "ether",
+          "hydroxyl",
+          "imine",
+          "ketone",
+          "nitrile",
+          "nitro"
+        ],
+        "uvspec15": [
+          "has_conjugation",
+          "has_nonaromatic_conjugation",
+          "acyclic_conjugated_system",
+          "cyclic_conjugated_system",
+          "has_aromatic_system",
+          "heteroaromatic",
+          "mixed_aromatic_nonaromatic_conjugation",
+          "pi_conjugated_carbonyl",
+          "alpha_beta_unsaturated_carbonyl",
+          "aryl_carbonyl",
+          "pi_conjugated_imine",
+          "pi_conjugated_nitrile",
+          "has_donor_substituted_pi_system",
+          "has_acceptor_substituted_pi_system",
+          "donor_acceptor_same_conjugated_system"
+        ],
+        "ckpt_label_names_all_match": true
+      }
+    },
+    {
+      "id": "DATA-10",
+      "category": "data",
+      "status": "PASS",
+      "statement": "样本 ID 映射无错位：row_index 0..129816 连续唯一、qm9_number 唯一、row_index 直接索引光谱/标签矩阵",
+      "evidence": {
+        "row_index_min": 0,
+        "row_index_max": 129816,
+        "row_index_unique": true,
+        "row_index_contiguous": true,
+        "qm9_number_unique": true
+      }
+    },
+    {
+      "id": "DATA-11",
+      "category": "data",
+      "status": "PASS",
+      "statement": "无样本级泄漏迹象：83 组重复 canonical SMILES 全部落在单一 split 内，train–val SMILES 交集为 0",
+      "evidence": {
+        "n_duplicate_smiles_groups": 83,
+        "duplicate_group_split_patterns": {
+          "('val',)": 58,
+          "('train',)": 25
+        },
+        "cross_split_duplicate_groups": 0,
+        "train_val_smiles_overlap": 0
+      }
+    },
+    {
+      "id": "DATA-12",
+      "category": "data",
+      "status": "WARN",
+      "statement": "FREEZE 记录的 prepared manifest（qm9s_manifest_prepared.csv）在本地缺失；等价的 with_modality_validity manifest 存在且字段完整",
+      "evidence": {
+        "prepared_manifest": {
+          "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\prepared\\qm9s_manifest_prepared.csv",
+          "expected_sha256": "e5fd1710bde44fe7e5c57bc7115d8d69751ac36cb70ea01e6e6351f48013e51c",
+          "expected_size_bytes": 13827853,
+          "exists": false,
+          "match": false,
+          "size_match": false,
+          "match_kind": "missing"
+        },
+        "equivalent_file": "processed/qm9s/prepared/qm9s_manifest_with_modality_validity.csv"
+      }
+    },
+    {
+      "id": "DATA-13",
+      "category": "data",
+      "status": "WARN",
+      "statement": "结构库主表 qm9s_structure_library.csv 在本地缺失（29 MB）；原子/键/官能团 jsonl.gz 与构建报告存在",
+      "evidence": {
+        "structure_library": {
+          "path": "E:\\Projects\\曦源计划\\数据\\SpectraDB\\processed\\qm9s\\structures\\qm9s_structure_library.csv",
+          "expected_sha256": "945d6308b360d16b066ec04cd9c589ca10c823ad55020ccc99bcc3998a0df6d9",
+          "expected_size_bytes": 28918087,
+          "exists": false,
+          "match": false,
+          "size_match": false,
+          "match_kind": "missing"
+        },
+        "present_files": [
+          "qm9s_atom_annotations.jsonl.gz",
+          "qm9s_bond_annotations.jsonl.gz",
+          "qm9s_functional_groups.jsonl.gz",
+          "build_structure_library_report.json"
+        ]
+      }
+    },
+    {
+      "id": "DATA-14",
+      "category": "data",
+      "status": "PASS",
+      "statement": "Train/Validation 标签正例覆盖：14/14 与 15/15 个标签在 train 与 val 均有正例（无 NO_TRAIN_POSITIVES）",
+      "evidence": {
+        "shared14_train": [
+          10757,
+          11802,
+          13763,
+          11200,
+          31948,
+          1706,
+          36381,
+          5763,
+          40374,
+          32958,
+          13245,
+          12211,
+          13158,
+          104
+        ],
+        "shared14_val": [
+          1447,
+          2914,
+          1708,
+          1297,
+          3728,
+          230,
+          4238,
+          633,
+          5794,
+          3949,
+          1191,
+          1223,
+          1697,
+          11
+        ],
+        "uvspec15_train": [
+          25119,
+          7336,
+          3202,
+          21917,
+          17941,
+          17683,
+          5896,
+          8874,
+          1986,
+          1694,
+          2182,
+          1974,
+          20923,
+          10417,
+          3519
+        ],
+        "uvspec15_val": [
+          3147,
+          1137,
+          382,
+          2765,
+          2037,
+          2035,
+          636,
+          1174,
+          392,
+          155,
+          214,
+          281,
+          1945,
+          1380,
+          318
+        ]
+      }
+    },
+    {
+      "id": "DATA-15",
+      "category": "data",
+      "status": "PASS",
+      "statement": "未对 Test 做任何新的分析：split 只读取 train/val 键，未索引 test，未计算任何 Test 指标",
+      "evidence": {
+        "test_key_touched": false
+      }
+    }
+  ]
+}

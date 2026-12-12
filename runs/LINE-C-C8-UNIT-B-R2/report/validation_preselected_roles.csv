@@ -1,0 +1,3 @@
+﻿task,config,modalities,aux_lambda,mean,sd,n,rank,role
+Shared14,aux_dualhead_concat,IR+Raman+UVVIS,1.0,0.984088,0.0021359648224473,3,1.0,validation_preselected_performance_candidate
+UVSPEC15,aux_dualhead_concat,IR+Raman+UVVIS,0.1,0.981687,0.001046002481459,3,1.0,validation_preselected_performance_candidate

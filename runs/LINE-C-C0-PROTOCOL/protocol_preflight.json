@@ -1,0 +1,273 @@
+{
+  "schema": "line-c/c0-b/preflight/v1",
+  "protocol_version": "line-c-v1.0-draft.1",
+  "status": "CANDIDATE_NOT_FROZEN",
+  "checked_at": "2026-12-07T23:41:16.340315+08:00",
+  "summary": {
+    "PASS": 17
+  },
+  "n_checks": 17,
+  "checks": [
+    {
+      "id": "PF-01",
+      "status": "PASS",
+      "rule": "8 份协议产物必须全部存在（本脚本自身输出除外）",
+      "observed": {
+        "protocol": true,
+        "matrix": true,
+        "hypotheses": true,
+        "sap": true,
+        "asset_resolution": true,
+        "correction": true,
+        "c1_checklist": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-02",
+      "status": "PASS",
+      "rule": "矩阵必须可解析、列齐全、每行非空、experiment_id 唯一",
+      "observed": {
+        "n_rows": 150,
+        "missing_columns": [],
+        "rows_with_empty": [],
+        "duplicate_ids": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-04",
+      "status": "PASS",
+      "rule": "矩阵必须且只能包含 C2–C7 六个阶段",
+      "observed": {
+        "by_phase": {
+          "C2": 72,
+          "C3": 18,
+          "C4": 12,
+          "C5": 18,
+          "C6": 18,
+          "C7": 12
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-05",
+      "status": "PASS",
+      "rule": "task 必须为 {Shared14, UVSPEC15}，seed 必须为 {42,123,2026}",
+      "observed": {
+        "tasks": {
+          "Shared14": 75,
+          "UVSPEC15": 75
+        },
+        "seeds": [
+          42,
+          123,
+          2026
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-06",
+      "status": "PASS",
+      "rule": "预登记的矩阵规模：150 条、训练型 114、仅评估 36",
+      "observed": {
+        "n_rows": 150,
+        "n_trained": 114,
+        "n_eval_only": 36,
+        "trained_by_phase": {
+          "C2": 42,
+          "C3": 18,
+          "C4": 12,
+          "C5": 12,
+          "C6": 18,
+          "C7": 12
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-07",
+      "status": "PASS",
+      "rule": "best_single 行必须与冻结映射一致（Shared14=IR, UVSPEC15=Raman）",
+      "observed": {
+        "n_best_single_rows": 6,
+        "observed": [
+          [
+            "Shared14",
+            "IR"
+          ],
+          [
+            "UVSPEC15",
+            "Raman"
+          ]
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-08",
+      "status": "PASS",
+      "rule": "假设必须为 HC1–HC6，矩阵引用合法且每个假设至少被一条实验引用",
+      "observed": {
+        "hypotheses": [
+          "HC1",
+          "HC2",
+          "HC3",
+          "HC4",
+          "HC5",
+          "HC6"
+        ],
+        "unknown_refs": [],
+        "unreferenced": [],
+        "n_distinct_refs": 6
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-09",
+      "status": "PASS",
+      "rule": "每个假设必须包含 statement/operationalization/decision_rule/falsification/supports",
+      "observed": {
+        "missing_fields_for": [],
+        "registry_status": "CANDIDATE_NOT_FROZEN"
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-10",
+      "status": "PASS",
+      "rule": "协议必须明确声明 DRAFT / NOT FROZEN，且不得自称 FROZEN",
+      "observed": {
+        "declares_draft_not_frozen": true,
+        "claims_frozen": false,
+        "registry_status": "CANDIDATE_NOT_FROZEN"
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-11",
+      "status": "PASS",
+      "rule": "SAP 必须写明 2000 次 bootstrap、RNG 20261207、scaffold 聚类、undefined 处理、Holm 校正",
+      "observed": {
+        "2000": true,
+        "rng": true,
+        "scaffold": true,
+        "undefined": true,
+        "holm": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-12",
+      "status": "PASS",
+      "rule": "资产报告必须登记 prepared manifest 与结构库缺口、派生配置、不重建承诺",
+      "observed": {
+        "prepared_manifest": true,
+        "structure_library": true,
+        "derived": true,
+        "not_reconstructed": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-13",
+      "status": "PASS",
+      "rule": "C1 清单必须包含 strict 加载、head replay ≤1e-6、A1–A10 汇总门禁",
+      "observed": {
+        "has_A1": true,
+        "has_A4": true,
+        "has_A10": true,
+        "has_tolerance": true,
+        "has_strict": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-14",
+      "status": "PASS",
+      "rule": "C0-A R1 补正审计必须存在且 FAIL = 0",
+      "observed": {
+        "summary": {
+          "PASS": 35,
+          "WARN": 3,
+          "FAIL": 0,
+          "NOT VERIFIED": 3
+        },
+        "n_checks": 41
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-15",
+      "status": "PASS",
+      "rule": "C5 跨 Task 额外 Encoder 必须仅出现在 Shared14 且计数为 1；其余实验为 0",
+      "observed": {
+        "shared14_missing_extra": [],
+        "uvspec15_should_be_zero": [],
+        "non_c5_with_extra": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-16",
+      "status": "PASS",
+      "rule": "任何实验的 selection_rule 都不得包含 test",
+      "observed": {
+        "violations": []
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-17",
+      "status": "PASS",
+      "rule": "capacity_matched_mlp 相对 sample_gate 的参数量偏差必须 ≤5%",
+      "observed": {
+        "ratio": {
+          "Shared14": 0.9665,
+          "UVSPEC15": 0.9632
+        }
+      },
+      "reason": ""
+    },
+    {
+      "id": "PF-18",
+      "status": "PASS",
+      "rule": "(fusion_architecture, task, seed, aux_lambda, modalities, aux_source) 组合必须唯一",
+      "observed": {
+        "duplicates": []
+      },
+      "reason": ""
+    }
+  ],
+  "matrix_summary": {
+    "n_rows": 150,
+    "n_trained": 114,
+    "n_eval_only": 36,
+    "by_phase": {
+      "C2": 72,
+      "C3": 18,
+      "C4": 12,
+      "C5": 18,
+      "C6": 18,
+      "C7": 12
+    },
+    "by_role": {
+      "control": 36,
+      "negative_control": 6,
+      "primary": 90,
+      "secondary": 18
+    }
+  },
+  "pending_human_decisions": [
+    "批准 line_c_protocol_v1.0_DRAFT.md 为 FROZEN（或提出修订）",
+    "确认 114 个训练型 run 的计算预算与执行顺序（C2→C7）",
+    "确认 C5 允许 Shared14 使用 1 个额外 UVSPEC15-UVVIS Encoder（跨 Task 辅助分支）",
+    "确认 6 份派生 config 仅用于 C1 加载、不作历史原件",
+    "确认结构库主表须在 C7 前恢复，否则结构子群分析标记 NOT EXECUTED",
+    "确认 EOL 哈希口径规则（side-car=LF，protocol=CRLF）写入后续校验脚本",
+    "确认 Test 仅在 C8 导出一次，且结论标注 exploratory/post-hoc"
+  ],
+  "frozen": false
+}

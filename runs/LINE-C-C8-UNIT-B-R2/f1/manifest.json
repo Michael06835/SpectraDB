@@ -1,0 +1,29 @@
+{
+  "source": {
+    "A_R1": "E:\\Projects\\\u66e6\u6e90\u8ba1\u5212\\\u6570\u636e\\SpectraDB\\runs\\LINE-C-C8-UNIT-A-R1\\validation\\conditions",
+    "draw_file_sha256": "e52fe75827abab6c6fe6d2c21b92e6532678d40ffb725e759031d3cfbdca8feb",
+    "matrix_sha256": "84a4e1a768a7fa39d2e44d72b05b4555f59871867a75b2ba97dd1f7f1e30f831",
+    "threshold_registry_sha256": "6c483a1618a9ce5dbc0c3498403e526b0c104ab541b94d3d52de8500aa8b5702"
+  },
+  "classification": "FORMAL_VALIDATION_EXPLORATORY",
+  "B": 2000,
+  "n_scaffolds": 2852,
+  "n_conditions": 180,
+  "n_contrasts": 60,
+  "condition_arrays": 1080,
+  "contrast_arrays": 360,
+  "condition_rows": 5940,
+  "contrast_rows": 1980,
+  "draw_sha256_content": "f5ef073089e005ed7826c8b63d055c046cf5cb8857d367fc696098a1ee623efb",
+  "direct_sample_label_checks": 20880,
+  "first20_arrays_checked": 1080,
+  "first20_max_diff": 0.0,
+  "files": {
+    "condition_f1_draws.npz": "e112b2c9ed3fef2d2d4b0fe1d95867bb3ab935dc0f9c7a5f4de95430bd5774e7",
+    "condition_f1_draws_valid.npz": "a8b0e24102836177b1b359012efbf71c7f828e910d13d12c5b2af2d75f46b744",
+    "paired_f1_draws.npz": "d61c086a2982519386440da3395d1150811e096c8088bce30c3b7ddb20252541",
+    "paired_f1_draws_valid.npz": "cc662da3b101697425cd2e68752e6b3327f9997985fb78e8918485c7dd82c0f0",
+    "T6_condition_f1_intervals.csv": "6adc1b0729b696ba3739159e45d9dbbbc439f484f35cd98ac8fb0f836da2aa6f",
+    "T6_paired_f1_intervals.csv": "7398411264988dbdbc02ecffb4dffc30d678c4287e651646b47d85e79f5203e4"
+  }
+}

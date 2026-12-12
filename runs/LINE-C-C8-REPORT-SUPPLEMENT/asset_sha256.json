@@ -1,0 +1,80 @@
+{
+  "files": {
+    "README.md": {
+      "sha256": "d8f175633de7591458be117924539cfa1c6a9f8d5c83e9a20367433333ab250a",
+      "bytes": 2113
+    },
+    "S1_paired_effects.npz": {
+      "sha256": "6e55be47d8689da0ede3a5e9b042089b51ad0bb0032e8cb12ac7f2a78e3c3ddd",
+      "bytes": 1333020
+    },
+    "S1_paired_sensitivity.csv": {
+      "sha256": "ff788898249c487c5fb3c47ccd907255a5d1685bf2039c33dd64e58cc6e04b14",
+      "bytes": 15783
+    },
+    "S1_sensitivity_complete.csv": {
+      "sha256": "d9098ff454cbb42be0a8e6c2bb38a139c22a74759ca80c60387a18ac46ecb694",
+      "bytes": 18764
+    },
+    "T1_seed_summary_complete.csv": {
+      "sha256": "1f1f7420d2be61f46b660b5e5bfbec75c22409ea04f4c21fb7ede8b02b604f7b",
+      "bytes": 38090
+    },
+    "T6_per_label_conditions_complete.csv": {
+      "sha256": "5d7ac5a5da868b741c492150ff9d3cfae24747b998857819dd6627d493aa01a1",
+      "bytes": 861488
+    },
+    "T7_three_point_complete.csv": {
+      "sha256": "2aebb378df1012ea6fdb3b8a1fd547ec9764bf81aa307b664cecee0daf00ad29",
+      "bytes": 73341
+    },
+    "T8_parameters.csv": {
+      "sha256": "d127e24e7bf25ddef264c88e236299ce5fb04a09bc959d16900f18bdecad30df",
+      "bytes": 16840
+    },
+    "T9_gate_descriptive_complete.csv": {
+      "sha256": "3f49cbe1689b11a221393f82d1f1dd8b1d059ae49f1746fade38e52ed5502b2c",
+      "bytes": 294175
+    },
+    "T9_structure_subgroups_verified.csv": {
+      "sha256": "b1432a51ad8eec1507afafe698d332b6abfc164667510be4b6c6acc31fa0413a",
+      "bytes": 2022
+    },
+    "UVSPEC15_original_encoder_contrast.csv": {
+      "sha256": "e0615a1ee444593945ba03f5baec5971c2ae1ec879b2e8a535cf595ab706968a",
+      "bytes": 312
+    },
+    "UVSPEC15_original_encoder_effects.npz": {
+      "sha256": "c4ff452f75a46d311124db7a7a7cd4377eac51e2c541df0bc437a05b91961d1c",
+      "bytes": 58599
+    },
+    "UVSPEC15_original_encoder_metrics.csv": {
+      "sha256": "29b9759a8c33f9adfc72943e92d785759c974b8ebdbeacd27e59d1cc4e4c4f4d",
+      "bytes": 621
+    },
+    "VALIDATION_ONLY_T10_mask_interventions.csv": {
+      "sha256": "9409f607abaf3bbe8d395f6811596554b4785f9bf0e6f55214957f12acdee963",
+      "bytes": 3204
+    },
+    "VALIDATION_ONLY_T9_gate_correlations.csv": {
+      "sha256": "06fe8dfcc143b9a6138aedd897e5160fde221068556a3bd3fbaf53fb8f53f22e",
+      "bytes": 381
+    },
+    "VALIDATION_ONLY_T9_subgroups.csv": {
+      "sha256": "d5c3a8746c37610e7fcae7edcee122d86c45b0361c4b67ae204da89589985684",
+      "bytes": 3483
+    },
+    "build_encoder_contrast.py": {
+      "sha256": "31d416d9c8890e319db25ae4a721ebd59a7e8f2884d9c05aadbb060c1dfec22c",
+      "bytes": 2039
+    },
+    "build_supplement.py": {
+      "sha256": "4da1e84a43df8e46e1c164f85983371fb35f0b5a86544f704a0a37accfb06299",
+      "bytes": 5889
+    },
+    "source_provenance.json": {
+      "sha256": "7121fcde36b26953e31c50c884b1136d9bbad49cb153ae3efcadf67603240009",
+      "bytes": 3333
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "line-c/c7/gate-intervention-correlation/v1",
+  "note": "描述性相关；权重非因果归因；遮蔽同时改变输入与路由",
+  "correlations": {
+    "Shared14": {
+      "n": 42,
+      "pearson_ir_weight_vs_mask_ir_delta": 0.19117460725027882,
+      "pearson_uv_weight_vs_mask_uv_delta": -0.03802438394730025,
+      "spearman_ir": 0.21286767684952598,
+      "spearman_uv": 0.5152742889555142
+    },
+    "UVSPEC15": {
+      "n": 45,
+      "pearson_ir_weight_vs_mask_ir_delta": 0.0458951025406631,
+      "pearson_uv_weight_vs_mask_uv_delta": 0.03360111731148363,
+      "spearman_ir": 0.11172595520421606,
+      "spearman_uv": 0.44690382081686425
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "classification": "SYNTHETIC",
+  "B": 2000,
+  "n_conditions": 180,
+  "n_contrasts": 60,
+  "n_effect_arrays": 690,
+  "n_condition_arrays": 2070,
+  "point_saved_in_csv": true,
+  "draw_arrays_exclude_point": true
+}

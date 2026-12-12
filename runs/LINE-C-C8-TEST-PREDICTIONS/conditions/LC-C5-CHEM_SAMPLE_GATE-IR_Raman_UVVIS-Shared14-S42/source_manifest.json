@@ -1,0 +1,10 @@
+{
+  "experiment_id": "LC-C5-CHEM_SAMPLE_GATE-IR_Raman_UVVIS-Shared14-S42",
+  "task": "Shared14",
+  "seed": 42,
+  "config": "chem_sample_gate",
+  "device": "cuda",
+  "probs_sha256": "7e2c6dad1d38bbae31cec9b651306bd31e45c2a1a72c35a4a782003e4e9e9e2f",
+  "row_index_sha256": "e46395c85dfb2db6fd5c0346ecd65bdd7da4ddceb31828ac1f8aed31ef48dbfc",
+  "labels_sha256": "1fea399dd881b734b337fe0ed691f5daefb76db362d522feb9996941e8984f6e"
+}

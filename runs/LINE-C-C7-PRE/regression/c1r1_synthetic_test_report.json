@@ -1,0 +1,236 @@
+{
+  "schema": "line-c/c1-r1/negative-tests/v1",
+  "n_tests": 22,
+  "n_pass": 22,
+  "results": [
+    {
+      "test": "normal_asset_open",
+      "expected": true,
+      "observed": true,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "normal_dataset_item",
+      "expected": {
+        "feat": [
+          256
+        ],
+        "labels": [
+          14
+        ],
+        "row_index": 1003,
+        "local": 3
+      },
+      "observed": {
+        "feat": [
+          256
+        ],
+        "labels": [
+          14
+        ],
+        "row_index": 1003,
+        "local": 3
+      },
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "row_index_misorder_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "EXP-IR-001-FULL: train row_index != authoritative split",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "modality_row_misalignment_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "FAKE: row_index differs from FAKE",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "mixed_task_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "mixed tasks across modalities: ['Shared14', 'UVSPEC15']",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "mixed_seed_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "mixed seeds across modalities: [42, 123]",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "embedding_tampered_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "EXP-IR-001-FULL: train cache file hash mismatch",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "row_index_tampered_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "EXP-IR-001-FULL: val row_index unreadable/corrupt: This file contains pickled (object) data. If you trust the file you can load it unsafely using the `allow_pic",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "row_index_manifest_hash_mismatch",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "EXP-IR-001-FULL: train row_index hash mismatch vs manifest",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "standardization_tampered_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "EXP-IR-001-FULL: standardization hash mismatch vs manifest",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "zero_std_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "EXP-IR-001-FULL: standardization std must be strictly positive",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "nan_std_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "EXP-IR-001-FULL: standardization contains non-finite values",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "replay_sane_control",
+      "expected": true,
+      "observed": true,
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "test": "nan_reference_probs_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "reference_probs contains non-finite values",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "nan_head_weight_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "head_weight contains non-finite values",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "replay_shape_mismatch_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "reference probs shape (10, 14) != (64, 14)",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "reference_probs_range_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "reference probs out of [0,1]: min=3.726982126423001e-20 max=1.5",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "test_split_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "split 'test' is not allowed (test forbidden)",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "load_split_test_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "split 'test' is not allowed in C1 (test is forbidden)",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "incomplete_cache_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "EXP-IR-001-FULL: val cache incomplete",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "existing_output_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "output already exists, refusing to overwrite: C:\\Users\\杨兆宇\\AppData\\Local\\Temp\\c1r1_d3opq2hm\\exists",
+        "needle_ok": true
+      }
+    },
+    {
+      "test": "manifest_replay_fail_rejected",
+      "expected": "raised",
+      "observed": "raised",
+      "pass": true,
+      "detail": {
+        "msg": "EXP-IR-001-FULL: extraction manifest does not claim replay pass",
+        "needle_ok": true
+      }
+    }
+  ]
+}

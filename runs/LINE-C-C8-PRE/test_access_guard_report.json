@@ -1,0 +1,19 @@
+{
+  "schema": "line-c/c8-pre/test-guard/v1",
+  "denied": [
+    {
+      "case": "candidate_status",
+      "reason": "freeze status 'CANDIDATE_PENDING_INDEPENDENT_REVIEW' does not unlock Test"
+    },
+    {
+      "case": "no_approval_token",
+      "reason": "human approval token missing"
+    }
+  ],
+  "train_guard": "enforced: LineCError",
+  "unlock_requirements": [
+    "formal FREEZE status == FROZEN",
+    "human approval token file",
+    "output directory absent"
+  ]
+}

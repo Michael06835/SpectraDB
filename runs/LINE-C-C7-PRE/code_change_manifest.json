@@ -1,0 +1,54 @@
+{
+  "schema": "line-c/c7-pre/code-change/v1",
+  "note": "本轮修改：遮蔽数值归一化、严格加载器、生产入口接入、验收防覆盖；未改动历史训练产物",
+  "files": {
+    "training/line_c/models/fusion.py": {
+      "sha256": "20401c0cd8fe8631e42bccfed6e77245e594f74ee4421bded12cdefcffa0178e",
+      "bytes": 11460
+    },
+    "training/line_c/train_c6.py": {
+      "sha256": "7e6d059d2cd7eb6bf95b942c49401a37f5f985e684be7dc5c2cb9c429c5793bd",
+      "bytes": 14979
+    },
+    "training/line_c/condition_loader.py": {
+      "sha256": "be8ea0532f15e60483e7500b9fccb53a774de344ca490d7c8e7b82aa58633c18",
+      "bytes": 7528
+    },
+    "training/line_c/dualhead_gradient.py": {
+      "sha256": "7d366c56a95d3f486e1df911e96d35f8ef7497b0c05a76ba8ed3ed7a55c5be37",
+      "bytes": 6633
+    },
+    "training/line_c/c5_acceptance.py": {
+      "sha256": "585b88ddc85fd859d0127789547d722cd1125e546f3145370b533c54a68ad81d",
+      "bytes": 5770
+    },
+    "training/line_c/c6_acceptance.py": {
+      "sha256": "690042ffe583f3345e835e8595d7aaff8930fce5275a69d4ae93f38e4a30f8f1",
+      "bytes": 5580
+    },
+    "training/line_c/c3c4_finalize.py": {
+      "sha256": "88428b8f586529228035e377187410bdb0076d341a8ea36534930a0a627def9a",
+      "bytes": 5828
+    },
+    "training/line_c/evaluate_fusion.py": {
+      "sha256": "520f9bbff33c5dd15df015bb6f829b4c6169958356ce92d436605dc891fb7bee",
+      "bytes": 21292
+    },
+    "training/line_c/finalize_c2.py": {
+      "sha256": "12785380c81d4e6272156baf7b8d38de33707e23d60ff8f1bfbc729fd1455569",
+      "bytes": 3013
+    },
+    "training/line_c/c7_pre_engineering.py": {
+      "sha256": "9292a2a8886a061370ca2a67f18f1194dbd697b370adc8ae1ddfee84f125b69c",
+      "bytes": 14330
+    },
+    "training/line_c/c7_pre_c6_stats.py": {
+      "sha256": "09115a37bd6261851799596f33a0c7896da0a7a32a8b423e59e0512a2a66030d",
+      "bytes": 10123
+    },
+    "training/line_c/c7_pre_plan.py": {
+      "sha256": "678e519b0739a56859faf75af8d219c7668ebfac8d77dd98fef75fca28adf67f",
+      "bytes": 16696
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "state": "PREDICTIONS_COMPLETE",
+  "prev": "STARTED",
+  "history": [
+    {
+      "state": "STARTED",
+      "at": "2026-12-11T14:30:31.354405+00:00"
+    },
+    {
+      "state": "PREDICTIONS_COMPLETE",
+      "at": "2026-12-11T14:30:45.553752+00:00"
+    }
+  ]
+}

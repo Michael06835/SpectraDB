@@ -1,0 +1,178 @@
+{
+  "schema": "line-c/c7-pre/c6-exploratory-bootstrap/v1",
+  "draw_matrix_sha256": "e52fe75827abab6c6fe6d2c21b92e6532678d40ffb725e759031d3cfbdca8feb",
+  "B": 2000,
+  "note": "12 组 Task×探索性对照的 Macro-AP 逐次效应与有效标记",
+  "arrays": {
+    "Shared14|concat_l00_vs_c2": [
+      2000
+    ],
+    "Shared14|concat_l00_vs_c2|valid": [
+      2000
+    ],
+    "Shared14|chem_l00_vs_c5": [
+      2000
+    ],
+    "Shared14|chem_l00_vs_c5|valid": [
+      2000
+    ],
+    "Shared14|chem_l03_vs_c5": [
+      2000
+    ],
+    "Shared14|chem_l03_vs_c5|valid": [
+      2000
+    ],
+    "Shared14|concat_l01_vs_c2": [
+      2000
+    ],
+    "Shared14|concat_l01_vs_c2|valid": [
+      2000
+    ],
+    "Shared14|concat_l03_vs_c2": [
+      2000
+    ],
+    "Shared14|concat_l03_vs_c2|valid": [
+      2000
+    ],
+    "Shared14|concat_l10_vs_c2": [
+      2000
+    ],
+    "Shared14|concat_l10_vs_c2|valid": [
+      2000
+    ],
+    "UVSPEC15|concat_l00_vs_c2": [
+      2000
+    ],
+    "UVSPEC15|concat_l00_vs_c2|valid": [
+      2000
+    ],
+    "UVSPEC15|chem_l00_vs_c5": [
+      2000
+    ],
+    "UVSPEC15|chem_l00_vs_c5|valid": [
+      2000
+    ],
+    "UVSPEC15|chem_l03_vs_c5": [
+      2000
+    ],
+    "UVSPEC15|chem_l03_vs_c5|valid": [
+      2000
+    ],
+    "UVSPEC15|concat_l01_vs_c2": [
+      2000
+    ],
+    "UVSPEC15|concat_l01_vs_c2|valid": [
+      2000
+    ],
+    "UVSPEC15|concat_l03_vs_c2": [
+      2000
+    ],
+    "UVSPEC15|concat_l03_vs_c2|valid": [
+      2000
+    ],
+    "UVSPEC15|concat_l10_vs_c2": [
+      2000
+    ],
+    "UVSPEC15|concat_l10_vs_c2|valid": [
+      2000
+    ]
+  },
+  "entries": {
+    "Shared14|concat_l00_vs_c2": {
+      "point_estimate": 0.0,
+      "bootstrap_mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_valid": 1963,
+      "valid_ratio": 0.9815
+    },
+    "Shared14|chem_l00_vs_c5": {
+      "point_estimate": 0.0,
+      "bootstrap_mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_valid": 1963,
+      "valid_ratio": 0.9815
+    },
+    "Shared14|chem_l03_vs_c5": {
+      "point_estimate": 0.0009570791504556567,
+      "bootstrap_mean": 0.0003348613972775638,
+      "ci_low": -0.006756690330803394,
+      "ci_high": 0.0030760555528104305,
+      "n_valid": 1963,
+      "valid_ratio": 0.9815
+    },
+    "Shared14|concat_l01_vs_c2": {
+      "point_estimate": -5.1396412834137095e-05,
+      "bootstrap_mean": 0.00014509200991597027,
+      "ci_low": -0.0013101607328280807,
+      "ci_high": 0.001071521663106978,
+      "n_valid": 1963,
+      "valid_ratio": 0.9815
+    },
+    "Shared14|concat_l03_vs_c2": {
+      "point_estimate": 0.0002067346688150821,
+      "bootstrap_mean": -0.0004988673608750105,
+      "ci_low": -0.011547183617949486,
+      "ci_high": 0.0016537606716156006,
+      "n_valid": 1963,
+      "valid_ratio": 0.9815
+    },
+    "Shared14|concat_l10_vs_c2": {
+      "point_estimate": 0.0002541896536303323,
+      "bootstrap_mean": 3.7477322621271014e-05,
+      "ci_low": -0.005824738647788763,
+      "ci_high": 0.0021121471654623747,
+      "n_valid": 1963,
+      "valid_ratio": 0.9815
+    },
+    "UVSPEC15|concat_l00_vs_c2": {
+      "point_estimate": 0.0,
+      "bootstrap_mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_valid": 2000,
+      "valid_ratio": 1.0
+    },
+    "UVSPEC15|chem_l00_vs_c5": {
+      "point_estimate": 0.0,
+      "bootstrap_mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_valid": 2000,
+      "valid_ratio": 1.0
+    },
+    "UVSPEC15|chem_l03_vs_c5": {
+      "point_estimate": -0.0016571145902731788,
+      "bootstrap_mean": -0.0016673674108460546,
+      "ci_low": -0.004668094217777252,
+      "ci_high": 0.001033338950946927,
+      "n_valid": 2000,
+      "valid_ratio": 1.0
+    },
+    "UVSPEC15|concat_l01_vs_c2": {
+      "point_estimate": 0.0009584757770358573,
+      "bootstrap_mean": 0.0009191441349685192,
+      "ci_low": 0.0001420795888407156,
+      "ci_high": 0.0018462911248207092,
+      "n_valid": 2000,
+      "valid_ratio": 1.0
+    },
+    "UVSPEC15|concat_l03_vs_c2": {
+      "point_estimate": 0.000857318448347133,
+      "bootstrap_mean": 0.0007952341111376882,
+      "ci_low": -0.00015703737153671682,
+      "ci_high": 0.0018252164591103792,
+      "n_valid": 2000,
+      "valid_ratio": 1.0
+    },
+    "UVSPEC15|concat_l10_vs_c2": {
+      "point_estimate": 0.0005199123508392578,
+      "bootstrap_mean": 0.0004583483678288758,
+      "ci_low": -0.000600859522819519,
+      "ci_high": 0.0015507712960243225,
+      "n_valid": 2000,
+      "valid_ratio": 1.0
+    }
+  }
+}

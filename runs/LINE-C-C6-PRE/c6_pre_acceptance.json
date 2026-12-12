@@ -1,0 +1,24 @@
+{
+  "schema": "line-c/c6-pre/acceptance/v1",
+  "checked_at": "2026-12-08T23:11:44.750214+08:00",
+  "checks": {
+    "family4_point_matches_reference": true,
+    "collapse_matches_reference": true,
+    "threshold_policy_matches_reference": true,
+    "condition_assets_verified": true,
+    "c1r1_22": true,
+    "c2pre_144": true,
+    "algo_16": true,
+    "stats_20": true,
+    "mask_27": true,
+    "freeze_unchanged": true
+  },
+  "regression_returncodes": {
+    "c1r1": 0,
+    "c2pre": 0,
+    "algo": 0,
+    "stats": 0,
+    "mask": 0
+  },
+  "status": "PASS"
+}

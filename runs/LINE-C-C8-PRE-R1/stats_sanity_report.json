@@ -1,0 +1,91 @@
+{
+  "schema": "line-c/c8-pre-r1/stats-sanity/v1",
+  "draws": 20,
+  "records": [
+    {
+      "task": "Shared14",
+      "mask": "LC-C7-MASK-IR-CHEM_LABEL_GATE-Shared14-S42",
+      "n_draws": 20,
+      "n_valid": 20,
+      "mean": 0.3382524332430453
+    },
+    {
+      "task": "Shared14",
+      "mask": "LC-C7-MASK-UVVIS-CHEM_LABEL_GATE-Shared14-S42",
+      "n_draws": 20,
+      "n_valid": 20,
+      "mean": 0.041236442663501835
+    },
+    {
+      "task": "Shared14",
+      "mask": "LC-C7-MASK-IR-CHEM_LABEL_GATE-Shared14-S123",
+      "n_draws": 20,
+      "n_valid": 20,
+      "mean": 0.1968836496357032
+    },
+    {
+      "task": "Shared14",
+      "mask": "LC-C7-MASK-UVVIS-CHEM_LABEL_GATE-Shared14-S123",
+      "n_draws": 20,
+      "n_valid": 20,
+      "mean": 0.045766759297997804
+    },
+    {
+      "task": "Shared14",
+      "mask": "LC-C7-MASK-IR-CHEM_LABEL_GATE-Shared14-S2026",
+      "n_draws": 20,
+      "n_valid": 20,
+      "mean": 0.294411499488373
+    },
+    {
+      "task": "Shared14",
+      "mask": "LC-C7-MASK-UVVIS-CHEM_LABEL_GATE-Shared14-S2026",
+      "n_draws": 20,
+      "n_valid": 20,
+      "mean": 0.07016723956300454
+    },
+    {
+      "task": "UVSPEC15",
+      "mask": "LC-C7-MASK-IR-CHEM_LABEL_GATE-UVSPEC15-S42",
+      "n_draws": 20,
+      "n_valid": 20,
+      "mean": 0.26077085701576586
+    },
+    {
+      "task": "UVSPEC15",
+      "mask": "LC-C7-MASK-UVVIS-CHEM_LABEL_GATE-UVSPEC15-S42",
+      "n_draws": 20,
+      "n_valid": 20,
+      "mean": 0.06837223013414875
+    },
+    {
+      "task": "UVSPEC15",
+      "mask": "LC-C7-MASK-IR-CHEM_LABEL_GATE-UVSPEC15-S123",
+      "n_draws": 20,
+      "n_valid": 20,
+      "mean": 0.2537631546023862
+    },
+    {
+      "task": "UVSPEC15",
+      "mask": "LC-C7-MASK-UVVIS-CHEM_LABEL_GATE-UVSPEC15-S123",
+      "n_draws": 20,
+      "n_valid": 20,
+      "mean": 0.07575020525186293
+    },
+    {
+      "task": "UVSPEC15",
+      "mask": "LC-C7-MASK-IR-CHEM_LABEL_GATE-UVSPEC15-S2026",
+      "n_draws": 20,
+      "n_valid": 20,
+      "mean": 0.3517629515287449
+    },
+    {
+      "task": "UVSPEC15",
+      "mask": "LC-C7-MASK-UVVIS-CHEM_LABEL_GATE-UVSPEC15-S2026",
+      "n_draws": 20,
+      "n_valid": 20,
+      "mean": 0.12950072970420604
+    }
+  ],
+  "note": "仅 20 次固定抽样工程 sanity；不代表正式 2000 次结果"
+}

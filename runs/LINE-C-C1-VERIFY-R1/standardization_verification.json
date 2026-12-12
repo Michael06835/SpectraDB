@@ -1,0 +1,149 @@
+{
+  "schema": "line-c/c1-r1/std-verification/v1",
+  "models": [
+    {
+      "experiment_id": "EXP-IR-001-FULL",
+      "mean_max_abs_err": 4.758036133978294e-07,
+      "std_max_abs_err": 4.3323938392347827e-07,
+      "zero_variance_dims": 118,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-IR-001-SEED123",
+      "mean_max_abs_err": 4.4895701734049e-07,
+      "std_max_abs_err": 4.416660086548063e-07,
+      "zero_variance_dims": 125,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-IR-001-SEED2026",
+      "mean_max_abs_err": 4.59348134640436e-07,
+      "std_max_abs_err": 4.7417510273817243e-07,
+      "zero_variance_dims": 124,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-FULL",
+      "mean_max_abs_err": 3.797658560955597e-07,
+      "std_max_abs_err": 3.3830619194930023e-07,
+      "zero_variance_dims": 136,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-SEED123",
+      "mean_max_abs_err": 3.2610356903717275e-07,
+      "std_max_abs_err": 2.3180550279278123e-07,
+      "zero_variance_dims": 127,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-RAMAN-001-SEED2026",
+      "mean_max_abs_err": 2.2657843512519094e-07,
+      "std_max_abs_err": 2.3204191013093123e-07,
+      "zero_variance_dims": 120,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-FULL",
+      "mean_max_abs_err": 1.1763745799697745e-07,
+      "std_max_abs_err": 1.139712728637221e-07,
+      "zero_variance_dims": 144,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-SEED123",
+      "mean_max_abs_err": 1.1611961170387985e-07,
+      "std_max_abs_err": 1.1304821656565878e-07,
+      "zero_variance_dims": 131,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-UVVIS-001-SEED2026",
+      "mean_max_abs_err": 1.1680390121782125e-07,
+      "std_max_abs_err": 1.1143039424510448e-07,
+      "zero_variance_dims": 134,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-FULL",
+      "mean_max_abs_err": 4.6177447110551384e-07,
+      "std_max_abs_err": 4.246707536736949e-07,
+      "zero_variance_dims": 129,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-SEED123",
+      "mean_max_abs_err": 3.312919574227635e-07,
+      "std_max_abs_err": 4.2993514526301624e-07,
+      "zero_variance_dims": 127,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-IR-003-UVSPEC15-SEED2026",
+      "mean_max_abs_err": 4.152347070629503e-07,
+      "std_max_abs_err": 4.619474420763936e-07,
+      "zero_variance_dims": 123,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-FULL",
+      "mean_max_abs_err": 4.7667419700303526e-07,
+      "std_max_abs_err": 4.2120741561291197e-07,
+      "zero_variance_dims": 123,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED123",
+      "mean_max_abs_err": 4.296186286723014e-07,
+      "std_max_abs_err": 4.510047517669591e-07,
+      "zero_variance_dims": 124,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-RAMAN-003-UVSPEC15-SEED2026",
+      "mean_max_abs_err": 3.72853966368325e-07,
+      "std_max_abs_err": 2.3708995566806834e-07,
+      "zero_variance_dims": 130,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-FULL",
+      "mean_max_abs_err": 2.248576231878019e-07,
+      "std_max_abs_err": 1.6152210235986786e-07,
+      "zero_variance_dims": 130,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED123",
+      "mean_max_abs_err": 2.3372122637255188e-07,
+      "std_max_abs_err": 1.1897200913324468e-07,
+      "zero_variance_dims": 125,
+      "saved_zero_is_one": true,
+      "pass": true
+    },
+    {
+      "experiment_id": "EXP-UVVIS-003-UVSPEC15-SEED2026",
+      "mean_max_abs_err": 2.0522848398485394e-07,
+      "std_max_abs_err": 2.3598227993915089e-07,
+      "zero_variance_dims": 125,
+      "saved_zero_is_one": true,
+      "pass": true
+    }
+  ]
+}
